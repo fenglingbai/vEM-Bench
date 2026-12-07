@@ -30,4 +30,4 @@ Do not mirror third-party arrays until their applicable data terms have been con
 
 ## Hosted asset downloads
 
-See [Data hosting](../docs/hosting.md) for task-selective downloads from a pinned Hugging Face revision. Run `python scripts/download_data.py --list` to inspect availability. Pending entries have no public download endpoint.
+See [Data hosting](../docs/hosting.md) for task-selective downloads from a pinned Hugging Face revision. Run `python scripts/download_data.py --list` to inspect availability. The AxonEM subset is available from Hugging Face; other entries use prepared-data import.

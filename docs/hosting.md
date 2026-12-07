@@ -1,17 +1,24 @@
 # Data access
 
-The supported data preparation route is to import prepared datasets with `scripts/prepare_data.py`. See [Data preparation](../data/README.md) for the expected layout and task workspace commands. Source terms and attribution are recorded in `data/sources.json`.
+The [Hugging Face dataset](https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench) provides **26 prepared AxonEM assets**. The code distribution pins their immutable dataset commit in `data/hosting.json` and verifies the SHA-256 of every downloaded archive.
 
-## Asset availability
+## Download a task's data
 
 ```bash
 python scripts/download_data.py --task axonem_human_axon_instance_segmentation_001 --list
+python scripts/download_data.py --task axonem_human_axon_instance_segmentation_001
+python scripts/prepare_data.py --task axonem_human_axon_instance_segmentation_001 \
+  --workspace /path/to/new-human-workspace --copy
 ```
 
-This command lists the required inputs and any distributed local references without downloading data. Hosted downloads are not currently enabled. Use prepared-data import for data-dependent runs.
+The first command lists inputs and available local references. The second downloads and installs them under `data/assets/`; the third creates a workspace containing only permitted task inputs. Choose a new workspace directory. Existing data assets are not overwritten.
 
-## Versioned downloads
+## Coverage
 
-The download interface uses `data/hosting.json` to identify a Hugging Face dataset repository, an immutable commit, and the SHA-256 of each complete asset archive. When a hosted asset is available, `scripts/download_data.py --task TASK_ID` verifies its archive before installing it under `data/assets/`. Existing assets are not overwritten.
+Hosted downloads currently cover the AxonEM subset. Other datasets use prepared-data import as described in [Data preparation](../data/README.md). Use `--list` to inspect availability before running a task. The downloader rejects a selected task if any required asset is unavailable.
 
-A metadata hash describes array layout; an archive SHA-256 verifies file content. For fold-based tasks, use the task workspace tool with `--fold` or the isolated fold runner to expose only the inputs allowed in that evaluation run.
+## Reproducibility
+
+The hosting manifest records the repository, fixed commit, archive path, and complete-file hash for each available asset. A metadata hash describes array layout; an archive SHA-256 verifies file content. Consult `data/sources.json` for source terms and attribution.
+
+For fold-based tasks, use the task workspace tool with `--fold` or the isolated fold runner to expose only the inputs allowed in that evaluation run.

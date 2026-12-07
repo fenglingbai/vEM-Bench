@@ -23,6 +23,12 @@ The example generates synthetic data; it is not a benchmark performance result. 
 
 ## Prepare data
 
+The [AxonEM data subset](https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench) is available on Hugging Face:
+
+```bash
+python scripts/download_data.py --task axonem_human_axon_instance_segmentation_001
+```
+
 See [Data preparation](data/README.md) and [Data licenses](DATA_LICENSES.md). Obtain the required datasets under their upstream terms, then supply the prepared arrays in `data/asset_manifest.json`:
 
 ```bash
