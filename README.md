@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/fenglingbai/vEM-Bench/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-6257c9?style=flat-square" alt="Release v1.0.0"></a>
-  <a href="https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench"><img src="https://img.shields.io/badge/Hugging_Face-274_data_assets-f0bc49?style=flat-square" alt="274 prepared data assets on Hugging Face"></a>
+  <a href="https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench"><img src="https://img.shields.io/badge/Hugging_Face-Dataset-f0bc49?style=flat-square" alt="Dataset on Hugging Face"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Code-MIT-319c88?style=flat-square" alt="Code license: MIT"></a>
   <a href="LICENSE-TASKS"><img src="https://img.shields.io/badge/Task_cards-CC_BY_4.0-438bd1?style=flat-square" alt="Task cards and documentation: CC BY 4.0"></a>
 </p>
@@ -20,11 +20,7 @@
 
 **vEM-Bench** evaluates this long workflow in volume electron microscopy (vEM). Given a research query, volumetric images, metadata, and permitted support annotations, an agent must organize the processing steps and return verifiable outputs. The benchmark measures performance across the workflow and examines how reconstruction quality relates to downstream measurements and conclusions.
 
-The complete benchmark comprises **235 tasks from 16 data sources**, spanning **five structural categories** and **ten capability axes**.
-
-| Public task cards | Locally scorable tasks | Prepared data assets |
-| :---: | :---: | :---: |
-| **100** | **30** | **274** |
+The benchmark comprises **235 tasks from 16 data sources**, spanning **five structural categories** and **ten capability axes**.
 
 ## Why look beyond reconstruction?
 
@@ -51,27 +47,17 @@ The resulting profile supports both comparison and diagnosis. Measurements and c
 
 ### Diverse data, shared task contracts
 
-The full benchmark covers **neurons, mitochondria, synapses, vesicle clusters, and nuclei**, across four imaging modalities and seven species. Task cards specify axis order, physical calibration, annotation type, and permitted inputs.
+The benchmark covers **neurons, mitochondria, synapses, vesicle clusters, and nuclei**, across four imaging modalities and seven species. Task cards specify axis order, physical calibration, annotation type, and permitted inputs.
 
 <p align="center">
   <a href="docs/assets/data-diversity.png"><img src="docs/assets/data-diversity.png" alt="Data diversity: spatial sampling conditions and electron microscopy examples from the benchmark's 16 data sources, grouped by modality and target structure." width="100%"></a>
 </p>
 
-*Data coverage in the full benchmark. The public task catalog and asset manifests specify the released subset.*
+*Imaging conditions and structural diversity across the benchmark's data sources.*
 
-### What is available?
+Prepared data are hosted on [Hugging Face](https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench). The download tool uses a fixed dataset revision and verifies archive SHA-256 hashes. See [Data access](docs/hosting.md) for download details.
 
-This distribution contains **100 task definitions**. Local scoring is available for the 30 fully open tasks. The other 70 tasks use administrator-held reference answers; their input contracts can be validated locally. Image and label arrays are managed separately through the data manifests.
 
-| Task tier | Tasks | Availability |
-| --- | ---: | --- |
-| Fully open | **30** | Task cards, permitted inputs, reference assets, and local scoring |
-| Task-open | **70** | Task cards and permitted inputs; reference answers held by the administrator |
-| Administrator-held | **135** | Task definitions and evaluation materials retained by the administrator |
-
-All **274 assets** required by the public distribution are available as prepared downloads on [Hugging Face](https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench). The download tool pins an immutable dataset revision and verifies archive SHA-256 hashes. No upstream download or conversion is required.
-
-Hosted evaluation submissions are not currently accepted. The 70 task-open contracts can be validated locally; local scoring is provided for the 30 fully open tasks.
 
 ## Quick start
 
@@ -101,12 +87,12 @@ python scripts/prepare_data.py \
   --workspace /tmp/vem-human-input --copy
 ```
 
-Give the participant the task-specific workspace. Keep scoring references outside that workspace; a label's public availability does not make it a permitted input to every task. Fold-based tasks use `--fold` to select the appropriate input package.
+Use the task-specific workspace and follow the task card's input requirements. Keep scoring references separate. Fold-based tasks use `--fold` to select the appropriate input package.
 
 <details>
 <summary><b>3 · Validate and score a submission</b></summary>
 
-For a fully open task, validate the submitted outputs and run the local evaluator:
+For the example task above, validate the submitted outputs and run the local evaluator:
 
 ```bash
 python evaluation/validation/validate_submission.py \
@@ -130,9 +116,9 @@ See [Submission and scoring](docs/submissions.md) for output schemas and scoring
 | --- | --- |
 | [Data access](docs/hosting.md) | Download prepared assets and inspect availability |
 | [Data preparation](data/README.md) | Create workspaces or import existing prepared arrays |
-| [Submission and scoring](docs/submissions.md) | Submit outputs, validate contracts, and evaluate fully open tasks |
+| [Submission and scoring](docs/submissions.md) | Check output requirements and evaluation workflows |
 | [Measurement conventions](docs/measurements.md) | Understand physical units and measurement protocols |
-| [Task catalog](release_manifest.json) | Browse the 100 public task definitions |
+| [Task catalog](release_manifest.json) | Browse task cards and metadata |
 | [Package layout](docs/layout.md) | Navigate code, task cards, and data manifests |
 | [Release v1.0.0](https://github.com/fenglingbai/vEM-Bench/releases/tag/v1.0.0) | Download the versioned code archive and checksum |
 
