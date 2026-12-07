@@ -23,13 +23,13 @@ The example generates synthetic data; it is not a benchmark performance result. 
 
 ## Prepare data
 
-The [AxonEM, WTAD, and MitoEM v2 data subsets](https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench) are available on Hugging Face:
+All **274 prepared public data assets** are available on [Hugging Face](https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench). No upstream dataset download is required for the public tasks.
 
 ```bash
 python scripts/download_data.py --task axonem_human_axon_instance_segmentation_001
 ```
 
-See [Data preparation](data/README.md) and [Data licenses](DATA_LICENSES.md). Obtain the required datasets under their upstream terms, then supply the prepared arrays in `data/asset_manifest.json`:
+See [Data preparation](data/README.md), [Upstream conversion](docs/upstream_data.md), and [Data licenses](DATA_LICENSES.md). Obtain the required datasets under their upstream terms, then supply the prepared arrays in `data/asset_manifest.json`:
 
 ```bash
 python scripts/prepare_data.py --source-root /path/to/prepared-datasets

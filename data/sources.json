@@ -5,59 +5,47 @@
       "name": "FIB25",
       "source_website": "https://www.janelia.org/project-team/flyem/data-and-software-release",
       "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "note": "Dataset licenses are separate from the code and task-document licenses.",
       "publication_hint": null,
-      "source_version_confirmation": "pending",
+      "source_version_confirmation": "All six public FIB25 arrays match the version-pinned EMNeuron downloads after conversion to the declared integer label type.",
       "license_review": {
         "checked_on": "2026-12-06",
         "observed_license": "Not established",
         "evidence_url": "https://www.janelia.org/project-team/flyem/data-and-software-release",
         "scope_note": "The official page provides FIB-25 data links; specific annotated crop provenance and redistribution terms remain unresolved."
-      }
-    },
-    {
-      "dataset_id": "mitoemv1",
-      "name": "MitoEMv1",
-      "source_website": "https://huggingface.co/datasets/pytc/MitoEM",
-      "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
-      "note": "Dataset licenses are separate from the code and task-document licenses.",
-      "publication_hint": {
-        "title": "MitoEM Dataset: Large-Scale 3D Mitochondria Instance Segmentation from EM Images",
-        "doi": "10.1007/978-3-030-59722-1_7"
       },
-      "source_version_confirmation": "pending",
-      "license_review": {
-        "checked_on": "2026-12-06",
-        "observed_license": "MIT declaration in dataset README",
-        "evidence_url": "https://huggingface.co/datasets/pytc/MitoEM",
-        "scope_note": "Official challenge links to this repository; the README declares MIT. Confirm the exact annotation version and preserve upstream notices."
-      },
-      "upstream_repository_revision": "2105967e61abf02ae1873c514b8ea16390606384"
+      "delivery_method": "hosted_prepared_assets",
+      "preparation_guide": "docs/upstream_data.md",
+      "conversion_recipes": "data/source_recipes.json",
+      "upstream_distribution": "https://huggingface.co/datasets/yanchaoz/EMNeuron/tree/62df92b933550cc2a5d3849fe8543191c356f2d4"
     },
     {
       "dataset_id": "lucchi",
       "name": "Lucchi++",
       "source_website": "https://casser.io/connectomics/",
       "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "note": "Dataset licenses are separate from the code and task-document licenses.",
       "publication_hint": null,
-      "source_version_confirmation": "pending",
+      "source_version_confirmation": "All four public arrays, including the derived robustness image, match the downloaded Lucchi++ tutorial archive.",
       "license_review": {
         "checked_on": "2026-12-06",
         "observed_license": "Not established",
         "evidence_url": "https://casser.io/connectomics/",
         "scope_note": "The provider page timed out. Confirm terms for Lucchi++ annotations separately from the original Lucchi data."
-      }
+      },
+      "delivery_method": "hosted_prepared_assets",
+      "preparation_guide": "docs/upstream_data.md",
+      "conversion_recipes": "data/source_recipes.json",
+      "upstream_distribution": "https://huggingface.co/pytc/tutorial/tree/a16b69afaec604e72dda73da9676ced583b92ca7/mito_lucchi%2B%2B"
     },
     {
       "dataset_id": "cremi",
       "name": "CREMI",
       "source_website": "https://cremi.org/data/",
       "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "note": "Dataset licenses are separate from the code and task-document licenses.",
       "publication_hint": null,
       "source_version_confirmation": "pending",
@@ -66,14 +54,17 @@
         "observed_license": "Not stated on inspected data page",
         "evidence_url": "https://cremi.org/data/",
         "scope_note": "The official page provides the exact dated source filenames. Public download availability alone does not specify redistribution terms."
-      }
+      },
+      "delivery_method": "hosted_prepared_assets",
+      "preparation_guide": "docs/upstream_data.md",
+      "conversion_recipes": "data/source_recipes.json"
     },
     {
       "dataset_id": "waspsyn",
       "name": "WASPSYN",
       "source_website": "https://codalab.lisn.upsaclay.fr/competitions/9169",
       "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "note": "Dataset licenses are separate from the code and task-document licenses.",
       "publication_hint": {
         "title": "WASPSYN: A Challenge for Domain Adaptive Synapse Detection in Microwasp Brain Connectomes",
@@ -85,14 +76,17 @@
         "observed_license": "CC BY; version unspecified",
         "evidence_url": "https://codalab.lisn.upsaclay.fr/competitions/9169",
         "scope_note": "The official page explicitly grants CC BY for challenge data. Record the applicable license version and archive notices before mirroring."
-      }
+      },
+      "delivery_method": "hosted_prepared_assets",
+      "preparation_guide": "docs/upstream_data.md",
+      "conversion_recipes": "data/source_recipes.json"
     },
     {
       "dataset_id": "syconn",
       "name": "SyConn zebra finch sj/vc/mi ground truth",
       "source_website": "https://structuralneurobiologylab.github.io/SyConn/",
       "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "note": "Dataset licenses are separate from the code and task-document licenses.",
       "publication_hint": {
         "title": "Automated synaptic connectivity inference for volume electron microscopy",
@@ -104,14 +98,17 @@
         "observed_license": "Not established",
         "evidence_url": "https://structuralneurobiologylab.github.io/SyConn/",
         "scope_note": "Confirm terms for the bird ground-truth archive rather than the software license."
-      }
+      },
+      "delivery_method": "hosted_prepared_assets",
+      "preparation_guide": "docs/upstream_data.md",
+      "conversion_recipes": "data/source_recipes.json"
     },
     {
       "dataset_id": "hemibrain",
       "name": "Hemibrain neuron ground-truth crops",
       "source_website": "https://www.janelia.org/project-team/flyem/hemibrain",
       "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "note": "Dataset licenses are separate from the code and task-document licenses.",
       "publication_hint": null,
       "source_version_confirmation": "pending",
@@ -120,14 +117,15 @@
         "observed_license": "CC BY 4.0 for the main dataset",
         "evidence_url": "https://www.janelia.org/project-team/flyem/hemibrain",
         "scope_note": "The official page links CC BY 4.0. Confirm coverage and provenance of the specific manually annotated training crops."
-      }
+      },
+      "delivery_method": "hosted_prepared_assets"
     },
     {
       "dataset_id": "axonem",
       "name": "AxonEM training crops",
       "source_website": "https://huggingface.co/datasets/pytc/AxonEM",
       "data_redistribution_status": "verified_official_dataset_license",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "note": "Dataset licenses are separate from the code and task-document licenses.",
       "publication_hint": {
         "title": "AxonEM Dataset: 3D Axon Instance Segmentation of Brain Cortical Regions",
@@ -150,14 +148,15 @@
           "filename": "EM30-M-train-9vol-pad-20-512-512.zip",
           "sha256": "dae06b5dabe388ab7a0ff4e51548174f041a338d0d06bd665586aa7fdd43bac2"
         }
-      ]
+      ],
+      "delivery_method": "hosted_prepared_assets"
     },
     {
       "dataset_id": "ac3ac4_kasthuri",
       "name": "AC3/AC4 (Kasthuri)",
       "source_website": "https://software.rc.fas.harvard.edu/lichtman/vast/",
       "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "note": "Dataset licenses are separate from the code and task-document licenses.",
       "publication_hint": null,
       "source_version_confirmation": "pending",
@@ -166,14 +165,17 @@
         "observed_license": "Not established",
         "evidence_url": "https://software.rc.fas.harvard.edu/lichtman/vast/",
         "scope_note": "The candidate provider page timed out. Confirm the exact AC3/AC4 package and annotation rights."
-      }
+      },
+      "delivery_method": "hosted_prepared_assets",
+      "preparation_guide": "docs/upstream_data.md",
+      "conversion_recipes": "data/source_recipes.json"
     },
     {
       "dataset_id": "microns_basil",
       "name": "MICrONS-Neuron-basil",
       "source_website": "https://www.microns-explorer.org/",
       "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "note": "Dataset licenses are separate from the code and task-document licenses.",
       "publication_hint": {
         "title": "Functional connectomics spanning multiple areas of mouse visual cortex",
@@ -185,14 +187,15 @@
         "observed_license": "Not established for these training crops",
         "evidence_url": "https://www.microns-explorer.org/",
         "scope_note": "Confirm the origin and terms of the specific manually annotated crops; do not infer them from a different MICrONS release."
-      }
+      },
+      "delivery_method": "hosted_prepared_assets"
     },
     {
       "dataset_id": "microns_minnie",
       "name": "MICrONS-Neuron-minnie",
       "source_website": "https://www.microns-explorer.org/",
       "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "note": "Dataset licenses are separate from the code and task-document licenses.",
       "publication_hint": {
         "title": "Functional connectomics spanning multiple areas of mouse visual cortex",
@@ -204,14 +207,15 @@
         "observed_license": "Not established for these training crops",
         "evidence_url": "https://www.microns-explorer.org/",
         "scope_note": "Confirm the origin and terms of the specific manually annotated crops; do not infer them from a different MICrONS release."
-      }
+      },
+      "delivery_method": "hosted_prepared_assets"
     },
     {
       "dataset_id": "microns_pinky",
       "name": "MICrONS-Neuron-pinky",
       "source_website": "https://www.microns-explorer.org/",
       "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "note": "Dataset licenses are separate from the code and task-document licenses.",
       "publication_hint": {
         "title": "Functional connectomics spanning multiple areas of mouse visual cortex",
@@ -223,27 +227,8 @@
         "observed_license": "Not established for these training crops",
         "evidence_url": "https://www.microns-explorer.org/",
         "scope_note": "Confirm the origin and terms of the specific manually annotated crops; do not infer them from a different MICrONS release."
-      }
-    },
-    {
-      "dataset_id": "nucmm_z",
-      "name": "NucMM-Z (zebrafish)",
-      "source_website": "https://huggingface.co/datasets/pytc/NucMM",
-      "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
-      "note": "Dataset licenses are separate from the code and task-document licenses.",
-      "publication_hint": {
-        "title": "NucMM Dataset: 3D Neuronal Nuclei Instance Segmentation at Sub-Cubic Millimeter Scale",
-        "doi": "10.1007/978-3-030-87196-3_16"
       },
-      "source_version_confirmation": "pending",
-      "license_review": {
-        "checked_on": "2026-12-06",
-        "observed_license": "MIT declaration in dataset card",
-        "evidence_url": "https://huggingface.co/datasets/pytc/NucMM",
-        "scope_note": "Exact identity of the locally acquired archive and this hosted release remains to be confirmed."
-      },
-      "upstream_repository_revision": "e571f8b2e24fb89e4a5d8f088a537fa827fbef9a"
+      "delivery_method": "hosted_prepared_assets"
     },
     {
       "dataset_id": "lucchi_robustness",
@@ -251,22 +236,26 @@
       "source_website": "https://casser.io/connectomics/",
       "parent_dataset": "lucchi",
       "data_redistribution_status": "not_yet_verified",
-      "source_version_confirmation": "pending",
-      "delivery": "Use the exact derived asset listed in the asset manifest.",
+      "source_version_confirmation": "All four public arrays, including the derived robustness image, match the downloaded Lucchi++ tutorial archive.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "transformation": "round(clip(raw * 0.75 + 32, 0, 255))",
       "license_review": {
         "checked_on": "2026-12-06",
         "observed_license": "Inherited from Lucchi++",
         "evidence_url": null,
         "scope_note": "Confirm the underlying Lucchi++ data rights before redistributing this derived image."
-      }
+      },
+      "delivery_method": "hosted_prepared_assets",
+      "preparation_guide": "docs/upstream_data.md",
+      "conversion_recipes": "data/source_recipes.json",
+      "upstream_distribution": "https://huggingface.co/pytc/tutorial/tree/a16b69afaec604e72dda73da9676ced583b92ca7/mito_lucchi%2B%2B"
     },
     {
       "dataset_id": "wtad",
       "name": "WTAD",
       "source_website": "https://doi.org/10.1007/s12264-026-01606-5",
       "data_redistribution_status": "authorized_by_data_rights_holder",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "note": "Dataset licenses are separate from the code and task-document licenses.",
       "publication_hint": {
         "title": "Ultrastructural Evidence of Altered Dendritic Morphology in the Prefrontal Cortex of Alzheimer's Model Rats",
@@ -278,14 +267,15 @@
         "scope": "WTAD images and annotations released by the data rights holder. The article itself is not included."
       },
       "license": "CC-BY-4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "delivery_method": "hosted_prepared_assets"
     },
     {
       "dataset_id": "mitoemv2",
       "name": "MitoEMv2-Pyra",
       "source_website": "https://zenodo.org/records/20417683",
       "data_redistribution_status": "CC-BY-4.0_source_license",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
       "note": "Dataset licenses are separate from the code and task-document licenses.",
       "publication_hint": {
         "title": "MitoEM 2.0: A Benchmark for Challenging 3D Mitochondria Instance Segmentation from EM Images",
@@ -300,7 +290,62 @@
         "metadata_evidence": "https://api.datacite.org/dois/10.5281/zenodo.20417683"
       },
       "license": "CC-BY-4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "delivery_method": "hosted_prepared_assets"
+    },
+    {
+      "dataset_id": "nucmm_z",
+      "name": "NucMM-Z (zebrafish)",
+      "source_website": "https://nucmm.grand-challenge.org/",
+      "data_redistribution_status": "verified_official_dataset_license",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
+      "note": "Dataset licenses are separate from the code and task-document licenses.",
+      "publication_hint": {
+        "title": "NucMM Dataset: 3D Neuronal Nuclei Instance Segmentation at Sub-Cubic Millimeter Scale",
+        "doi": "10.1007/978-3-030-87196-3_16"
+      },
+      "source_version_confirmation": "All selected arrays regenerated from the pinned official archive and compared with benchmark arrays.",
+      "license_review": {
+        "license": "MIT",
+        "evidence_url": "https://huggingface.co/datasets/pytc/NucMM/blob/e571f8b2e24fb89e4a5d8f088a537fa827fbef9a/README.md",
+        "scope": "NucMM-Z train/validation source archive."
+      },
+      "upstream_repository_revision": "e571f8b2e24fb89e4a5d8f088a537fa827fbef9a",
+      "license": "MIT",
+      "delivery_method": "hosted_prepared_assets"
+    },
+    {
+      "dataset_id": "mitoemv1",
+      "name": "MitoEMv1",
+      "source_website": "https://mitoem.grand-challenge.org/",
+      "data_redistribution_status": "verified_official_EM30_image_license",
+      "delivery": "Download the prepared public assets using scripts/download_data.py.",
+      "note": "Dataset licenses are separate from the code and task-document licenses.",
+      "publication_hint": {
+        "title": "MitoEM Dataset: Large-Scale 3D Mitochondria Instance Segmentation from EM Images",
+        "doi": "10.1007/978-3-030-59722-1_7"
+      },
+      "source_version_confirmation": "Both image archives match the official EM30 SHA-256 values.",
+      "license_review": {
+        "license": "MIT",
+        "evidence_url": "https://huggingface.co/datasets/pytc/EM30/blob/63519706548316c1f00863cbea0ece40358a759a/README.md",
+        "scope": "Public assets contain H/R training and validation images only; no MitoEM v1 instance labels are mirrored."
+      },
+      "upstream_repository_revision": "2105967e61abf02ae1873c514b8ea16390606384",
+      "license": "MIT",
+      "source_archives": [
+        {
+          "filename": "EM30-H-im-pad.zip",
+          "sha256": "d2630455a5d69048b0d3b8944337fc76ea6235101dd19cebf3380600f8488d62",
+          "matches_official_mirror": true
+        },
+        {
+          "filename": "EM30-R-im.zip",
+          "sha256": "6a2cac68adde5d01984542d3ee1d7753d1fa3e6eb2a042ce15ce297c95885bbe",
+          "matches_official_mirror": true
+        }
+      ],
+      "delivery_method": "hosted_prepared_assets"
     }
   ]
 }

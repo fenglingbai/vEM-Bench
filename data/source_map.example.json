@@ -1,0 +1,18 @@
+{
+  "ac3ac4": "/path/to/AC3AC4Package.zip",
+  "cremi_A": "/path/to/sample_A_20160501.hdf",
+  "cremi_B": "/path/to/sample_B_20160501.hdf",
+  "cremi_C": "/path/to/sample_C_20160501.hdf",
+  "em30_H": "/path/to/EM30-H-im-pad.zip",
+  "em30_R": "/path/to/EM30-R-im.zip",
+  "hemibrain": "/path/to/hemibrain-tiff-directory",
+  "lucchi": "/path/to/lucchi++.zip",
+  "microns_basil": "/path/to/microns_basil-tiff-directory",
+  "microns_minnie": "/path/to/microns_minnie-tiff-directory",
+  "microns_pinky": "/path/to/microns_pinky-tiff-directory",
+  "nucmm_z": "/path/to/NucMM-Z.zip",
+  "syconn": "/path/to/gt_syconn_bird_sj_vc_mi.zip",
+  "waspsyn": "/path/to/WASPSYN_Dataset.zip",
+  "fib25_labeled": "/path/to/fib25-labeled",
+  "fib25_valid": "/path/to/fib25-valid"
+}

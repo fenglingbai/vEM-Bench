@@ -1,24 +1,13 @@
 # Data access
 
-The [Hugging Face dataset](https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench) provides **62 prepared assets: 26 AxonEM, 9 WTAD, and 27 MitoEM v2 assets**. The code distribution pins their immutable dataset commit in `data/hosting.json` and verifies the SHA-256 of every downloaded archive.
-
-## Download a task's data
+All **274 prepared assets** required by the 100 public tasks are hosted on [Hugging Face](https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench). The code pins an immutable dataset revision in `data/hosting.json` and verifies every downloaded archive by SHA-256.
 
 ```bash
 python scripts/download_data.py --task axonem_human_axon_instance_segmentation_001 --list
 python scripts/download_data.py --task axonem_human_axon_instance_segmentation_001
-python scripts/prepare_data.py --task axonem_human_axon_instance_segmentation_001 \
-  --workspace /path/to/new-human-workspace --copy
+python scripts/prepare_data.py --task axonem_human_axon_instance_segmentation_001 --workspace /path/to/new-workspace --copy
 ```
 
-The first command lists inputs and available local references. The second downloads and installs them under `data/assets/`; the third creates a workspace containing only permitted task inputs. Choose a new workspace directory. Existing data assets are not overwritten.
+Use `--asset ASSET_ID` to select individual downloads. Existing assets are not overwritten. For fold-based tasks, create the appropriate workspace with `--fold` to expose only permitted inputs. Source conversion recipes are optional reproducibility tools; obtaining upstream archives is not a prerequisite for using the public tasks.
 
-## Coverage
-
-Hosted downloads currently cover the published AxonEM, WTAD, and MitoEM v2 subsets. Other datasets use prepared-data import as described in [Data preparation](../data/README.md). Use `--list` to inspect availability before running a task. The downloader rejects a selected task if any required asset is unavailable.
-
-## Reproducibility
-
-The hosting manifest records the repository, fixed commit, archive path, and complete-file hash for each available asset. A metadata hash describes array layout; an archive SHA-256 verifies file content. Consult `data/sources.json` for source terms and attribution.
-
-For fold-based tasks, use the task workspace tool with `--fold` or the isolated fold runner to expose only the inputs allowed in that evaluation run.
+See the source manifests and attribution notices for data terms, publications, and preparation details. The task cards define physical calibration and permitted label access.

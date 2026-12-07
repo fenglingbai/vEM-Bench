@@ -1,0 +1,181 @@
+{
+  "sources": {
+    "ac3ac4": {
+      "download_url": "https://lichtman.rc.fas.harvard.edu/vast/AC3AC4Package.zip",
+      "provider_url": "https://lichtman.rc.fas.harvard.edu/vast/",
+      "filename": "AC3AC4Package.zip",
+      "sha256": "02cc9932b7913bdccb5a353a710e1c1edbe66407f1d99466497ad335a433c9a7",
+      "access": "direct_download",
+      "datasets": [
+        "ac3ac4_kasthuri"
+      ],
+      "bytes": 860553267,
+      "tls_intermediate": "data/certificates/sectigo_ov_r36.pem"
+    },
+    "cremi_A": {
+      "download_url": "https://cremi.org/static/data/sample_A_20160501.hdf",
+      "provider_url": "https://cremi.org/data/",
+      "filename": "sample_A_20160501.hdf",
+      "sha256": "4c563d1b78acb2bcfb3ea958b6fe1533422f7f4a19f3e05b600bfa11430b510d",
+      "access": "direct_download",
+      "datasets": [
+        "cremi"
+      ],
+      "bytes": 175159177
+    },
+    "cremi_B": {
+      "download_url": "https://cremi.org/static/data/sample_B_20160501.hdf",
+      "provider_url": "https://cremi.org/data/",
+      "filename": "sample_B_20160501.hdf",
+      "sha256": "887e85521e00deead18c94a21ad71f278d88a5214c7edeed943130a1f4bb48b8",
+      "access": "direct_download",
+      "datasets": [
+        "cremi"
+      ],
+      "bytes": 167293425
+    },
+    "cremi_C": {
+      "download_url": "https://cremi.org/static/data/sample_C_20160501.hdf",
+      "provider_url": "https://cremi.org/data/",
+      "filename": "sample_C_20160501.hdf",
+      "sha256": "2874496f224d222ebc29d0e4753e8c458093e1d37bc53acd1b69b19ed1ae7052",
+      "access": "direct_download",
+      "datasets": [
+        "cremi"
+      ],
+      "bytes": 173102370
+    },
+    "em30_H": {
+      "download_url": "https://huggingface.co/datasets/pytc/EM30/resolve/63519706548316c1f00863cbea0ece40358a759a/EM30-H-im-pad.zip",
+      "provider_url": "https://mitoem.grand-challenge.org/",
+      "filename": "EM30-H-im-pad.zip",
+      "sha256": "d2630455a5d69048b0d3b8944337fc76ea6235101dd19cebf3380600f8488d62",
+      "access": "direct_download",
+      "datasets": [
+        "mitoemv1"
+      ],
+      "bytes": 23908404675
+    },
+    "em30_R": {
+      "download_url": "https://huggingface.co/datasets/pytc/EM30/resolve/63519706548316c1f00863cbea0ece40358a759a/EM30-R-im.zip",
+      "provider_url": "https://mitoem.grand-challenge.org/",
+      "filename": "EM30-R-im.zip",
+      "sha256": "6a2cac68adde5d01984542d3ee1d7753d1fa3e6eb2a042ce15ce297c95885bbe",
+      "access": "direct_download",
+      "datasets": [
+        "mitoemv1"
+      ],
+      "bytes": 13960266211
+    },
+    "hemibrain": {
+      "download_url": null,
+      "provider_url": "https://www.janelia.org/project-team/flyem/hemibrain",
+      "filename": null,
+      "sha256": null,
+      "access": "exact_package_location_unresolved",
+      "datasets": [
+        "hemibrain"
+      ]
+    },
+    "lucchi": {
+      "download_url": "https://huggingface.co/pytc/tutorial/resolve/a16b69afaec604e72dda73da9676ced583b92ca7/mito_lucchi%2B%2B/lucchi%2B%2B.zip",
+      "provider_url": "https://github.com/PytorchConnectomics/pytorch_connectomics",
+      "filename": "lucchi++.zip",
+      "sha256": "d6c29c25db29780f068b40edf27918ad4af8a1ce7d699f043ed91c6b012a0637",
+      "access": "direct_download",
+      "datasets": [
+        "lucchi",
+        "lucchi_robustness"
+      ],
+      "bytes": 221241859,
+      "verification": "All four public assets match the benchmark arrays in every value, including the derived robustness image."
+    },
+    "microns_basil": {
+      "download_url": null,
+      "provider_url": "https://www.microns-explorer.org/",
+      "filename": null,
+      "sha256": null,
+      "access": "exact_package_location_unresolved",
+      "datasets": [
+        "microns_basil"
+      ]
+    },
+    "microns_minnie": {
+      "download_url": null,
+      "provider_url": "https://www.microns-explorer.org/",
+      "filename": null,
+      "sha256": null,
+      "access": "exact_package_location_unresolved",
+      "datasets": [
+        "microns_minnie"
+      ]
+    },
+    "microns_pinky": {
+      "download_url": null,
+      "provider_url": "https://www.microns-explorer.org/",
+      "filename": null,
+      "sha256": null,
+      "access": "exact_package_location_unresolved",
+      "datasets": [
+        "microns_pinky"
+      ]
+    },
+    "nucmm_z": {
+      "download_url": "https://huggingface.co/datasets/pytc/NucMM/resolve/e571f8b2e24fb89e4a5d8f088a537fa827fbef9a/NucMM-Z.zip",
+      "provider_url": "https://nucmm.grand-challenge.org/",
+      "filename": "NucMM-Z.zip",
+      "sha256": "e1c4951ea33450a8dc9353d489c6393e6b0cc868a124b55bd72fe9b545f3b4df",
+      "access": "direct_download",
+      "datasets": [
+        "nucmm_z"
+      ]
+    },
+    "syconn": {
+      "download_url": "https://drive.usercontent.google.com/download?id=10qlEt_wEk_k9gI_75rSSDTzoXhfcUvrL&export=download&confirm=t",
+      "provider_url": "https://drive.google.com/file/d/10qlEt_wEk_k9gI_75rSSDTzoXhfcUvrL/view",
+      "filename": "gt_syconn_bird_sj_vc_mi.zip",
+      "sha256": "5a50d8954dc39f5fd6a90ca0d5b39c8f8b0726b3278c46d7b81e68b2bfa1cfa3",
+      "access": "direct_download",
+      "datasets": [
+        "syconn"
+      ],
+      "bytes": 5279733329
+    },
+    "waspsyn": {
+      "download_url": null,
+      "provider_url": "https://codalab.lisn.upsaclay.fr/competitions/9169#participate-get-data",
+      "filename": "WASPSYN_Dataset.zip",
+      "sha256": "025f17bd721826bab9e4f29ea1757f0b177220d821d7a504553fbab26b41949b",
+      "access": "provider_account_download",
+      "datasets": [
+        "waspsyn"
+      ]
+    },
+    "fib25_labeled": {
+      "download_url": "https://huggingface.co/datasets/yanchaoz/EMNeuron/resolve/62df92b933550cc2a5d3849fe8543191c356f2d4/labeled.rar",
+      "provider_url": "https://github.com/yanchaoz/SegNeuron",
+      "filename": "labeled.rar",
+      "sha256": "966daa6048a22d2647efbe82f53b2a17fa09047c00a942a4101b724260fc1880",
+      "bytes": 2345568740,
+      "access": "direct_download",
+      "datasets": [
+        "fib25"
+      ],
+      "preparation": "Extract the exact TIFF members listed in source_recipes.json using 7-Zip, then map the extracted directory to this source key.",
+      "verification": "All six selected FIB25 arrays match the original benchmark arrays after conversion to the declared data type."
+    },
+    "fib25_valid": {
+      "download_url": "https://huggingface.co/datasets/yanchaoz/EMNeuron/resolve/62df92b933550cc2a5d3849fe8543191c356f2d4/valid.rar",
+      "provider_url": "https://github.com/yanchaoz/SegNeuron",
+      "filename": "valid.rar",
+      "sha256": "a3f30ae39deb84488c8a9eafc0edfa539d4ea2628fe7e464a6636b83695fd3c2",
+      "bytes": 593571609,
+      "access": "direct_download",
+      "datasets": [
+        "fib25"
+      ],
+      "preparation": "Extract the exact TIFF members listed in source_recipes.json using 7-Zip, then map the extracted directory to this source key.",
+      "verification": "All six selected FIB25 arrays match the original benchmark arrays after conversion to the declared data type."
+    }
+  }
+}

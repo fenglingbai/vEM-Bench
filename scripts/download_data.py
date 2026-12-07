@@ -69,12 +69,16 @@ def selected_assets(root, task_id):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--task', help='Download inputs and available local references for one task.')
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument('--task', help='Download inputs and available local references for one task.')
+    selection.add_argument('--asset', action='append', help='Download a specific asset; repeat to select several.')
     parser.add_argument('--list', action='store_true', help='Show availability without downloading.')
     args = parser.parse_args()
     delivery = json.loads((ROOT / 'data/hosting.json').read_text())
     allowed = {a['asset_id']: a for a in json.loads((ROOT / 'data/asset_manifest.json').read_text())['assets']}
-    selected = selected_assets(ROOT, args.task)
+    selected = set(args.asset) if args.asset else selected_assets(ROOT, args.task)
+    if selected is not None and not selected.issubset(allowed):
+        parser.error('Selected asset is outside this distribution')
     records = [a for a in delivery['assets'] if selected is None or a['asset_id'] in selected]
     if len({a['asset_id'] for a in records}) != len(records):
         raise ValueError('Duplicate delivery records')
@@ -90,7 +94,7 @@ def main():
     for record in records:
         if (record['asset_id'] not in allowed or record.get('status') != 'available'
                 or not re.fullmatch(r'[0-9a-f]{64}', record.get('sha256') or '')):
-            parser.error('Selected data are not yet available: ' + record['asset_id'])
+            parser.error('No hosted download for ' + record['asset_id'] + '; consult docs/upstream_data.md and data/upstream_sources.json.')
         path = PurePosixPath(record['archive_path'])
         if path.is_absolute() or '..' in path.parts:
             raise ValueError('Invalid archive path')

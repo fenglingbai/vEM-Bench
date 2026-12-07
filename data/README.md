@@ -1,33 +1,30 @@
 # Data preparation
 
-The archive contains manifests, not image/label arrays. `sources.json` records known upstream provenance and the status of data redistribution terms. `asset_manifest.json` lists each required array or file, its portable asset ID, shape and dtype, and its location in a prepared data tree.
+All 274 public assets are provided as prepared downloads on Hugging Face. The code archive contains the manifests and tools; image and annotation arrays are distributed separately. No upstream download or conversion is required to use the public tasks.
 
-## Supported import routes
+## Download assets
 
-1. **Prepared dataset tree:** use `--source-root PATH`. Each `prepared_source_locator` is resolved relative to this path. Standard datasets use `<dataset>/<store>/<volume>/0`-style paths. Derived inputs use `derived/<asset_id>`.
-2. **Explicit asset mapping:** use `--asset-map mapping.json`, where the JSON object maps asset IDs to local prepared arrays/files. This is useful when upstream layouts differ. Keep local absolute-path mappings out of published archives.
-3. **Deterministic constant assets:** the preparation tool creates the explicitly declared zero-valued axon reference from its shape/dtype specification when needed. It does not alter the source image or original annotation.
+```bash
+python scripts/download_data.py --task TASK_ID --list
+python scripts/download_data.py --task TASK_ID
+```
 
-The default import creates links; `--copy` makes independent copies. Existing assets are verified and not overwritten. Arrays are checked for shape and dtype. Non-array files have content checksums. An array metadata digest is not a content checksum; this release does not claim a full chunk-content checksum for external datasets.
+Each downloaded archive is checked against its complete-file SHA-256 and installed under its stable asset ID. Use `--asset ASSET_ID` for individual assets. The manifest records each array's shape, data type, and path. Existing assets are not overwritten.
 
-Data-dependent tasks require the prepared assets specified in the manifest. Obtain source data under the provider terms and match the declared shapes, data types, and coordinate conventions before importing. This repository provides prepared-data import; universal raw-source conversion is not included.
-
-## Task input workspaces
+## Create task input workspaces
 
 ```bash
 python scripts/prepare_data.py --task TASK_ID --workspace /path/to/new-input-workspace --copy
 ```
 
-For a fold-based task, specify `--fold train_sample3_vol0` (or another declared fold). Linux users with bubblewrap installed can run `python scripts/run_fold.py --fold train_sample3_vol0 --program participant.py --python-environment /path/to/venv --output-dir /path/to/new-fold-run` to mount only that fold in an offline namespace. The standalone program reads `/work/task.yaml` and writes `/output`. This runner does not mount previous fold artifacts or provide a GPU device. Each workspace contains only the input mappings declared by that task/fold, its task card and measurement protocol. Never expose the complete asset directory or the administrator distribution to a participant. Symlinks alone are not an access-control boundary: use isolated runtime mounts or independent copied inputs.
+For fold-based tasks, also specify the declared `--fold`. A workspace contains only the task's permitted inputs, task card, and measurement protocols. Keep reference arrays outside participant workspaces. Use independent copies or isolated runtime mounts to enforce access restrictions.
 
-## Coordinates and physical units
+## Import existing prepared data
 
-Task cards provide the authoritative ZYX axis order and physical calibration. Array names are identifiers, not sufficient proof of spatial independence. Dataset metadata from another version must not silently override the task calibration. All inputs must match the declared spatial shape; scoring does not crop or pad an invalid submission.
+Use `prepare_data.py --source-root PATH` for a tree matching the manifest's `prepared_source_locator` values, or `--asset-map mapping.json` for an explicit mapping of asset IDs to prepared arrays. Import validates shapes and data types. Local absolute-path mappings should remain outside published packages.
 
-## Rights
+[Upstream conversion recipes](../docs/upstream_data.md) are optional tools for reproducing preparation from original files.
 
-Do not mirror third-party arrays until their applicable data terms have been confirmed. Code and task-document licenses do not relicense images, annotations, derived labels or model weights. Consult the source manifest for the applicable terms and their documented scope.
+## Coordinates and terms
 
-## Hosted asset downloads
-
-See [Data hosting](../docs/hosting.md) for task-selective downloads from a pinned Hugging Face revision. Run `python scripts/download_data.py --list` to inspect availability. The published AxonEM, WTAD, and MitoEM v2 subsets are available from Hugging Face; other entries use prepared-data import.
+Task cards define axis order, physical calibration, and permitted label access. Downloadable labels are not permitted inputs to every task. Third-party assets retain their source-specific terms and attribution; project code and task-document licenses do not relicense the data. See [Data licenses](../DATA_LICENSES.md) and the source notices.

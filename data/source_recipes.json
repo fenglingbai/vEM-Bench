@@ -1,0 +1,6297 @@
+{
+  "version": "1.0.0",
+  "assets": {
+    "asset_010da937825d4b75061c": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol013_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "072a38c021b441e522684cc493a3c72e69e11919af5f5e7fa9cdfc1b43f5cc96"
+    },
+    "asset_01890785f24e5d69cc0d": {
+      "dataset": "syconn",
+      "shape": [
+        476,
+        1106,
+        1106
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_0.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "ee568c116d812293b5a15ab8ea530f77ad0dd0779125b797e681c0e346945ea9"
+    },
+    "asset_0193807c13a2324e905b": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "im_pb-groundtruth-with-context-x8472-y2892-z9372.tif",
+      "content_sha256": "a70d00354fd72acbcf0bd4d39ec238b94f1bee4f4fddfd19c89782ec8e61335d"
+    },
+    "asset_028f9f2ab9c0fc985f14": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        438,
+        422
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_18.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "94237e5298143f3bbfbd5f0b02ad7334ba222efa6f509c2491bc008183938e59"
+    },
+    "asset_0328bb82bd5f8e8b07a4": {
+      "dataset": "waspsyn",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol3/img_zyx_5152-5568_3168-3584_8384-8800.h5",
+      "synapse_member": "training_set/train_sample3_vol3/syns_zyx_5152-5568_3168-3584_8384-8800.h5",
+      "operation": "raw",
+      "content_sha256": "5ad32ccc1c92d4ef5097f0592f508bef72a00684026b7b7bfffb18e0d597e04c"
+    },
+    "asset_03c4d1df8dd04c1bffd8": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "im_pb-groundtruth-with-context-x8472-y2372-z9372.tif",
+      "content_sha256": "2e50a5edc93b5fba1f650e145ab0bbf609338d529cafa5d574275b3cc45902eb"
+    },
+    "asset_05321c4c771064a4efee": {
+      "dataset": "microns_minnie",
+      "shape": [
+        72,
+        1536,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol028_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "f4995a0801fd6a210dbc0767163c8a2fdf05aa0881422f36b1ce2aaacee3a320"
+    },
+    "asset_055e91b3045af260b24e": {
+      "dataset": "microns_minnie",
+      "shape": [
+        68,
+        1025,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol020_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "e318c2334ca3bf12f42c63db6e68749d46301befc6e791e765fbb49a63dff436"
+    },
+    "asset_0879ff1163334920a896": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/val/img_0128_0640_0704.h5",
+      "key": "main",
+      "content_sha256": "76efb1d1144dbb7702e76696c8a1a91190d16cf33144f8df18eec3f97e656125"
+    },
+    "asset_09164368a5fcbfe6d038": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_19.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "b00642a84b9b9cc8b0752e1ee1db0517998d9a2e19c76230dffbf639d79c71a2"
+    },
+    "asset_0a47568e33e6e6634f0f": {
+      "dataset": "microns_pinky",
+      "shape": [
+        58,
+        1388,
+        1112
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_pinky",
+      "member": "pinky_vol104_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "2ad21389ee016e9b82421e0c40392604215c94b54021360f92019a2f97dab537"
+    },
+    "asset_0a5bbf1ab6401aa23e76": {
+      "dataset": "mitoemv1",
+      "shape": [
+        100,
+        4096,
+        4096
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        1024,
+        1024
+      ],
+      "format": "png_stack",
+      "source": "em30_R",
+      "members": [
+        "im/im0400.png",
+        "im/im0401.png",
+        "im/im0402.png",
+        "im/im0403.png",
+        "im/im0404.png",
+        "im/im0405.png",
+        "im/im0406.png",
+        "im/im0407.png",
+        "im/im0408.png",
+        "im/im0409.png",
+        "im/im0410.png",
+        "im/im0411.png",
+        "im/im0412.png",
+        "im/im0413.png",
+        "im/im0414.png",
+        "im/im0415.png",
+        "im/im0416.png",
+        "im/im0417.png",
+        "im/im0418.png",
+        "im/im0419.png",
+        "im/im0420.png",
+        "im/im0421.png",
+        "im/im0422.png",
+        "im/im0423.png",
+        "im/im0424.png",
+        "im/im0425.png",
+        "im/im0426.png",
+        "im/im0427.png",
+        "im/im0428.png",
+        "im/im0429.png",
+        "im/im0430.png",
+        "im/im0431.png",
+        "im/im0432.png",
+        "im/im0433.png",
+        "im/im0434.png",
+        "im/im0435.png",
+        "im/im0436.png",
+        "im/im0437.png",
+        "im/im0438.png",
+        "im/im0439.png",
+        "im/im0440.png",
+        "im/im0441.png",
+        "im/im0442.png",
+        "im/im0443.png",
+        "im/im0444.png",
+        "im/im0445.png",
+        "im/im0446.png",
+        "im/im0447.png",
+        "im/im0448.png",
+        "im/im0449.png",
+        "im/im0450.png",
+        "im/im0451.png",
+        "im/im0452.png",
+        "im/im0453.png",
+        "im/im0454.png",
+        "im/im0455.png",
+        "im/im0456.png",
+        "im/im0457.png",
+        "im/im0458.png",
+        "im/im0459.png",
+        "im/im0460.png",
+        "im/im0461.png",
+        "im/im0462.png",
+        "im/im0463.png",
+        "im/im0464.png",
+        "im/im0465.png",
+        "im/im0466.png",
+        "im/im0467.png",
+        "im/im0468.png",
+        "im/im0469.png",
+        "im/im0470.png",
+        "im/im0471.png",
+        "im/im0472.png",
+        "im/im0473.png",
+        "im/im0474.png",
+        "im/im0475.png",
+        "im/im0476.png",
+        "im/im0477.png",
+        "im/im0478.png",
+        "im/im0479.png",
+        "im/im0480.png",
+        "im/im0481.png",
+        "im/im0482.png",
+        "im/im0483.png",
+        "im/im0484.png",
+        "im/im0485.png",
+        "im/im0486.png",
+        "im/im0487.png",
+        "im/im0488.png",
+        "im/im0489.png",
+        "im/im0490.png",
+        "im/im0491.png",
+        "im/im0492.png",
+        "im/im0493.png",
+        "im/im0494.png",
+        "im/im0495.png",
+        "im/im0496.png",
+        "im/im0497.png",
+        "im/im0498.png",
+        "im/im0499.png"
+      ],
+      "crop_yx": [
+        4096,
+        4096
+      ],
+      "operation": "identity",
+      "content_sha256": "20a178be52d69f5d80adaa0a0954bee74f794a4ffaa33087c308a7574fb94def"
+    },
+    "asset_0b3c2225979d4dd47ce3": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "neuron_fb-outer-groundtruth-with-context-x13542-y2462-z14332.tif",
+      "operation": "annotation_valid",
+      "content_sha256": "8bc438bdcc7c359ac3e558b532ac1e47bb641873d1b781d15bbea38cbf1dffee"
+    },
+    "asset_0b643b0dd074629138a0": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_5.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "1bbeb9f916372e3136e8c27f38fc72e0a8d5428374f46e3190c165803565e699"
+    },
+    "asset_0f4f7cf655cf0ea55dc5": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol011_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "a14dad7f724cc20ddfd35d85cd7910d6836edf8eef322126577768f11a9b995c"
+    },
+    "asset_0f51f8c29301e1a93170": {
+      "dataset": "mitoemv1",
+      "shape": [
+        400,
+        4096,
+        4096
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        1024,
+        1024
+      ],
+      "format": "png_stack",
+      "source": "em30_R",
+      "members": [
+        "im/im0000.png",
+        "im/im0001.png",
+        "im/im0002.png",
+        "im/im0003.png",
+        "im/im0004.png",
+        "im/im0005.png",
+        "im/im0006.png",
+        "im/im0007.png",
+        "im/im0008.png",
+        "im/im0009.png",
+        "im/im0010.png",
+        "im/im0011.png",
+        "im/im0012.png",
+        "im/im0013.png",
+        "im/im0014.png",
+        "im/im0015.png",
+        "im/im0016.png",
+        "im/im0017.png",
+        "im/im0018.png",
+        "im/im0019.png",
+        "im/im0020.png",
+        "im/im0021.png",
+        "im/im0022.png",
+        "im/im0023.png",
+        "im/im0024.png",
+        "im/im0025.png",
+        "im/im0026.png",
+        "im/im0027.png",
+        "im/im0028.png",
+        "im/im0029.png",
+        "im/im0030.png",
+        "im/im0031.png",
+        "im/im0032.png",
+        "im/im0033.png",
+        "im/im0034.png",
+        "im/im0035.png",
+        "im/im0036.png",
+        "im/im0037.png",
+        "im/im0038.png",
+        "im/im0039.png",
+        "im/im0040.png",
+        "im/im0041.png",
+        "im/im0042.png",
+        "im/im0043.png",
+        "im/im0044.png",
+        "im/im0045.png",
+        "im/im0046.png",
+        "im/im0047.png",
+        "im/im0048.png",
+        "im/im0049.png",
+        "im/im0050.png",
+        "im/im0051.png",
+        "im/im0052.png",
+        "im/im0053.png",
+        "im/im0054.png",
+        "im/im0055.png",
+        "im/im0056.png",
+        "im/im0057.png",
+        "im/im0058.png",
+        "im/im0059.png",
+        "im/im0060.png",
+        "im/im0061.png",
+        "im/im0062.png",
+        "im/im0063.png",
+        "im/im0064.png",
+        "im/im0065.png",
+        "im/im0066.png",
+        "im/im0067.png",
+        "im/im0068.png",
+        "im/im0069.png",
+        "im/im0070.png",
+        "im/im0071.png",
+        "im/im0072.png",
+        "im/im0073.png",
+        "im/im0074.png",
+        "im/im0075.png",
+        "im/im0076.png",
+        "im/im0077.png",
+        "im/im0078.png",
+        "im/im0079.png",
+        "im/im0080.png",
+        "im/im0081.png",
+        "im/im0082.png",
+        "im/im0083.png",
+        "im/im0084.png",
+        "im/im0085.png",
+        "im/im0086.png",
+        "im/im0087.png",
+        "im/im0088.png",
+        "im/im0089.png",
+        "im/im0090.png",
+        "im/im0091.png",
+        "im/im0092.png",
+        "im/im0093.png",
+        "im/im0094.png",
+        "im/im0095.png",
+        "im/im0096.png",
+        "im/im0097.png",
+        "im/im0098.png",
+        "im/im0099.png",
+        "im/im0100.png",
+        "im/im0101.png",
+        "im/im0102.png",
+        "im/im0103.png",
+        "im/im0104.png",
+        "im/im0105.png",
+        "im/im0106.png",
+        "im/im0107.png",
+        "im/im0108.png",
+        "im/im0109.png",
+        "im/im0110.png",
+        "im/im0111.png",
+        "im/im0112.png",
+        "im/im0113.png",
+        "im/im0114.png",
+        "im/im0115.png",
+        "im/im0116.png",
+        "im/im0117.png",
+        "im/im0118.png",
+        "im/im0119.png",
+        "im/im0120.png",
+        "im/im0121.png",
+        "im/im0122.png",
+        "im/im0123.png",
+        "im/im0124.png",
+        "im/im0125.png",
+        "im/im0126.png",
+        "im/im0127.png",
+        "im/im0128.png",
+        "im/im0129.png",
+        "im/im0130.png",
+        "im/im0131.png",
+        "im/im0132.png",
+        "im/im0133.png",
+        "im/im0134.png",
+        "im/im0135.png",
+        "im/im0136.png",
+        "im/im0137.png",
+        "im/im0138.png",
+        "im/im0139.png",
+        "im/im0140.png",
+        "im/im0141.png",
+        "im/im0142.png",
+        "im/im0143.png",
+        "im/im0144.png",
+        "im/im0145.png",
+        "im/im0146.png",
+        "im/im0147.png",
+        "im/im0148.png",
+        "im/im0149.png",
+        "im/im0150.png",
+        "im/im0151.png",
+        "im/im0152.png",
+        "im/im0153.png",
+        "im/im0154.png",
+        "im/im0155.png",
+        "im/im0156.png",
+        "im/im0157.png",
+        "im/im0158.png",
+        "im/im0159.png",
+        "im/im0160.png",
+        "im/im0161.png",
+        "im/im0162.png",
+        "im/im0163.png",
+        "im/im0164.png",
+        "im/im0165.png",
+        "im/im0166.png",
+        "im/im0167.png",
+        "im/im0168.png",
+        "im/im0169.png",
+        "im/im0170.png",
+        "im/im0171.png",
+        "im/im0172.png",
+        "im/im0173.png",
+        "im/im0174.png",
+        "im/im0175.png",
+        "im/im0176.png",
+        "im/im0177.png",
+        "im/im0178.png",
+        "im/im0179.png",
+        "im/im0180.png",
+        "im/im0181.png",
+        "im/im0182.png",
+        "im/im0183.png",
+        "im/im0184.png",
+        "im/im0185.png",
+        "im/im0186.png",
+        "im/im0187.png",
+        "im/im0188.png",
+        "im/im0189.png",
+        "im/im0190.png",
+        "im/im0191.png",
+        "im/im0192.png",
+        "im/im0193.png",
+        "im/im0194.png",
+        "im/im0195.png",
+        "im/im0196.png",
+        "im/im0197.png",
+        "im/im0198.png",
+        "im/im0199.png",
+        "im/im0200.png",
+        "im/im0201.png",
+        "im/im0202.png",
+        "im/im0203.png",
+        "im/im0204.png",
+        "im/im0205.png",
+        "im/im0206.png",
+        "im/im0207.png",
+        "im/im0208.png",
+        "im/im0209.png",
+        "im/im0210.png",
+        "im/im0211.png",
+        "im/im0212.png",
+        "im/im0213.png",
+        "im/im0214.png",
+        "im/im0215.png",
+        "im/im0216.png",
+        "im/im0217.png",
+        "im/im0218.png",
+        "im/im0219.png",
+        "im/im0220.png",
+        "im/im0221.png",
+        "im/im0222.png",
+        "im/im0223.png",
+        "im/im0224.png",
+        "im/im0225.png",
+        "im/im0226.png",
+        "im/im0227.png",
+        "im/im0228.png",
+        "im/im0229.png",
+        "im/im0230.png",
+        "im/im0231.png",
+        "im/im0232.png",
+        "im/im0233.png",
+        "im/im0234.png",
+        "im/im0235.png",
+        "im/im0236.png",
+        "im/im0237.png",
+        "im/im0238.png",
+        "im/im0239.png",
+        "im/im0240.png",
+        "im/im0241.png",
+        "im/im0242.png",
+        "im/im0243.png",
+        "im/im0244.png",
+        "im/im0245.png",
+        "im/im0246.png",
+        "im/im0247.png",
+        "im/im0248.png",
+        "im/im0249.png",
+        "im/im0250.png",
+        "im/im0251.png",
+        "im/im0252.png",
+        "im/im0253.png",
+        "im/im0254.png",
+        "im/im0255.png",
+        "im/im0256.png",
+        "im/im0257.png",
+        "im/im0258.png",
+        "im/im0259.png",
+        "im/im0260.png",
+        "im/im0261.png",
+        "im/im0262.png",
+        "im/im0263.png",
+        "im/im0264.png",
+        "im/im0265.png",
+        "im/im0266.png",
+        "im/im0267.png",
+        "im/im0268.png",
+        "im/im0269.png",
+        "im/im0270.png",
+        "im/im0271.png",
+        "im/im0272.png",
+        "im/im0273.png",
+        "im/im0274.png",
+        "im/im0275.png",
+        "im/im0276.png",
+        "im/im0277.png",
+        "im/im0278.png",
+        "im/im0279.png",
+        "im/im0280.png",
+        "im/im0281.png",
+        "im/im0282.png",
+        "im/im0283.png",
+        "im/im0284.png",
+        "im/im0285.png",
+        "im/im0286.png",
+        "im/im0287.png",
+        "im/im0288.png",
+        "im/im0289.png",
+        "im/im0290.png",
+        "im/im0291.png",
+        "im/im0292.png",
+        "im/im0293.png",
+        "im/im0294.png",
+        "im/im0295.png",
+        "im/im0296.png",
+        "im/im0297.png",
+        "im/im0298.png",
+        "im/im0299.png",
+        "im/im0300.png",
+        "im/im0301.png",
+        "im/im0302.png",
+        "im/im0303.png",
+        "im/im0304.png",
+        "im/im0305.png",
+        "im/im0306.png",
+        "im/im0307.png",
+        "im/im0308.png",
+        "im/im0309.png",
+        "im/im0310.png",
+        "im/im0311.png",
+        "im/im0312.png",
+        "im/im0313.png",
+        "im/im0314.png",
+        "im/im0315.png",
+        "im/im0316.png",
+        "im/im0317.png",
+        "im/im0318.png",
+        "im/im0319.png",
+        "im/im0320.png",
+        "im/im0321.png",
+        "im/im0322.png",
+        "im/im0323.png",
+        "im/im0324.png",
+        "im/im0325.png",
+        "im/im0326.png",
+        "im/im0327.png",
+        "im/im0328.png",
+        "im/im0329.png",
+        "im/im0330.png",
+        "im/im0331.png",
+        "im/im0332.png",
+        "im/im0333.png",
+        "im/im0334.png",
+        "im/im0335.png",
+        "im/im0336.png",
+        "im/im0337.png",
+        "im/im0338.png",
+        "im/im0339.png",
+        "im/im0340.png",
+        "im/im0341.png",
+        "im/im0342.png",
+        "im/im0343.png",
+        "im/im0344.png",
+        "im/im0345.png",
+        "im/im0346.png",
+        "im/im0347.png",
+        "im/im0348.png",
+        "im/im0349.png",
+        "im/im0350.png",
+        "im/im0351.png",
+        "im/im0352.png",
+        "im/im0353.png",
+        "im/im0354.png",
+        "im/im0355.png",
+        "im/im0356.png",
+        "im/im0357.png",
+        "im/im0358.png",
+        "im/im0359.png",
+        "im/im0360.png",
+        "im/im0361.png",
+        "im/im0362.png",
+        "im/im0363.png",
+        "im/im0364.png",
+        "im/im0365.png",
+        "im/im0366.png",
+        "im/im0367.png",
+        "im/im0368.png",
+        "im/im0369.png",
+        "im/im0370.png",
+        "im/im0371.png",
+        "im/im0372.png",
+        "im/im0373.png",
+        "im/im0374.png",
+        "im/im0375.png",
+        "im/im0376.png",
+        "im/im0377.png",
+        "im/im0378.png",
+        "im/im0379.png",
+        "im/im0380.png",
+        "im/im0381.png",
+        "im/im0382.png",
+        "im/im0383.png",
+        "im/im0384.png",
+        "im/im0385.png",
+        "im/im0386.png",
+        "im/im0387.png",
+        "im/im0388.png",
+        "im/im0389.png",
+        "im/im0390.png",
+        "im/im0391.png",
+        "im/im0392.png",
+        "im/im0393.png",
+        "im/im0394.png",
+        "im/im0395.png",
+        "im/im0396.png",
+        "im/im0397.png",
+        "im/im0398.png",
+        "im/im0399.png"
+      ],
+      "crop_yx": [
+        4096,
+        4096
+      ],
+      "operation": "identity",
+      "content_sha256": "11de5214b51919303d7cf8492278cb622bdf85487dfb4725e642136693d0a0de"
+    },
+    "asset_10012d2b7f31777dd202": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/train/seg_0064_0576_0640.h5",
+      "key": "main",
+      "content_sha256": "5420f8e7e26f0690b73f7c11ae4c80f03c1c6623d10cc4749f991f38425aed17"
+    },
+    "asset_11ae6f3d8465908feba2": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "<u8",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "neuron_fb-inner-groundtruth-with-context-x17342-y4052-z14332.tif",
+      "content_sha256": "863be7d38f3988f754f11d63ebba0c4418239c0581f8342b18f6b58ab10c9111"
+    },
+    "asset_11c5eafda4fada2257b3": {
+      "dataset": "syconn",
+      "shape": [
+        270,
+        376,
+        376
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_17.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "ea32cb1a96f20dd42dd19234d28e6d4297f44763b55a3df3aa97db2db480e024"
+    },
+    "asset_126790a54487673b338d": {
+      "dataset": "lucchi_robustness",
+      "shape": [
+        165,
+        768,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "lucchi",
+      "operation": "intensity_shift",
+      "member": "test_im.h5",
+      "key": "main",
+      "content_sha256": "671e68f0c0454da7373b557449017537dd644a4d46f67678e1489d5f3994f0da"
+    },
+    "asset_143ba937065bfd1530fe": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_11.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "14c81ccdf9dc22bb816f264955c8d2b46d451d5504a8f342a8a21242ac1ef9b0"
+    },
+    "asset_155735b66938d45f7f93": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/train/img_0192_0960_0832.h5",
+      "key": "main",
+      "content_sha256": "b4675ca59d857175015fdc633e9610915de99126244e2ff7d39bf031ad969f29"
+    },
+    "asset_15cfafb8ffecba296f0e": {
+      "dataset": "waspsyn",
+      "shape": [
+        600,
+        600,
+        600
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "test_set/test_sample1_vol0/img_zyx_5500-6100_6000-6600_1800-2400.h5",
+      "synapse_member": null,
+      "operation": "raw",
+      "content_sha256": "04d3ce690c62bc0698632be2090a5ca8e40733e0e5143923c99f51cb0e6dda2f"
+    },
+    "asset_162fbb723edbd5385863": {
+      "dataset": "waspsyn",
+      "shape": [
+        400,
+        400,
+        400
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "test_set/test_sample2_vol0/img_zyx_13070-13470_6940-7340_3370-3770.h5",
+      "synapse_member": null,
+      "operation": "raw",
+      "content_sha256": "0eec4003182140c5b221d728c580381b2cc3149b754aee149612e425b1c0af5b"
+    },
+    "asset_174f41f5cc9f9440a828": {
+      "dataset": "fib25",
+      "shape": [
+        250,
+        250,
+        250
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "tiff",
+      "source": "fib25_valid",
+      "member": "valid/InDistribution/FIB25-1/raw.tif",
+      "content_sha256": "f062872fc65f2f855f5dd2f652a1ebb412843b0bd7ab61267d59eb5678ce5453"
+    },
+    "asset_17a5f60469f8b682f9b0": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/train/img_0064_0576_0640.h5",
+      "key": "main",
+      "content_sha256": "563fc16927977a1692939e4fdbd1382bf36ecce41750204180b379ab0d58cc3a"
+    },
+    "asset_17bba888bed7e9ea3ef2": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol004_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "b2815475d3e1f1bc7052ff1c0c48028c53e387929487b6faac1692beb9e41145"
+    },
+    "asset_1844c004dad9a0f91544": {
+      "dataset": "waspsyn",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol3/img_zyx_5152-5568_3168-3584_8384-8800.h5",
+      "synapse_member": "training_set/train_sample3_vol3/syns_zyx_5152-5568_3168-3584_8384-8800.h5",
+      "operation": "mask",
+      "content_sha256": "d12edbb4701b031a1245ea28b873a95d4437753471e4bd01de8b2a3ffbad33af"
+    },
+    "asset_1a18b4d8364b6db96102": {
+      "dataset": "syconn",
+      "shape": [
+        152,
+        318,
+        570
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_26.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "6d93bc388017d6cd1afe5738c54a294a9502cf05e717076c7c6b95762c2a7400"
+    },
+    "asset_1a78ad05ca09f051585e": {
+      "dataset": "waspsyn",
+      "shape": [
+        261,
+        3
+      ],
+      "dtype": "<i8",
+      "chunks": [
+        261,
+        3
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol4/img_zyx_1920-2336_4832-5248_6528-6944.h5",
+      "synapse_member": "training_set/train_sample3_vol4/syns_zyx_1920-2336_4832-5248_6528-6944.h5",
+      "operation": "points",
+      "content_sha256": "83a64029c83a20c84d6a7c5465b96df802b71f5513211c45113b36477e2385dd"
+    },
+    "asset_1aac8d62c2faddbb5432": {
+      "dataset": "microns_pinky",
+      "shape": [
+        53,
+        1002,
+        868
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_pinky",
+      "member": "pinky_vol102_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "8ccfb1764f089ccfa2ce27172f8d7786901b32c79e8182dafa3e3bc2ebc21d63"
+    },
+    "asset_234d752851fc59ec7d87": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_3.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "fd846ca47a693ae516d14ebdb94476067883e6b4d8b5df3ef2a59d3efad3517f"
+    },
+    "asset_250ea33443044c70241d": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_7.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "2640a81f558c6d06b14d93291e5ace32b248b348d1c86ce6b958a15f19cab58c"
+    },
+    "asset_254befdff90f90a92554": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol005_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        1,
+        0
+      ],
+      "content_sha256": "2f59d49f5de410af2ad533c27f7c3e902fecefc5a15dc32c9b95c0e2bd1800e3"
+    },
+    "asset_25d9e3f57fd5308bdc37": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_25.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "ae461e53260c9dd38559331560f374ef3a16c610c85fea9a9eaea31f5971e668"
+    },
+    "asset_2993d21d92a705ceced2": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol003_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "3e5f3306018df9719de15f70d70b10dadb182382aa92ac70f50b64f9c1548f21"
+    },
+    "asset_2dbcfe20f09aca5223e9": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_28.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "eafd1fb1cd77f1deee24a9eacdba5ce7c06a59312538fb4117e2bb8833617246"
+    },
+    "asset_2e18c22c0a1b71898a1b": {
+      "dataset": "syconn",
+      "shape": [
+        194,
+        386,
+        290
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_27.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "3e125167641d4285fc7874d7e99c5080c7aa9d506bae7adf976f370db4b6b405"
+    },
+    "asset_2e829ddcaf2b1294df41": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/val/img_0320_0448_0832.h5",
+      "key": "main",
+      "content_sha256": "077cbd0d7f686cf0b5059755ba1df7adb0865cd9e6a15e1cdb10c5c562a132a8"
+    },
+    "asset_2efac3d43c387a6f690f": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_16.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "6bbcf293124d90aacefc9852659d183b36c62ad58475a18b970f009d374a300a"
+    },
+    "asset_30d010ea441af160936d": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol013_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "319c42d168c51674ae22d7f3d60ea8608bed80edb509a1590542e9e308779558"
+    },
+    "asset_341bc826dd6ad3f5087d": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_6.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "7e7dd408edd8dfa41e7f40a27de497049d4e924def446ea3bb6b515b1640705e"
+    },
+    "asset_34394cb4ed6e6a2f79c4": {
+      "dataset": "microns_basil",
+      "shape": [
+        115,
+        2560,
+        2560
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol002_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "00c99294c1866812b840f0323d93fdd818f16533f181e1b245b3229bbd47448c"
+    },
+    "asset_35064f5bc579e1638d1e": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "neuron_pb-groundtruth-with-context-x8472-y2372-z9372.tif",
+      "operation": "annotation_valid",
+      "content_sha256": "8bc438bdcc7c359ac3e558b532ac1e47bb641873d1b781d15bbea38cbf1dffee"
+    },
+    "asset_35ade4ab7fb8d27da9f6": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/train/img_0128_0448_0768.h5",
+      "key": "main",
+      "content_sha256": "b6b828d98787ce3d708b4f3d7f78887ec75fdf77fa515d10dfb606db69a686d0"
+    },
+    "asset_36070decbb20ccc1678e": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_2.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "3b31f4adf1f9ecd85e0edeee37559057171f6a00ed442505f10abb6f630ebd16"
+    },
+    "asset_397878456f67a8548961": {
+      "dataset": "fib25",
+      "shape": [
+        250,
+        250,
+        250
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "tiff",
+      "source": "fib25_valid",
+      "member": "valid/InDistribution/FIB25-2/raw.tif",
+      "content_sha256": "5d5b4de74f2991dac726eae0b2d2671bb6e9a6a2a929728368f16ab81866e773"
+    },
+    "asset_3f7954dbe4df55b8f4c7": {
+      "dataset": "microns_pinky",
+      "shape": [
+        144,
+        1536,
+        1536
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_pinky",
+      "member": "pinky_vol501_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "7f6b08d5fd9e1de578145dff3d896c2b3141dea37e4f1ff4b8708716759074e9"
+    },
+    "asset_4052e4fb923c559e89c8": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol005_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "7ba42914f31e18353d84f5230b944b6c1d57b2faa9d2b16aed12bc8f093ad3cd"
+    },
+    "asset_4086112dc6056fae08fa": {
+      "dataset": "microns_basil",
+      "shape": [
+        105,
+        1536,
+        1536
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol004_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "e131a74242eca77a13a64d21ad67c9040a519c16c9f9c7fb6dcdef75ef0dff2f"
+    },
+    "asset_4274914ccf88417baf14": {
+      "dataset": "microns_pinky",
+      "shape": [
+        48,
+        1462,
+        1170
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_pinky",
+      "member": "pinky_vol101_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "9aa768ceda7edc41076eeb6f445119d72021026c7ab8be5e08a899ec33fe0d97"
+    },
+    "asset_4358d75a4e3abab3aaed": {
+      "dataset": "waspsyn",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol1/img_zyx_3680-4096_2944-3360_4448-4864.h5",
+      "synapse_member": "training_set/train_sample3_vol1/syns_zyx_3680-4096_2944-3360_4448-4864.h5",
+      "operation": "mask",
+      "content_sha256": "1ffa531d02c5bf4766381565ec316c3bea198fc3f524efb1333dbeb2e32febbd"
+    },
+    "asset_43c027d96b6c26b376f3": {
+      "dataset": "waspsyn",
+      "shape": [
+        47,
+        3
+      ],
+      "dtype": "<i8",
+      "chunks": [
+        47,
+        3
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol3/img_zyx_5152-5568_3168-3584_8384-8800.h5",
+      "synapse_member": "training_set/train_sample3_vol3/syns_zyx_5152-5568_3168-3584_8384-8800.h5",
+      "operation": "points",
+      "content_sha256": "930cd9c48c097b1c876ececde5b38e02980300341dd94f3c85c0738e7733f09b"
+    },
+    "asset_44629c54ead14381e3a1": {
+      "dataset": "fib25",
+      "shape": [
+        250,
+        250,
+        250
+      ],
+      "dtype": "<u4",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "tiff",
+      "source": "fib25_valid",
+      "member": "valid/InDistribution/FIB25-2/label_0.tif",
+      "content_sha256": "85140c350ce667f36e628cce2b23ae630173525abdf89167119fc3c31a8ec477"
+    },
+    "asset_46015fcb006ee73de317": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/train/seg_0000_0576_0768.h5",
+      "key": "main",
+      "content_sha256": "ab642f6e8a7bfbb8afd411be8a72cb6aa444ffa2ba8ce1bd6977d09b89355a4d"
+    },
+    "asset_4689f80616ba2e8a7d54": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "<u8",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "neuron_fb-outer-groundtruth-with-context-x13542-y2462-z14332.tif",
+      "content_sha256": "c001daef93f98c4d0660a0f00936a0c24f1851f5dabe7ff4953a2a2ac54041e5"
+    },
+    "asset_476e1344f29943f69f75": {
+      "dataset": "microns_minnie",
+      "shape": [
+        38,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol008_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "ba38ecc7c76c36d787a515544c6bb3db8d7b20042208a965bdc768bf2b4a8129"
+    },
+    "asset_47abfd5dbad8022ac75d": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "<u8",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "neuron_eb-inner-groundtruth-with-context-x20172-y2322-z14332.tif",
+      "content_sha256": "fb807ef18e1767d9c9cde96899794288e76c294f5d67d17e0fb21ab743d90154"
+    },
+    "asset_487ed1fe31f22d05ee75": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol010_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "f2bd881f905347a8becbdaeb3137664436127f44fb6d1d3ab54229bdf9c51785"
+    },
+    "asset_4a805f77befe9158263b": {
+      "dataset": "waspsyn",
+      "shape": [
+        600,
+        600,
+        600
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "test_set/test_sample1_vol1/img_zyx_3400-4000_6962-7562_3865-4465.h5",
+      "synapse_member": null,
+      "operation": "raw",
+      "content_sha256": "01c80634027ca93dad85e51f42791aa27d8d827e0aa8ca813413abfc3eef4c91"
+    },
+    "asset_4b8055fc54b1189d5b88": {
+      "dataset": "waspsyn",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol2/img_zyx_3776-4192_6048-6464_9248-9664.h5",
+      "synapse_member": "training_set/train_sample3_vol2/syns_zyx_3776-4192_6048-6464_9248-9664.h5",
+      "operation": "mask",
+      "content_sha256": "67b79ca8c243d954a1d9fd8cf3a484ca1d6b1e77f8d0dfa14a634c4289dc496c"
+    },
+    "asset_4bf576561f6187286845": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_29.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "b78d2d4b3da8411c5748a91eb437a0e7e8f5a158808973181abf2345efa5bc78"
+    },
+    "asset_4d7c3401f9d06fbae757": {
+      "dataset": "waspsyn",
+      "shape": [
+        400,
+        410,
+        400
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol0/img_zyx_2217-2617_4038-4448_6335-6735.h5",
+      "synapse_member": "training_set/train_sample3_vol0/syns_zyx_2217-2617_4038-4448_6335-6735.h5",
+      "operation": "mask",
+      "content_sha256": "a2f9ee734477698c7e5290bd6058c87d640281cc4bbd63a0ca7854dc263682a8"
+    },
+    "asset_4e20fbf909c3c45911aa": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_4.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "25b4f522dec797343d656f1a576a64db5f0feedbb8c24a680b290dd8f271621d"
+    },
+    "asset_4f59bd80edadb6d88b8a": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "im_fb-inner-groundtruth-with-context-x17342-y4052-z14332.tif",
+      "content_sha256": "ba2d9a0a09a376e36c693bff7394223c8c2bf5c22df59333d20fa1cbabfcb7b4"
+    },
+    "asset_4f76739c40ec7eea07f5": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/val/img_0000_0640_0832.h5",
+      "key": "main",
+      "content_sha256": "0a184337abf5d745a2df10ebbdc5f16c66cbda2d47f015b1fd13d5bbb8126364"
+    },
+    "asset_51a593b74e9fbfcf1540": {
+      "dataset": "microns_minnie",
+      "shape": [
+        96,
+        769,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol018_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "1898d42c1446c7a7bc1fc14ed9ef82174dee128273a444866ff0f2c37adcc75b"
+    },
+    "asset_52d059ab12d0b14ca390": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_29.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "10288d0758a18eb63d89e94f507fdb054014fb9210ef6e6f688a9fb62019dd16"
+    },
+    "asset_5529c69cf98a6e872552": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_25.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "08e45d0d5c7b1872882b7b4440166838deea6a80ea8fceb6c0c190957ce5074c"
+    },
+    "asset_579964d1d5b1e9e7cafa": {
+      "dataset": "microns_basil",
+      "shape": [
+        115,
+        2560,
+        2560
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol002_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "bbbf569f574044e389776860a1b34f2f6a0db2475462ec8dc8d84fe096602d15"
+    },
+    "asset_586f3c01cf4211eebd82": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "neuron_eb-inner-groundtruth-with-context-x20172-y2322-z14332.tif",
+      "operation": "annotation_valid",
+      "content_sha256": "8bc438bdcc7c359ac3e558b532ac1e47bb641873d1b781d15bbea38cbf1dffee"
+    },
+    "asset_59cfe9c5accdf049ad08": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/train/seg_0064_0960_0896.h5",
+      "key": "main",
+      "content_sha256": "12c9c25e79febdf2f2da1d893526bdf996e1544ffbba9a18c357a50c5b0ce1b7"
+    },
+    "asset_5a1087e03446e9738a26": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/train/img_0320_0640_0896.h5",
+      "key": "main",
+      "content_sha256": "897fa2b22b959c6d61f43b9fd3e1f5d9009c0c59e0837f3df4f4988a814b0863"
+    },
+    "asset_5b79309ae32cef1e71a5": {
+      "dataset": "ac3ac4_kasthuri",
+      "shape": [
+        256,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "png_stack",
+      "source": "ac3ac4",
+      "members": [
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0000.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0001.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0002.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0003.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0004.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0005.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0006.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0007.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0008.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0009.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0010.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0011.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0012.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0013.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0014.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0015.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0016.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0017.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0018.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0019.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0020.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0021.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0022.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0023.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0024.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0025.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0026.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0027.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0028.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0029.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0030.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0031.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0032.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0033.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0034.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0035.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0036.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0037.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0038.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0039.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0040.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0041.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0042.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0043.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0044.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0045.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0046.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0047.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0048.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0049.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0050.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0051.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0052.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0053.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0054.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0055.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0056.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0057.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0058.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0059.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0060.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0061.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0062.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0063.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0064.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0065.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0066.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0067.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0068.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0069.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0070.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0071.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0072.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0073.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0074.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0075.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0076.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0077.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0078.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0079.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0080.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0081.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0082.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0083.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0084.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0085.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0086.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0087.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0088.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0089.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0090.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0091.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0092.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0093.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0094.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0095.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0096.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0097.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0098.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0099.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0100.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0101.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0102.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0103.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0104.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0105.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0106.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0107.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0108.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0109.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0110.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0111.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0112.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0113.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0114.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0115.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0116.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0117.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0118.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0119.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0120.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0121.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0122.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0123.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0124.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0125.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0126.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0127.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0128.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0129.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0130.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0131.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0132.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0133.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0134.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0135.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0136.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0137.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0138.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0139.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0140.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0141.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0142.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0143.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0144.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0145.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0146.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0147.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0148.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0149.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0150.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0151.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0152.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0153.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0154.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0155.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0156.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0157.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0158.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0159.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0160.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0161.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0162.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0163.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0164.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0165.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0166.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0167.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0168.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0169.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0170.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0171.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0172.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0173.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0174.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0175.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0176.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0177.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0178.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0179.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0180.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0181.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0182.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0183.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0184.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0185.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0186.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0187.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0188.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0189.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0190.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0191.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0192.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0193.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0194.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0195.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0196.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0197.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0198.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0199.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0200.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0201.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0202.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0203.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0204.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0205.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0206.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0207.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0208.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0209.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0210.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0211.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0212.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0213.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0214.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0215.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0216.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0217.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0218.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0219.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0220.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0221.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0222.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0223.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0224.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0225.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0226.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0227.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0228.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0229.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0230.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0231.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0232.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0233.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0234.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0235.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0236.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0237.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0238.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0239.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0240.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0241.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0242.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0243.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0244.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0245.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0246.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0247.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0248.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0249.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0250.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0251.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0252.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0253.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0254.png",
+        "AC3/ac3_EM/Thousand_highmag_256slices_2kcenter_1k_inv_0255.png"
+      ],
+      "operation": "identity",
+      "content_sha256": "3b9e3b4daddcf3fa9709307e4045b562af856fcf12ecaf25aa7359fc2724cc04"
+    },
+    "asset_5ba19b20ce1a3e688190": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol014_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "35e8f133b7fe9df9c3f84d0bd62d109cd262bc2f1ffa9c80032942502a6dbfc3"
+    },
+    "asset_5be0fd066370573ad85a": {
+      "dataset": "microns_basil",
+      "shape": [
+        48,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol008_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "41737f33fb5d1faaed0a24d5369f5c04f074782b07261be2dd922d2553998b56"
+    },
+    "asset_5d2e5fd157513ac14b26": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "neuron_fb-inner-groundtruth-with-context-x17342-y4052-z14332.tif",
+      "operation": "annotation_valid",
+      "content_sha256": "8bc438bdcc7c359ac3e558b532ac1e47bb641873d1b781d15bbea38cbf1dffee"
+    },
+    "asset_5dff16e5b83f15926c1a": {
+      "dataset": "microns_minnie",
+      "shape": [
+        96,
+        769,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol018_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "35adff1a298cec4425c7e02f0bdc89dbcdbd2a827d5d37c334eb1150beb8cf1e"
+    },
+    "asset_5e168c316487fdc36158": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol015_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        1
+      ],
+      "content_sha256": "784205c1691d8cf52d6b93d6b3314f35bef0d8ee0eda9fd5a852843993a5435d"
+    },
+    "asset_5e978ba8cb02c38cb60d": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/val/img_0256_0640_1088.h5",
+      "key": "main",
+      "content_sha256": "ca01962b2ca45e08485b63ff8ce04f74d82bde5cb6f67d9cc0a072d6e0d5f78b"
+    },
+    "asset_6360ac3132b78a06f32f": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_12.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "fc9524d712bea22d786f6ade9ac8629858d7a559f1ea94267f9a0daf09476b92"
+    },
+    "asset_6383af1909a6961a98d5": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        769
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol001_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "8edc4f994f8499bc0f52e61e2ac2db396001e3b1af13ba032fcd2304e550fc14"
+    },
+    "asset_63e4e3abccc2d30d4c6a": {
+      "dataset": "waspsyn",
+      "shape": [
+        400,
+        410,
+        400
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol0/img_zyx_2217-2617_4038-4448_6335-6735.h5",
+      "synapse_member": "training_set/train_sample3_vol0/syns_zyx_2217-2617_4038-4448_6335-6735.h5",
+      "operation": "raw",
+      "content_sha256": "be712f7c7851acbaa3173c4b5492f5956517e77891a6a34cc788f5d470171050"
+    },
+    "asset_646145cb2b45a81c143b": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/val/seg_0000_0640_0832.h5",
+      "key": "main",
+      "content_sha256": "a885c68ade75f742af82764d8f6459de1737edd2c2a1d913d6b5a230eeeddf6e"
+    },
+    "asset_6480832c0c4e6d518d70": {
+      "dataset": "microns_basil",
+      "shape": [
+        56,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol011_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "a8bb3ab808cc045c14f4d35c445a9001592293ff804c8dee4008bdac966812b2"
+    },
+    "asset_6d4797070e14d5db9433": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol010_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "cd28bd22b30152680aeb1b09d31cb1960505dc418702783346af1be31068ad99"
+    },
+    "asset_6e4f6822b29b2b00256b": {
+      "dataset": "ac3ac4_kasthuri",
+      "shape": [
+        100,
+        1024,
+        1024
+      ],
+      "dtype": "<u4",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "png_stack",
+      "source": "ac3ac4",
+      "members": [
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0001.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0002.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0003.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0004.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0005.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0006.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0007.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0008.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0009.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0010.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0011.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0012.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0013.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0014.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0015.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0016.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0017.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0018.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0019.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0020.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0021.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0022.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0023.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0024.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0025.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0026.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0027.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0028.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0029.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0030.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0031.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0032.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0033.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0034.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0035.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0036.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0037.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0038.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0039.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0040.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0041.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0042.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0043.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0044.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0045.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0046.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0047.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0048.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0049.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0050.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0051.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0052.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0053.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0054.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0055.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0056.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0057.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0058.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0059.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0060.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0061.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0062.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0063.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0064.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0065.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0066.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0067.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0068.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0069.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0070.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0071.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0072.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0073.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0074.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0075.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0076.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0077.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0078.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0079.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0080.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0081.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0082.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0083.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0084.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0085.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0086.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0087.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0088.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0089.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0090.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0091.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0092.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0093.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0094.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0095.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0096.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0097.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0098.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0099.png",
+        "AC4/ac4_seg_dbsynapses/ac4_dbsynapses_s0100.png"
+      ],
+      "operation": "packed_rgb",
+      "content_sha256": "bd892138c91ce204689d2a33eedee4e8b97511fd6a6f79a4794f6c5c09e9375a"
+    },
+    "asset_6ec76cc9fac4dbd8a77e": {
+      "dataset": "waspsyn",
+      "shape": [
+        600,
+        600,
+        600
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "test_set/test_sample2_vol2/img_zyx_6800-7400_1800-2400_4200-4800.h5",
+      "synapse_member": null,
+      "operation": "raw",
+      "content_sha256": "9b74a4f1b017d5330c5d943309b08b3f386861663fe20958bf9a42a537dcb0c6"
+    },
+    "asset_709353d7ca5870880179": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "im_fb-outer-groundtruth-with-context-x13542-y2462-z14332.tif",
+      "content_sha256": "8fc19ad96670e3b282ab16f289613a6558574b5a0f0850c4618b86ddbefa9096"
+    },
+    "asset_711fbf04be2cef6797b4": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/val/img_0064_0704_0832.h5",
+      "key": "main",
+      "content_sha256": "18608609b09aba79385c15cf87489db9e81d756099e1efd56f47b051d6b53056"
+    },
+    "asset_713b471dbf3f387e5bc6": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/train/img_0064_0960_0896.h5",
+      "key": "main",
+      "content_sha256": "890edbd33e290a22ea8065c500d2ec832d7679e42027a4f62474b7b9eef8ca2f"
+    },
+    "asset_72fbd8f9a551a73c5a93": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_19.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "859e50dfb12c468ae2a4ba8df6755247e54b6559494f940e874292ef69f567d5"
+    },
+    "asset_741d141224f336f17060": {
+      "dataset": "microns_basil",
+      "shape": [
+        96,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol003_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "38cee6906bf6690cd791a186074f0fae953f5d23c4370f4473ce769371ac2903"
+    },
+    "asset_760e32df334eafd2c52a": {
+      "dataset": "microns_basil",
+      "shape": [
+        67,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol005_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "2fdf08a94ff0569537d326ae9389d59510e4e00b833e003e6a1f0fc67d21dc52"
+    },
+    "asset_773983300b18d21a24f4": {
+      "dataset": "lucchi",
+      "shape": [
+        165,
+        768,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "lucchi",
+      "operation": "identity",
+      "member": "test_im.h5",
+      "key": "main",
+      "content_sha256": "82c7ad7059f66349a6ed6392120b783c8170a37d6972b5ed251e797d1901b2b6"
+    },
+    "asset_77ed9946e7c70096b201": {
+      "dataset": "microns_pinky",
+      "shape": [
+        256,
+        2048,
+        2048
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_pinky",
+      "member": "pinky_vol201_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "08a010e61c7b33649c58a09eab74efc98f0ed12571e1d2d72d0a9d7e32854b67"
+    },
+    "asset_7b5bbc1a6a0a398fd82a": {
+      "dataset": "waspsyn",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol4/img_zyx_1920-2336_4832-5248_6528-6944.h5",
+      "synapse_member": "training_set/train_sample3_vol4/syns_zyx_1920-2336_4832-5248_6528-6944.h5",
+      "operation": "raw",
+      "content_sha256": "36edac4b88588838385a864e568c39ec61d9bd4505e08a6e0fa4b464fd99cdb0"
+    },
+    "asset_7cbe1d85a8647d2e90bb": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_2.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "e602f98a97661ca6bd432ef4b677d113cc93862d44834e11ff82edc2e98b3911"
+    },
+    "asset_7dfa886a8331d29d7fe0": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/train/seg_0128_0384_0768.h5",
+      "key": "main",
+      "content_sha256": "678e86a3a2a78f23c02f71e514bb251483c7013718a83810228ca5d8981a9c16"
+    },
+    "asset_7e427ef7e80eac64c677": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "neuron_eb-outer-groundtruth-with-context-x20532-y3512-z14332.tif",
+      "operation": "annotation_valid",
+      "content_sha256": "8bc438bdcc7c359ac3e558b532ac1e47bb641873d1b781d15bbea38cbf1dffee"
+    },
+    "asset_7ea9684cd894269396d8": {
+      "dataset": "waspsyn",
+      "shape": [
+        600,
+        600,
+        600
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "test_set/test_sample1_vol2/img_zyx_3166-3766_7531-8131_2440-3040.h5",
+      "synapse_member": null,
+      "operation": "raw",
+      "content_sha256": "0e2ef3dca569c7c2fbb936838b610b3853d9b3fc64c92536ddd7cd83f8c79c7f"
+    },
+    "asset_802fce5f80310467ffdb": {
+      "dataset": "microns_pinky",
+      "shape": [
+        256,
+        2048,
+        2048
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_pinky",
+      "member": "pinky_vol201_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "e2b399764f7020863b16b5c5852bc24e7c1f39c7de333a1a049ab0a6220125ff"
+    },
+    "asset_815f8d938c74d28a4487": {
+      "dataset": "microns_minnie",
+      "shape": [
+        72,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol026_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "0ceae4c82b7afc82c39aef3129e255d3625c4f3d200a4e4a8eda81997ee674ad"
+    },
+    "asset_81bfaf17bbc6dece5a1a": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/train/seg_0128_0448_0768.h5",
+      "key": "main",
+      "content_sha256": "cb891011ce68daa395ddf507895dc0814495c590dcff7208f29a1d4be98617a9"
+    },
+    "asset_82e8585926802cca1990": {
+      "dataset": "lucchi",
+      "shape": [
+        165,
+        768,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "lucchi",
+      "operation": "binary",
+      "member": "train_mito.h5",
+      "key": "main",
+      "content_sha256": "2d930068c145096605b19f2f702c922c18bb6ceee74c3b1d8dbc89f9424f41b7"
+    },
+    "asset_837dacf2c4328727ca9d": {
+      "dataset": "microns_pinky",
+      "shape": [
+        48,
+        912,
+        862
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_pinky",
+      "member": "pinky_vol103_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "2eb4f53ede475c6d19f4c59815ddde52cfc57e9a395dba28c7484aabe904b93f"
+    },
+    "asset_838541152624e30cde81": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/val/img_0256_0384_0832.h5",
+      "key": "main",
+      "content_sha256": "afb290771d3fc832be1be80517cadc6b50d536aeada23025ed8e820fafd14e2f"
+    },
+    "asset_83fe2130ca3f6e8a61b0": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol004_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "08d5561beff6c5d86779edc0b0e6bff21b6e0919995f8871992ff343bdad904f"
+    },
+    "asset_84d9a73c0dd502f29bad": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "im_eb-outer-groundtruth-with-context-x20532-y3512-z14332.tif",
+      "content_sha256": "725c343c9fa9c64f214424435663340b0d735fb83b04cc2a74b5aed2ee58e3f7"
+    },
+    "asset_85f9ff4ebe6712311529": {
+      "dataset": "hemibrain",
+      "shape": [
+        512,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "im_lh-groundtruth-with-context-x7737-y20781-z12444.tif",
+      "content_sha256": "8d13c3cf816672368d19a4253c027cd0eb19024940a6cb45fdc91d67f057e335"
+    },
+    "asset_86af67190c7045f9d417": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/train/img_0064_0448_0960.h5",
+      "key": "main",
+      "content_sha256": "ea7a955004ee543a00aae6cb25bfd6a75ab2d21abc9b62a0d5a663dab8059190"
+    },
+    "asset_86c7ae99a4639c4e73fa": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        769
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol001_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "2bbf8c13a8205b0ad9713c8ab46aa5724e287b9705c507fe04a9fc2441df8e05"
+    },
+    "asset_87695877341b5ae2223f": {
+      "dataset": "microns_minnie",
+      "shape": [
+        68,
+        1024,
+        1025
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol019_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "282cef28933dae0846734b671241d33fffe0d572348529eaffebb650336f9a26"
+    },
+    "asset_882814dec3c07bb5fab8": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_13.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "b7a524efbf66442e9b8dc7be4c8d722dc65e1faa6b415c9f50d3d6e1cf9674d0"
+    },
+    "asset_899c53e811b124d97e74": {
+      "dataset": "waspsyn",
+      "shape": [
+        400,
+        400,
+        400
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "test_set/test_sample3_vol0/img_zyx_945-1345_3247-3647_4643-5043.h5",
+      "synapse_member": null,
+      "operation": "raw",
+      "content_sha256": "45cab0c1e4568b23b9c8c75e95f391debc05d467d6757763ddbbb580c558406d"
+    },
+    "asset_8e9ce305c3b1c453d2c5": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_28.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "6737b2ed0cea91bde9f8266d7b2faaa13fdbe87777d13eabbab273c59415aa14"
+    },
+    "asset_8f817af1aa1a6d7ffa00": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/train/seg_0064_0384_0832.h5",
+      "key": "main",
+      "content_sha256": "3db43803586abdc9578bd8614a70be0729896af8c99faea98e5987dc70da167a"
+    },
+    "asset_915608ee3191995194de": {
+      "dataset": "syconn",
+      "shape": [
+        228,
+        276,
+        282
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_22.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "848b07aff4fd5c6887456903ae3924eeabd4e6fad584da2d599e8fe6e7901ce3"
+    },
+    "asset_91968b588ab80d8454d5": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/val/img_0256_0896_0768.h5",
+      "key": "main",
+      "content_sha256": "db2db0d52f108b7cab4a6c63018dd6402d37c816be88c02a08330f809a921960"
+    },
+    "asset_95614e5a1fd69bb02fc7": {
+      "dataset": "microns_minnie",
+      "shape": [
+        68,
+        1025,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol020_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "cd866c1106f27516a717d33b1b24d65046ae3f5683094247acbf0581f58921aa"
+    },
+    "asset_9656175855596a89f08a": {
+      "dataset": "mitoemv1",
+      "shape": [
+        100,
+        4096,
+        4096
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        1024,
+        1024
+      ],
+      "format": "png_stack",
+      "source": "em30_H",
+      "members": [
+        "im_pad/im0400.png",
+        "im_pad/im0401.png",
+        "im_pad/im0402.png",
+        "im_pad/im0403.png",
+        "im_pad/im0404.png",
+        "im_pad/im0405.png",
+        "im_pad/im0406.png",
+        "im_pad/im0407.png",
+        "im_pad/im0408.png",
+        "im_pad/im0409.png",
+        "im_pad/im0410.png",
+        "im_pad/im0411.png",
+        "im_pad/im0412.png",
+        "im_pad/im0413.png",
+        "im_pad/im0414.png",
+        "im_pad/im0415.png",
+        "im_pad/im0416.png",
+        "im_pad/im0417.png",
+        "im_pad/im0418.png",
+        "im_pad/im0419.png",
+        "im_pad/im0420.png",
+        "im_pad/im0421.png",
+        "im_pad/im0422.png",
+        "im_pad/im0423.png",
+        "im_pad/im0424.png",
+        "im_pad/im0425.png",
+        "im_pad/im0426.png",
+        "im_pad/im0427.png",
+        "im_pad/im0428.png",
+        "im_pad/im0429.png",
+        "im_pad/im0430.png",
+        "im_pad/im0431.png",
+        "im_pad/im0432.png",
+        "im_pad/im0433.png",
+        "im_pad/im0434.png",
+        "im_pad/im0435.png",
+        "im_pad/im0436.png",
+        "im_pad/im0437.png",
+        "im_pad/im0438.png",
+        "im_pad/im0439.png",
+        "im_pad/im0440.png",
+        "im_pad/im0441.png",
+        "im_pad/im0442.png",
+        "im_pad/im0443.png",
+        "im_pad/im0444.png",
+        "im_pad/im0445.png",
+        "im_pad/im0446.png",
+        "im_pad/im0447.png",
+        "im_pad/im0448.png",
+        "im_pad/im0449.png",
+        "im_pad/im0450.png",
+        "im_pad/im0451.png",
+        "im_pad/im0452.png",
+        "im_pad/im0453.png",
+        "im_pad/im0454.png",
+        "im_pad/im0455.png",
+        "im_pad/im0456.png",
+        "im_pad/im0457.png",
+        "im_pad/im0458.png",
+        "im_pad/im0459.png",
+        "im_pad/im0460.png",
+        "im_pad/im0461.png",
+        "im_pad/im0462.png",
+        "im_pad/im0463.png",
+        "im_pad/im0464.png",
+        "im_pad/im0465.png",
+        "im_pad/im0466.png",
+        "im_pad/im0467.png",
+        "im_pad/im0468.png",
+        "im_pad/im0469.png",
+        "im_pad/im0470.png",
+        "im_pad/im0471.png",
+        "im_pad/im0472.png",
+        "im_pad/im0473.png",
+        "im_pad/im0474.png",
+        "im_pad/im0475.png",
+        "im_pad/im0476.png",
+        "im_pad/im0477.png",
+        "im_pad/im0478.png",
+        "im_pad/im0479.png",
+        "im_pad/im0480.png",
+        "im_pad/im0481.png",
+        "im_pad/im0482.png",
+        "im_pad/im0483.png",
+        "im_pad/im0484.png",
+        "im_pad/im0485.png",
+        "im_pad/im0486.png",
+        "im_pad/im0487.png",
+        "im_pad/im0488.png",
+        "im_pad/im0489.png",
+        "im_pad/im0490.png",
+        "im_pad/im0491.png",
+        "im_pad/im0492.png",
+        "im_pad/im0493.png",
+        "im_pad/im0494.png",
+        "im_pad/im0495.png",
+        "im_pad/im0496.png",
+        "im_pad/im0497.png",
+        "im_pad/im0498.png",
+        "im_pad/im0499.png"
+      ],
+      "crop_yx": [
+        4096,
+        4096
+      ],
+      "operation": "identity",
+      "content_sha256": "df6f555bcfe4e693c11a30dd4378218c5ccf7425ef6cfe292dd0239412a9032a"
+    },
+    "asset_9bb8d623343acdf67e17": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/train/img_0064_0384_0832.h5",
+      "key": "main",
+      "content_sha256": "f3db3e08e81d66d8b581548af0f0cb5c488ba421754ce0a89c5a7591e8974cc9"
+    },
+    "asset_9c0422a9606179f3131c": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_24.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "f18b0e63d819d1ddb85c8ff6eeb1b7a4ff5a359aee94b2697ba2df7a4d432bfc"
+    },
+    "asset_9c22aec31db1f569527e": {
+      "dataset": "ac3ac4_kasthuri",
+      "shape": [
+        256,
+        1024,
+        1024
+      ],
+      "dtype": "<u4",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "png_stack",
+      "source": "ac3ac4",
+      "members": [
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0001.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0002.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0003.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0004.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0005.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0006.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0007.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0008.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0009.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0010.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0011.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0012.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0013.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0014.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0015.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0016.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0017.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0018.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0019.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0020.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0021.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0022.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0023.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0024.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0025.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0026.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0027.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0028.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0029.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0030.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0031.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0032.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0033.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0034.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0035.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0036.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0037.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0038.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0039.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0040.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0041.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0042.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0043.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0044.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0045.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0046.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0047.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0048.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0049.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0050.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0051.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0052.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0053.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0054.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0055.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0056.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0057.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0058.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0059.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0060.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0061.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0062.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0063.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0064.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0065.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0066.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0067.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0068.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0069.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0070.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0071.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0072.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0073.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0074.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0075.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0076.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0077.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0078.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0079.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0080.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0081.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0082.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0083.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0084.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0085.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0086.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0087.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0088.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0089.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0090.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0091.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0092.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0093.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0094.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0095.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0096.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0097.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0098.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0099.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0100.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0101.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0102.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0103.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0104.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0105.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0106.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0107.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0108.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0109.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0110.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0111.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0112.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0113.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0114.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0115.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0116.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0117.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0118.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0119.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0120.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0121.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0122.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0123.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0124.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0125.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0126.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0127.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0128.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0129.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0130.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0131.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0132.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0133.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0134.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0135.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0136.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0137.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0138.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0139.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0140.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0141.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0142.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0143.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0144.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0145.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0146.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0147.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0148.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0149.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0150.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0151.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0152.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0153.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0154.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0155.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0156.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0157.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0158.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0159.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0160.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0161.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0162.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0163.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0164.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0165.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0166.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0167.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0168.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0169.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0170.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0171.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0172.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0173.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0174.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0175.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0176.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0177.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0178.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0179.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0180.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0181.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0182.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0183.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0184.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0185.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0186.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0187.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0188.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0189.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0190.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0191.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0192.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0193.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0194.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0195.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0196.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0197.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0198.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0199.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0200.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0201.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0202.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0203.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0204.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0205.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0206.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0207.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0208.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0209.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0210.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0211.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0212.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0213.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0214.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0215.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0216.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0217.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0218.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0219.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0220.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0221.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0222.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0223.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0224.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0225.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0226.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0227.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0228.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0229.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0230.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0231.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0232.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0233.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0234.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0235.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0236.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0237.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0238.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0239.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0240.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0241.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0242.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0243.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0244.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0245.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0246.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0247.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0248.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0249.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0250.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0251.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0252.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0253.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0254.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0255.png",
+        "AC3/ac3_dbsynapse_images/ac3_dbsynapses_s0256.png"
+      ],
+      "operation": "packed_rgb",
+      "content_sha256": "5d207f8aa8fd52e78a13331494f254cd53d269f4c73111b7641e69e2136230d7"
+    },
+    "asset_9fe5a12ad724210f18d2": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/train/seg_0192_0960_0832.h5",
+      "key": "main",
+      "content_sha256": "974df25cc81bd19dad374353dd61e76b166189c746f4d15021e3ff1e2fcbdcf7"
+    },
+    "asset_9ff9a89da03c90c22ae4": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol009_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "83f7b377f7dd933905dc8f8fb298c9fe9cacb424d47cba5e089533ac235c6d2d"
+    },
+    "asset_a19b52f03367256a682a": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        438,
+        422
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_18.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "2e9ab86060831350f5d3bccd4901a0591e71fd95489959d05cfaa6d2a5cee075"
+    },
+    "asset_a3d0c8cb6f91e5196388": {
+      "dataset": "microns_minnie",
+      "shape": [
+        72,
+        769,
+        769
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol027_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "d16b9b464d8d804453ed5a12445bbe44e0291e4b2f77232277b9b850339e8211"
+    },
+    "asset_a56c5e0bf9b513dc2ccd": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol014_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "222115351c5e0ff0ecb740707b9f7b6f948728758edc838cd6fcd3277bd68687"
+    },
+    "asset_a86b1f04ae0ab4af6a7f": {
+      "dataset": "microns_basil",
+      "shape": [
+        67,
+        1024,
+        1024
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol005_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "8097affff3bac1ae3b27c1a356aa585b2c29b99f44bb2901ed2913de7b5f41c5"
+    },
+    "asset_a8b18d70e5e7180c610f": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_14.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "32ea470d056a0b73cfdc9251cd2c57367aedeaded0afb517f9fa8f943ff60817"
+    },
+    "asset_a9a5fdc93b3f81fa1110": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_9.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "56728f6066e5c6a68652a7235f6493d27a357031af972bcc2b0f4a76412b36ff"
+    },
+    "asset_ab8918565b1b380e64ec": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/val/img_0000_0768_1024.h5",
+      "key": "main",
+      "content_sha256": "d7ac1f767cff1dce8e5b53d8ed9b9f8f92ebd86367461ec042a2a09e8736650c"
+    },
+    "asset_abf57d402f08c9e866cd": {
+      "dataset": "waspsyn",
+      "shape": [
+        295,
+        3
+      ],
+      "dtype": "<i8",
+      "chunks": [
+        295,
+        3
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol0/img_zyx_2217-2617_4038-4448_6335-6735.h5",
+      "synapse_member": "training_set/train_sample3_vol0/syns_zyx_2217-2617_4038-4448_6335-6735.h5",
+      "operation": "points",
+      "content_sha256": "8e0391bd2daa3c314e44d9e1f39e9bd12ed99f52b96428fb853f18dfb8a239d0"
+    },
+    "asset_aeb85e87ef3ec98dc577": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "im_eb-inner-groundtruth-with-context-x20172-y2322-z14332.tif",
+      "content_sha256": "47a81b54f10276c0e24270c26c6befc1c24b422451cf9958ba09fd54ba5ddc4a"
+    },
+    "asset_af580e6fcef1917c630e": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "<u8",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "neuron_pb-groundtruth-with-context-x8472-y2372-z9372.tif",
+      "content_sha256": "1673699acb9972f5fb4f301152a3ac12d299eee2c14b4255fe29f5527fe568ee"
+    },
+    "asset_afb0260dabce778748f8": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol003_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "4d82e2d10016f5a277b740ed3d79fae70e12bcc819d996c65aeabe4e2624591c"
+    },
+    "asset_b17c3edeb1c67b46f423": {
+      "dataset": "microns_pinky",
+      "shape": [
+        53,
+        1002,
+        868
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_pinky",
+      "member": "pinky_vol102_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "ba73340f13a17a38afd71463daa2e1eaa2bdcda00d544b30ca8f3bfd82c6b88d"
+    },
+    "asset_b2147a60f36a632f57dc": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_20.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "7ffcfe496a651057eda8a47a0a34f2fbb3a5fbf352d9e65914fea6a37858a070"
+    },
+    "asset_b394210a829998d4972a": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "<u8",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "neuron_eb-outer-groundtruth-with-context-x20532-y3512-z14332.tif",
+      "content_sha256": "8765c4a1612475c27241a395c99e9094e9eeae9f33b468183f5d34eae5533606"
+    },
+    "asset_b5574efabd10a2acb552": {
+      "dataset": "microns_pinky",
+      "shape": [
+        48,
+        1462,
+        1170
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_pinky",
+      "member": "pinky_vol101_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "71ee523ac27822d43b4705de8705ca5736202a37203b1aba86a4aa2c5d3e5d45"
+    },
+    "asset_b78cbfd4df1f9b84cdf4": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_6.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "4954a844b1bd701214edfe559d5e65cdbf0cde227689a5b57a17c6c18853e7eb"
+    },
+    "asset_b7ddb3d20abd3eb45a9f": {
+      "dataset": "microns_pinky",
+      "shape": [
+        58,
+        1388,
+        1112
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_pinky",
+      "member": "pinky_vol104_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "0c400b7a42d7e6854576053145f170cd697466cd28cf243586ec8e8fbbf73562"
+    },
+    "asset_b81e8dd9a45e1f56e763": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/train/img_0000_0576_0768.h5",
+      "key": "main",
+      "content_sha256": "5a0e65aae58e441b88593eac238b4084835ab0ceee65ac769b402fa5531c5dfc"
+    },
+    "asset_b8f5f4867357878642e0": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "neuron_pb-groundtruth-with-context-x8472-y2892-z9372.tif",
+      "operation": "annotation_valid",
+      "content_sha256": "8bc438bdcc7c359ac3e558b532ac1e47bb641873d1b781d15bbea38cbf1dffee"
+    },
+    "asset_ba41cea9ed7c7e7c6c17": {
+      "dataset": "syconn",
+      "shape": [
+        80,
+        220,
+        454
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        220,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_21.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "7eaed19f3eeb891488543907002a2f49d262b36f6c595f416e691a9edb2247be"
+    },
+    "asset_bad17b0c1a782df768d6": {
+      "dataset": "syconn",
+      "shape": [
+        228,
+        276,
+        282
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_22.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "23b9b14262dfd4eb8727fb19220ed7c7a938186987a2f97db70510f5ef188bb9"
+    },
+    "asset_bb3dbb315cf9e6de57a9": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_8.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "46932c944ed85202ecc0bcc290e05f44a8deef84d9c76fd6c63210a7e0a04579"
+    },
+    "asset_be3e5a8e8d32d26069b1": {
+      "dataset": "syconn",
+      "shape": [
+        80,
+        220,
+        454
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        220,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_21.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "c3019edbf95e547233a639767e3baa76f6d813488ba5cfa51f94632c63d3694a"
+    },
+    "asset_c05ad1ec151e8cc9033c": {
+      "dataset": "microns_minnie",
+      "shape": [
+        38,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol008_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "5caeb1d0768fc036a8726b6c23688af526cd480d7a8c098717e36741908f7bca"
+    },
+    "asset_c1d4fc99abe18df4b9e6": {
+      "dataset": "hemibrain",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "<u8",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "format": "tiff",
+      "source": "hemibrain",
+      "member": "neuron_pb-groundtruth-with-context-x8472-y2892-z9372.tif",
+      "content_sha256": "cdba115439295c9c3a0b898a97206faa366ca15d66b9dac86b8f506c78cbb2b0"
+    },
+    "asset_c23356088c53203c7728": {
+      "dataset": "cremi",
+      "shape": [
+        125,
+        1250,
+        1250
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "cremi_B",
+      "key": "volumes/raw",
+      "content_sha256": "9aa7013f15d3aaa09a0e9d680df9d2b3e44f8828dada73560762fbe6d1fd793e"
+    },
+    "asset_c26b865edb38132bff1a": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/train/img_0000_0704_0832.h5",
+      "key": "main",
+      "content_sha256": "68a42e102f9507c12d1a9d8e3c005b0d5c8dc7418d29af603e063ad9cda2ff08"
+    },
+    "asset_c485cd263c829a012f0d": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/val/img_0064_0768_0512.h5",
+      "key": "main",
+      "content_sha256": "269c229a627f9849ad2955f6a8f4226dec5ee54ba7d3a6adfd262ab04baabeb3"
+    },
+    "asset_c743a1b48f479586d784": {
+      "dataset": "lucchi",
+      "shape": [
+        165,
+        768,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "lucchi",
+      "operation": "identity",
+      "member": "train_im.h5",
+      "key": "main",
+      "content_sha256": "45d77f092b5c6fbad62cb406f465e0a665f1636eae8b76b2f9c46a1dab142faf"
+    },
+    "asset_c82be01fbb34e99bada7": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/train/seg_0192_0448_0832.h5",
+      "key": "main",
+      "content_sha256": "b287c3c7be7fa5d7a6f91371fa1a23dbfa9c34d712c4802236c6f4292c9b2b3f"
+    },
+    "asset_c861c5555736280310a2": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_1.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "665c80de13fdaa6822c180995566ef4a62f36057cafbf9b24921c43f48324d7b"
+    },
+    "asset_c8cc31359020b08372a6": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/train/img_0320_0704_1088.h5",
+      "key": "main",
+      "content_sha256": "9caa012ff933f929c5109939079e2a8b6fc124e19712a5a3408dec962a535bf9"
+    },
+    "asset_c91097a4a9fce9b75797": {
+      "dataset": "microns_basil",
+      "shape": [
+        68,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol006_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "6f8be739f948a77727594cd5ef842fa92a8e02d403fd4154ee9d655f36f039c2"
+    },
+    "asset_ca05a5effcedad92742a": {
+      "dataset": "waspsyn",
+      "shape": [
+        225,
+        3
+      ],
+      "dtype": "<i8",
+      "chunks": [
+        225,
+        3
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol2/img_zyx_3776-4192_6048-6464_9248-9664.h5",
+      "synapse_member": "training_set/train_sample3_vol2/syns_zyx_3776-4192_6048-6464_9248-9664.h5",
+      "operation": "points",
+      "content_sha256": "33b113baec7711993513b7a454d807db9597527029fcd12494c67560699ade8e"
+    },
+    "asset_caad1212bfb3682273a6": {
+      "dataset": "microns_minnie",
+      "shape": [
+        68,
+        1024,
+        1025
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol019_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "b7d9fe2d02880c5a47a39892ff0e7138553a5f9a0bb55c24931642af5fc4affc"
+    },
+    "asset_cb4bf18126db01edca73": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_15.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "8ece0681fa3b18312f7519decf5ac22cd17cb51dfea741d6e024f5fd949fd69d"
+    },
+    "asset_cc28bba1384589977609": {
+      "dataset": "microns_minnie",
+      "shape": [
+        68,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol016_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "3c9e788ad53ad0697243e63ce274332f52d7d1a2b1df893b5908dc1a74a0a799"
+    },
+    "asset_ccb30de255963f730fdf": {
+      "dataset": "microns_basil",
+      "shape": [
+        68,
+        1024,
+        1024
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol006_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "5a7b01a81d00d1b66d1e445e642886c48b9643ae880a81e2dedf6a39eea9649f"
+    },
+    "asset_cccf8325ffbbeb26d480": {
+      "dataset": "fib25",
+      "shape": [
+        520,
+        520,
+        520
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "tiff",
+      "source": "fib25_labeled",
+      "member": "labeled/Fib-25-fib/1.tif",
+      "content_sha256": "776b6e132fa4c7a16d449e81fcc91b90f05adef98ad474833b1682ce96bdbe4a"
+    },
+    "asset_cd098d511d45f688ac71": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/train/seg_0000_0704_0832.h5",
+      "key": "main",
+      "content_sha256": "8207faf3db72c01d49d89846f8d7fa576ba93986e74d68d54a7706d0925cbc74"
+    },
+    "asset_cda3919132cf576ad54f": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/val/seg_0000_0640_0896.h5",
+      "key": "main",
+      "content_sha256": "17ec3471c77a8d642eb6fa6a20db9df572a4eefaa9754cd022b9f1b9c61d0804"
+    },
+    "asset_ce01ea667afcfa2e142d": {
+      "dataset": "fib25",
+      "shape": [
+        520,
+        520,
+        520
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "tiff",
+      "source": "fib25_labeled",
+      "member": "labeled/Fib-25-fib/0.tif",
+      "content_sha256": "1b8ff7ea0605db44a0cd3dfed73a34e8e820f8c0e74fc830a818be045e8a1167"
+    },
+    "asset_cf5e74126db0015a1b35": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_5.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "3310f7c4933e39e3f46e6bc2118a19d40362ffed8dbf9434b18f10c40fbfee9b"
+    },
+    "asset_d302f94eeac14c9e5bd6": {
+      "dataset": "waspsyn",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol2/img_zyx_3776-4192_6048-6464_9248-9664.h5",
+      "synapse_member": "training_set/train_sample3_vol2/syns_zyx_3776-4192_6048-6464_9248-9664.h5",
+      "operation": "raw",
+      "content_sha256": "f1f1ab6e5ce056f71f0517c4c99cc073697c4bacfdfc23afbeb5254751ea5da8"
+    },
+    "asset_d3052c40dc6adff3b7d3": {
+      "dataset": "cremi",
+      "shape": [
+        125,
+        1250,
+        1250
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "cremi_A",
+      "key": "volumes/raw",
+      "content_sha256": "42f8c21f35fc8fd6ec0f58fe11d95848be36c5f6c0b0843f91fc2f3a3eaaafb7"
+    },
+    "asset_d4a74b399dec832a4fe1": {
+      "dataset": "syconn",
+      "shape": [
+        476,
+        1106,
+        1106
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_0.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        120
+      ],
+      "content_sha256": "06a352c29480bbd42c61e791f376b54badcf02e0b8c61eb018ce808e54fa5a35"
+    },
+    "asset_d5187102075c1b81f18e": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/val/img_0000_0640_0896.h5",
+      "key": "main",
+      "content_sha256": "9d730f7c1687ff4203c90226d47ba647984dafb65c84789457249596a535305d"
+    },
+    "asset_d64b95e06f76817e5f98": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/val/seg_0128_0640_0704.h5",
+      "key": "main",
+      "content_sha256": "92dcefd52da0976b2fdd88afaaca9a5a9f35bb2c07f92fb1b9510da107ed5cd7"
+    },
+    "asset_d7b2118d4f75c8f4971e": {
+      "dataset": "syconn",
+      "shape": [
+        270,
+        376,
+        376
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_17.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "0d1ff9dbfd138288744733e13df02c8a995c9f49b195d7c68efb6067e55b49b6"
+    },
+    "asset_d9e10fa0955c65340d8f": {
+      "dataset": "mitoemv1",
+      "shape": [
+        400,
+        4096,
+        4096
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        1024,
+        1024
+      ],
+      "format": "png_stack",
+      "source": "em30_H",
+      "members": [
+        "im_pad/im0000.png",
+        "im_pad/im0001.png",
+        "im_pad/im0002.png",
+        "im_pad/im0003.png",
+        "im_pad/im0004.png",
+        "im_pad/im0005.png",
+        "im_pad/im0006.png",
+        "im_pad/im0007.png",
+        "im_pad/im0008.png",
+        "im_pad/im0009.png",
+        "im_pad/im0010.png",
+        "im_pad/im0011.png",
+        "im_pad/im0012.png",
+        "im_pad/im0013.png",
+        "im_pad/im0014.png",
+        "im_pad/im0015.png",
+        "im_pad/im0016.png",
+        "im_pad/im0017.png",
+        "im_pad/im0018.png",
+        "im_pad/im0019.png",
+        "im_pad/im0020.png",
+        "im_pad/im0021.png",
+        "im_pad/im0022.png",
+        "im_pad/im0023.png",
+        "im_pad/im0024.png",
+        "im_pad/im0025.png",
+        "im_pad/im0026.png",
+        "im_pad/im0027.png",
+        "im_pad/im0028.png",
+        "im_pad/im0029.png",
+        "im_pad/im0030.png",
+        "im_pad/im0031.png",
+        "im_pad/im0032.png",
+        "im_pad/im0033.png",
+        "im_pad/im0034.png",
+        "im_pad/im0035.png",
+        "im_pad/im0036.png",
+        "im_pad/im0037.png",
+        "im_pad/im0038.png",
+        "im_pad/im0039.png",
+        "im_pad/im0040.png",
+        "im_pad/im0041.png",
+        "im_pad/im0042.png",
+        "im_pad/im0043.png",
+        "im_pad/im0044.png",
+        "im_pad/im0045.png",
+        "im_pad/im0046.png",
+        "im_pad/im0047.png",
+        "im_pad/im0048.png",
+        "im_pad/im0049.png",
+        "im_pad/im0050.png",
+        "im_pad/im0051.png",
+        "im_pad/im0052.png",
+        "im_pad/im0053.png",
+        "im_pad/im0054.png",
+        "im_pad/im0055.png",
+        "im_pad/im0056.png",
+        "im_pad/im0057.png",
+        "im_pad/im0058.png",
+        "im_pad/im0059.png",
+        "im_pad/im0060.png",
+        "im_pad/im0061.png",
+        "im_pad/im0062.png",
+        "im_pad/im0063.png",
+        "im_pad/im0064.png",
+        "im_pad/im0065.png",
+        "im_pad/im0066.png",
+        "im_pad/im0067.png",
+        "im_pad/im0068.png",
+        "im_pad/im0069.png",
+        "im_pad/im0070.png",
+        "im_pad/im0071.png",
+        "im_pad/im0072.png",
+        "im_pad/im0073.png",
+        "im_pad/im0074.png",
+        "im_pad/im0075.png",
+        "im_pad/im0076.png",
+        "im_pad/im0077.png",
+        "im_pad/im0078.png",
+        "im_pad/im0079.png",
+        "im_pad/im0080.png",
+        "im_pad/im0081.png",
+        "im_pad/im0082.png",
+        "im_pad/im0083.png",
+        "im_pad/im0084.png",
+        "im_pad/im0085.png",
+        "im_pad/im0086.png",
+        "im_pad/im0087.png",
+        "im_pad/im0088.png",
+        "im_pad/im0089.png",
+        "im_pad/im0090.png",
+        "im_pad/im0091.png",
+        "im_pad/im0092.png",
+        "im_pad/im0093.png",
+        "im_pad/im0094.png",
+        "im_pad/im0095.png",
+        "im_pad/im0096.png",
+        "im_pad/im0097.png",
+        "im_pad/im0098.png",
+        "im_pad/im0099.png",
+        "im_pad/im0100.png",
+        "im_pad/im0101.png",
+        "im_pad/im0102.png",
+        "im_pad/im0103.png",
+        "im_pad/im0104.png",
+        "im_pad/im0105.png",
+        "im_pad/im0106.png",
+        "im_pad/im0107.png",
+        "im_pad/im0108.png",
+        "im_pad/im0109.png",
+        "im_pad/im0110.png",
+        "im_pad/im0111.png",
+        "im_pad/im0112.png",
+        "im_pad/im0113.png",
+        "im_pad/im0114.png",
+        "im_pad/im0115.png",
+        "im_pad/im0116.png",
+        "im_pad/im0117.png",
+        "im_pad/im0118.png",
+        "im_pad/im0119.png",
+        "im_pad/im0120.png",
+        "im_pad/im0121.png",
+        "im_pad/im0122.png",
+        "im_pad/im0123.png",
+        "im_pad/im0124.png",
+        "im_pad/im0125.png",
+        "im_pad/im0126.png",
+        "im_pad/im0127.png",
+        "im_pad/im0128.png",
+        "im_pad/im0129.png",
+        "im_pad/im0130.png",
+        "im_pad/im0131.png",
+        "im_pad/im0132.png",
+        "im_pad/im0133.png",
+        "im_pad/im0134.png",
+        "im_pad/im0135.png",
+        "im_pad/im0136.png",
+        "im_pad/im0137.png",
+        "im_pad/im0138.png",
+        "im_pad/im0139.png",
+        "im_pad/im0140.png",
+        "im_pad/im0141.png",
+        "im_pad/im0142.png",
+        "im_pad/im0143.png",
+        "im_pad/im0144.png",
+        "im_pad/im0145.png",
+        "im_pad/im0146.png",
+        "im_pad/im0147.png",
+        "im_pad/im0148.png",
+        "im_pad/im0149.png",
+        "im_pad/im0150.png",
+        "im_pad/im0151.png",
+        "im_pad/im0152.png",
+        "im_pad/im0153.png",
+        "im_pad/im0154.png",
+        "im_pad/im0155.png",
+        "im_pad/im0156.png",
+        "im_pad/im0157.png",
+        "im_pad/im0158.png",
+        "im_pad/im0159.png",
+        "im_pad/im0160.png",
+        "im_pad/im0161.png",
+        "im_pad/im0162.png",
+        "im_pad/im0163.png",
+        "im_pad/im0164.png",
+        "im_pad/im0165.png",
+        "im_pad/im0166.png",
+        "im_pad/im0167.png",
+        "im_pad/im0168.png",
+        "im_pad/im0169.png",
+        "im_pad/im0170.png",
+        "im_pad/im0171.png",
+        "im_pad/im0172.png",
+        "im_pad/im0173.png",
+        "im_pad/im0174.png",
+        "im_pad/im0175.png",
+        "im_pad/im0176.png",
+        "im_pad/im0177.png",
+        "im_pad/im0178.png",
+        "im_pad/im0179.png",
+        "im_pad/im0180.png",
+        "im_pad/im0181.png",
+        "im_pad/im0182.png",
+        "im_pad/im0183.png",
+        "im_pad/im0184.png",
+        "im_pad/im0185.png",
+        "im_pad/im0186.png",
+        "im_pad/im0187.png",
+        "im_pad/im0188.png",
+        "im_pad/im0189.png",
+        "im_pad/im0190.png",
+        "im_pad/im0191.png",
+        "im_pad/im0192.png",
+        "im_pad/im0193.png",
+        "im_pad/im0194.png",
+        "im_pad/im0195.png",
+        "im_pad/im0196.png",
+        "im_pad/im0197.png",
+        "im_pad/im0198.png",
+        "im_pad/im0199.png",
+        "im_pad/im0200.png",
+        "im_pad/im0201.png",
+        "im_pad/im0202.png",
+        "im_pad/im0203.png",
+        "im_pad/im0204.png",
+        "im_pad/im0205.png",
+        "im_pad/im0206.png",
+        "im_pad/im0207.png",
+        "im_pad/im0208.png",
+        "im_pad/im0209.png",
+        "im_pad/im0210.png",
+        "im_pad/im0211.png",
+        "im_pad/im0212.png",
+        "im_pad/im0213.png",
+        "im_pad/im0214.png",
+        "im_pad/im0215.png",
+        "im_pad/im0216.png",
+        "im_pad/im0217.png",
+        "im_pad/im0218.png",
+        "im_pad/im0219.png",
+        "im_pad/im0220.png",
+        "im_pad/im0221.png",
+        "im_pad/im0222.png",
+        "im_pad/im0223.png",
+        "im_pad/im0224.png",
+        "im_pad/im0225.png",
+        "im_pad/im0226.png",
+        "im_pad/im0227.png",
+        "im_pad/im0228.png",
+        "im_pad/im0229.png",
+        "im_pad/im0230.png",
+        "im_pad/im0231.png",
+        "im_pad/im0232.png",
+        "im_pad/im0233.png",
+        "im_pad/im0234.png",
+        "im_pad/im0235.png",
+        "im_pad/im0236.png",
+        "im_pad/im0237.png",
+        "im_pad/im0238.png",
+        "im_pad/im0239.png",
+        "im_pad/im0240.png",
+        "im_pad/im0241.png",
+        "im_pad/im0242.png",
+        "im_pad/im0243.png",
+        "im_pad/im0244.png",
+        "im_pad/im0245.png",
+        "im_pad/im0246.png",
+        "im_pad/im0247.png",
+        "im_pad/im0248.png",
+        "im_pad/im0249.png",
+        "im_pad/im0250.png",
+        "im_pad/im0251.png",
+        "im_pad/im0252.png",
+        "im_pad/im0253.png",
+        "im_pad/im0254.png",
+        "im_pad/im0255.png",
+        "im_pad/im0256.png",
+        "im_pad/im0257.png",
+        "im_pad/im0258.png",
+        "im_pad/im0259.png",
+        "im_pad/im0260.png",
+        "im_pad/im0261.png",
+        "im_pad/im0262.png",
+        "im_pad/im0263.png",
+        "im_pad/im0264.png",
+        "im_pad/im0265.png",
+        "im_pad/im0266.png",
+        "im_pad/im0267.png",
+        "im_pad/im0268.png",
+        "im_pad/im0269.png",
+        "im_pad/im0270.png",
+        "im_pad/im0271.png",
+        "im_pad/im0272.png",
+        "im_pad/im0273.png",
+        "im_pad/im0274.png",
+        "im_pad/im0275.png",
+        "im_pad/im0276.png",
+        "im_pad/im0277.png",
+        "im_pad/im0278.png",
+        "im_pad/im0279.png",
+        "im_pad/im0280.png",
+        "im_pad/im0281.png",
+        "im_pad/im0282.png",
+        "im_pad/im0283.png",
+        "im_pad/im0284.png",
+        "im_pad/im0285.png",
+        "im_pad/im0286.png",
+        "im_pad/im0287.png",
+        "im_pad/im0288.png",
+        "im_pad/im0289.png",
+        "im_pad/im0290.png",
+        "im_pad/im0291.png",
+        "im_pad/im0292.png",
+        "im_pad/im0293.png",
+        "im_pad/im0294.png",
+        "im_pad/im0295.png",
+        "im_pad/im0296.png",
+        "im_pad/im0297.png",
+        "im_pad/im0298.png",
+        "im_pad/im0299.png",
+        "im_pad/im0300.png",
+        "im_pad/im0301.png",
+        "im_pad/im0302.png",
+        "im_pad/im0303.png",
+        "im_pad/im0304.png",
+        "im_pad/im0305.png",
+        "im_pad/im0306.png",
+        "im_pad/im0307.png",
+        "im_pad/im0308.png",
+        "im_pad/im0309.png",
+        "im_pad/im0310.png",
+        "im_pad/im0311.png",
+        "im_pad/im0312.png",
+        "im_pad/im0313.png",
+        "im_pad/im0314.png",
+        "im_pad/im0315.png",
+        "im_pad/im0316.png",
+        "im_pad/im0317.png",
+        "im_pad/im0318.png",
+        "im_pad/im0319.png",
+        "im_pad/im0320.png",
+        "im_pad/im0321.png",
+        "im_pad/im0322.png",
+        "im_pad/im0323.png",
+        "im_pad/im0324.png",
+        "im_pad/im0325.png",
+        "im_pad/im0326.png",
+        "im_pad/im0327.png",
+        "im_pad/im0328.png",
+        "im_pad/im0329.png",
+        "im_pad/im0330.png",
+        "im_pad/im0331.png",
+        "im_pad/im0332.png",
+        "im_pad/im0333.png",
+        "im_pad/im0334.png",
+        "im_pad/im0335.png",
+        "im_pad/im0336.png",
+        "im_pad/im0337.png",
+        "im_pad/im0338.png",
+        "im_pad/im0339.png",
+        "im_pad/im0340.png",
+        "im_pad/im0341.png",
+        "im_pad/im0342.png",
+        "im_pad/im0343.png",
+        "im_pad/im0344.png",
+        "im_pad/im0345.png",
+        "im_pad/im0346.png",
+        "im_pad/im0347.png",
+        "im_pad/im0348.png",
+        "im_pad/im0349.png",
+        "im_pad/im0350.png",
+        "im_pad/im0351.png",
+        "im_pad/im0352.png",
+        "im_pad/im0353.png",
+        "im_pad/im0354.png",
+        "im_pad/im0355.png",
+        "im_pad/im0356.png",
+        "im_pad/im0357.png",
+        "im_pad/im0358.png",
+        "im_pad/im0359.png",
+        "im_pad/im0360.png",
+        "im_pad/im0361.png",
+        "im_pad/im0362.png",
+        "im_pad/im0363.png",
+        "im_pad/im0364.png",
+        "im_pad/im0365.png",
+        "im_pad/im0366.png",
+        "im_pad/im0367.png",
+        "im_pad/im0368.png",
+        "im_pad/im0369.png",
+        "im_pad/im0370.png",
+        "im_pad/im0371.png",
+        "im_pad/im0372.png",
+        "im_pad/im0373.png",
+        "im_pad/im0374.png",
+        "im_pad/im0375.png",
+        "im_pad/im0376.png",
+        "im_pad/im0377.png",
+        "im_pad/im0378.png",
+        "im_pad/im0379.png",
+        "im_pad/im0380.png",
+        "im_pad/im0381.png",
+        "im_pad/im0382.png",
+        "im_pad/im0383.png",
+        "im_pad/im0384.png",
+        "im_pad/im0385.png",
+        "im_pad/im0386.png",
+        "im_pad/im0387.png",
+        "im_pad/im0388.png",
+        "im_pad/im0389.png",
+        "im_pad/im0390.png",
+        "im_pad/im0391.png",
+        "im_pad/im0392.png",
+        "im_pad/im0393.png",
+        "im_pad/im0394.png",
+        "im_pad/im0395.png",
+        "im_pad/im0396.png",
+        "im_pad/im0397.png",
+        "im_pad/im0398.png",
+        "im_pad/im0399.png"
+      ],
+      "crop_yx": [
+        4096,
+        4096
+      ],
+      "operation": "identity",
+      "content_sha256": "a0a0e5ac91069b7c3d8af0870f4eadf0c01f701998fa90e2b2a7c08263ece834"
+    },
+    "asset_dbfedf46fe223e9956a7": {
+      "dataset": "waspsyn",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "test_set/test_sample3_vol1/img_zyx_2304-2720_2976-3392_6304-6720.h5",
+      "synapse_member": null,
+      "operation": "raw",
+      "content_sha256": "44ed9d37c987b03e8cc3d58722c85777ba48f7686a22a083286c6cc91916ca3e"
+    },
+    "asset_dc2c4d41e2094509abf6": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_4.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "d10cd9b0e0ce99a86e5ea06c9e3b9185bbc1d848acc348f3ee08adb65f60178b"
+    },
+    "asset_df7b26178ac713f51223": {
+      "dataset": "waspsyn",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol1/img_zyx_3680-4096_2944-3360_4448-4864.h5",
+      "synapse_member": "training_set/train_sample3_vol1/syns_zyx_3680-4096_2944-3360_4448-4864.h5",
+      "operation": "raw",
+      "content_sha256": "c46710f240d02eec4f62e702dbea8508b11e103df2dbebeef657721ed178a6b4"
+    },
+    "asset_dfdcc90dab50f6215d4c": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/val/seg_0064_0768_0512.h5",
+      "key": "main",
+      "content_sha256": "5e5be035a20dac0b18143e917dff70e8ee92faaed942aec81e5114bcf1d036df"
+    },
+    "asset_e03b4e509c78d8ad31bc": {
+      "dataset": "cremi",
+      "shape": [
+        125,
+        1250,
+        1250
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "cremi_C",
+      "key": "volumes/raw",
+      "content_sha256": "813e1d1e14812d6b71b0d6f6a3ff4572d33c45a5fbbc4e98415720ac48905dc7"
+    },
+    "asset_e0763f9973db481271ff": {
+      "dataset": "microns_basil",
+      "shape": [
+        48,
+        1024,
+        1024
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol008_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "95af2ad11384fb527ceefa3f86dd8254ea8915ccb175b86dfc3327503e47eb7e"
+    },
+    "asset_e0bf9e383e754703209a": {
+      "dataset": "microns_pinky",
+      "shape": [
+        132,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_pinky",
+      "member": "pinky_vol401_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "fefec50c5afe38b7f0b20f71db23a4c20a6aba484f87c2594594a2f627a45a96"
+    },
+    "asset_e0f91abb8d5d25d9f3b3": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol002_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "7fb43f554292efe27cd28bd1e66f6af71c9571008ca308c3ce357ea600ed19df"
+    },
+    "asset_e10139a8d3f5dbfc98c9": {
+      "dataset": "microns_basil",
+      "shape": [
+        72,
+        2560,
+        2560
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol001_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "7bace057f9115de39211597c8d1bd38c57b3c0bde8d286f5f88f6314c4a221b0"
+    },
+    "asset_e17e2adcff2e49c4e48d": {
+      "dataset": "waspsyn",
+      "shape": [
+        400,
+        400,
+        400
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "test_set/test_sample2_vol1/img_zyx_7138-7538_5790-6190_6948-7348.h5",
+      "synapse_member": null,
+      "operation": "raw",
+      "content_sha256": "b2af9d2ba1fa9659275dcb90d6fa77ac08448a3208436788a46af317db8d04c2"
+    },
+    "asset_e3ea55b5b3281395eb6d": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol006_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "651371ca7a4544d1d60ecc0f519e91b72cd576946932178416e1ecbd32828c67"
+    },
+    "asset_e4d295a086c88a7748e5": {
+      "dataset": "microns_basil",
+      "shape": [
+        72,
+        2560,
+        2560
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol001_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "f5d97ff103d8faea5ab9d2ae92b49aaa89c09fecb19bc652f87d4f9525d3044f"
+    },
+    "asset_e4fe8d62cf1ea11b85d0": {
+      "dataset": "microns_pinky",
+      "shape": [
+        48,
+        912,
+        862
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_pinky",
+      "member": "pinky_vol103_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "5bba3360ff782af269ba57f1199bd6dab28ffcce976dcaf14a12e50a7e0bf754"
+    },
+    "asset_ec69b52b88d4d9fb089e": {
+      "dataset": "waspsyn",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol4/img_zyx_1920-2336_4832-5248_6528-6944.h5",
+      "synapse_member": "training_set/train_sample3_vol4/syns_zyx_1920-2336_4832-5248_6528-6944.h5",
+      "operation": "mask",
+      "content_sha256": "bc3958ac5a571a3f580b2fc496858c77189a55de03c99111b5d8c16aa53020a3"
+    },
+    "asset_ecc72c0a3d669469db5e": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol002_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "ffa36e3a0eefb314a93054a8a291ff9bd671220a5c4ad6de526e90ebcbfb0e7c"
+    },
+    "asset_ecd0c1f27c14e9d620f6": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_3.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "0fd156f6e2414d45cc3174b61909177bbbb206e08afccc9ca1e330e9d4fa1ac6"
+    },
+    "asset_ecff70050e646221874c": {
+      "dataset": "ac3ac4_kasthuri",
+      "shape": [
+        100,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "png_stack",
+      "source": "ac3ac4",
+      "members": [
+        "AC4/ac4_EM/affinecropped4_inv_0001.png",
+        "AC4/ac4_EM/affinecropped4_inv_0002.png",
+        "AC4/ac4_EM/affinecropped4_inv_0003.png",
+        "AC4/ac4_EM/affinecropped4_inv_0004.png",
+        "AC4/ac4_EM/affinecropped4_inv_0005.png",
+        "AC4/ac4_EM/affinecropped4_inv_0006.png",
+        "AC4/ac4_EM/affinecropped4_inv_0007.png",
+        "AC4/ac4_EM/affinecropped4_inv_0008.png",
+        "AC4/ac4_EM/affinecropped4_inv_0009.png",
+        "AC4/ac4_EM/affinecropped4_inv_0010.png",
+        "AC4/ac4_EM/affinecropped4_inv_0011.png",
+        "AC4/ac4_EM/affinecropped4_inv_0012.png",
+        "AC4/ac4_EM/affinecropped4_inv_0013.png",
+        "AC4/ac4_EM/affinecropped4_inv_0014.png",
+        "AC4/ac4_EM/affinecropped4_inv_0015.png",
+        "AC4/ac4_EM/affinecropped4_inv_0016.png",
+        "AC4/ac4_EM/affinecropped4_inv_0017.png",
+        "AC4/ac4_EM/affinecropped4_inv_0018.png",
+        "AC4/ac4_EM/affinecropped4_inv_0019.png",
+        "AC4/ac4_EM/affinecropped4_inv_0020.png",
+        "AC4/ac4_EM/affinecropped4_inv_0021.png",
+        "AC4/ac4_EM/affinecropped4_inv_0022.png",
+        "AC4/ac4_EM/affinecropped4_inv_0023.png",
+        "AC4/ac4_EM/affinecropped4_inv_0024.png",
+        "AC4/ac4_EM/affinecropped4_inv_0025.png",
+        "AC4/ac4_EM/affinecropped4_inv_0026.png",
+        "AC4/ac4_EM/affinecropped4_inv_0027.png",
+        "AC4/ac4_EM/affinecropped4_inv_0028.png",
+        "AC4/ac4_EM/affinecropped4_inv_0029.png",
+        "AC4/ac4_EM/affinecropped4_inv_0030.png",
+        "AC4/ac4_EM/affinecropped4_inv_0031.png",
+        "AC4/ac4_EM/affinecropped4_inv_0032.png",
+        "AC4/ac4_EM/affinecropped4_inv_0033.png",
+        "AC4/ac4_EM/affinecropped4_inv_0034.png",
+        "AC4/ac4_EM/affinecropped4_inv_0035.png",
+        "AC4/ac4_EM/affinecropped4_inv_0036.png",
+        "AC4/ac4_EM/affinecropped4_inv_0037.png",
+        "AC4/ac4_EM/affinecropped4_inv_0038.png",
+        "AC4/ac4_EM/affinecropped4_inv_0039.png",
+        "AC4/ac4_EM/affinecropped4_inv_0040.png",
+        "AC4/ac4_EM/affinecropped4_inv_0041.png",
+        "AC4/ac4_EM/affinecropped4_inv_0042.png",
+        "AC4/ac4_EM/affinecropped4_inv_0043.png",
+        "AC4/ac4_EM/affinecropped4_inv_0044.png",
+        "AC4/ac4_EM/affinecropped4_inv_0045.png",
+        "AC4/ac4_EM/affinecropped4_inv_0046.png",
+        "AC4/ac4_EM/affinecropped4_inv_0047.png",
+        "AC4/ac4_EM/affinecropped4_inv_0048.png",
+        "AC4/ac4_EM/affinecropped4_inv_0049.png",
+        "AC4/ac4_EM/affinecropped4_inv_0050.png",
+        "AC4/ac4_EM/affinecropped4_inv_0051.png",
+        "AC4/ac4_EM/affinecropped4_inv_0052.png",
+        "AC4/ac4_EM/affinecropped4_inv_0053.png",
+        "AC4/ac4_EM/affinecropped4_inv_0054.png",
+        "AC4/ac4_EM/affinecropped4_inv_0055.png",
+        "AC4/ac4_EM/affinecropped4_inv_0056.png",
+        "AC4/ac4_EM/affinecropped4_inv_0057.png",
+        "AC4/ac4_EM/affinecropped4_inv_0058.png",
+        "AC4/ac4_EM/affinecropped4_inv_0059.png",
+        "AC4/ac4_EM/affinecropped4_inv_0060.png",
+        "AC4/ac4_EM/affinecropped4_inv_0061.png",
+        "AC4/ac4_EM/affinecropped4_inv_0062.png",
+        "AC4/ac4_EM/affinecropped4_inv_0063.png",
+        "AC4/ac4_EM/affinecropped4_inv_0064.png",
+        "AC4/ac4_EM/affinecropped4_inv_0065.png",
+        "AC4/ac4_EM/affinecropped4_inv_0066.png",
+        "AC4/ac4_EM/affinecropped4_inv_0067.png",
+        "AC4/ac4_EM/affinecropped4_inv_0068.png",
+        "AC4/ac4_EM/affinecropped4_inv_0069.png",
+        "AC4/ac4_EM/affinecropped4_inv_0070.png",
+        "AC4/ac4_EM/affinecropped4_inv_0071.png",
+        "AC4/ac4_EM/affinecropped4_inv_0072.png",
+        "AC4/ac4_EM/affinecropped4_inv_0073.png",
+        "AC4/ac4_EM/affinecropped4_inv_0074.png",
+        "AC4/ac4_EM/affinecropped4_inv_0075.png",
+        "AC4/ac4_EM/affinecropped4_inv_0076.png",
+        "AC4/ac4_EM/affinecropped4_inv_0077.png",
+        "AC4/ac4_EM/affinecropped4_inv_0078.png",
+        "AC4/ac4_EM/affinecropped4_inv_0079.png",
+        "AC4/ac4_EM/affinecropped4_inv_0080.png",
+        "AC4/ac4_EM/affinecropped4_inv_0081.png",
+        "AC4/ac4_EM/affinecropped4_inv_0082.png",
+        "AC4/ac4_EM/affinecropped4_inv_0083.png",
+        "AC4/ac4_EM/affinecropped4_inv_0084.png",
+        "AC4/ac4_EM/affinecropped4_inv_0085.png",
+        "AC4/ac4_EM/affinecropped4_inv_0086.png",
+        "AC4/ac4_EM/affinecropped4_inv_0087.png",
+        "AC4/ac4_EM/affinecropped4_inv_0088.png",
+        "AC4/ac4_EM/affinecropped4_inv_0089.png",
+        "AC4/ac4_EM/affinecropped4_inv_0090.png",
+        "AC4/ac4_EM/affinecropped4_inv_0091.png",
+        "AC4/ac4_EM/affinecropped4_inv_0092.png",
+        "AC4/ac4_EM/affinecropped4_inv_0093.png",
+        "AC4/ac4_EM/affinecropped4_inv_0094.png",
+        "AC4/ac4_EM/affinecropped4_inv_0095.png",
+        "AC4/ac4_EM/affinecropped4_inv_0096.png",
+        "AC4/ac4_EM/affinecropped4_inv_0097.png",
+        "AC4/ac4_EM/affinecropped4_inv_0098.png",
+        "AC4/ac4_EM/affinecropped4_inv_0099.png",
+        "AC4/ac4_EM/affinecropped4_inv_0100.png"
+      ],
+      "operation": "identity",
+      "content_sha256": "484e317dfff5d67170d8a0368ab24b4af6c3a358fdd5ac96728b692abc6c02bc"
+    },
+    "asset_ee6d99e2e73fb9c8ce3d": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Label/val/seg_0000_0768_1024.h5",
+      "key": "main",
+      "content_sha256": "78ec45e50530343efbfa97d27f4871899305ca165b1c9f4a166129ae48ab88ef"
+    },
+    "asset_ef057842f917e8e2c332": {
+      "dataset": "microns_minnie",
+      "shape": [
+        68,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol016_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "7e4006e80f5cee14a78d92ce556b9556171898747dd358e0b43f9876abfbced4"
+    },
+    "asset_ef172b00a0749d41b3d4": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol011_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "96da016fd573a3eda223e58a17f6abd199db30e5623141c07ebd80387536135a"
+    },
+    "asset_f2352ce5665f90013f01": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol009_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "b19256308cad5869777ee7c127579da13f6c009ffe50df023053b8178ec423a7"
+    },
+    "asset_f29e709b4001604456c0": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "l_1.h5",
+      "key": "labels",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "21c0f458d84328f71765037900abd62f8f0d8696fbf20f2928cc5756954ab2a8"
+    },
+    "asset_f2ee27a8d82fa8a76815": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_10.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "a94859f00f8e6ccaa033e6b898b189bfed8f94a80a5a650676ae048444c47488"
+    },
+    "asset_f3d908a3516a5be709df": {
+      "dataset": "microns_basil",
+      "shape": [
+        105,
+        1536,
+        1536
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol004_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "a6b01e1de6c831a5e050ff66623880c00bb6e5f3037ada6ccb1692bcd36b813f"
+    },
+    "asset_f40fcd1a8081429d0751": {
+      "dataset": "syconn",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_23.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "0eb58deaa2d8c29674e562d96bb2b6194451e48c8a93f393122c9d69c84c85eb"
+    },
+    "asset_f4c78630fd0a21862c5f": {
+      "dataset": "microns_basil",
+      "shape": [
+        96,
+        1024,
+        1024
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_basil",
+      "member": "basil_vol003_neuron.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "1d00205d8d40df631b933e020d01303aba4a0f87d9f225e5d77b823adcd2397c"
+    },
+    "asset_f66189c14af7a7021e10": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol006_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "651dd9a54f8732303e2644df35ac9e9b7479e540eddafb1750f1c974cac8ca49"
+    },
+    "asset_f69adcc3a2e3a8a743db": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/train/img_0128_0384_0768.h5",
+      "key": "main",
+      "content_sha256": "48577d3d0ecb215f5de147486a9dce4f679db22842a84e2a9f30c74a9e5e7900"
+    },
+    "asset_f7c480a514a82d57c9fd": {
+      "dataset": "syconn",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "format": "hdf5",
+      "source": "syconn",
+      "member": "d_20.h5",
+      "key": "raw",
+      "transpose_xyz": true,
+      "crop_offset_xyz": [
+        200,
+        200,
+        100
+      ],
+      "content_sha256": "97c406c8f62b542a66dd56ca929c3ba15b7f9372cd46f83697189f2f6f4dfa51"
+    },
+    "asset_f8ed1e12892a1ce238cd": {
+      "dataset": "waspsyn",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "test_set/test_sample3_vol2/img_zyx_2688-3104_5408-5824_2944-3360.h5",
+      "synapse_member": null,
+      "operation": "raw",
+      "content_sha256": "ca1480eb5a119b9fd57637b076b7d6a741a8d9d22a52d069a24639bbe28866aa"
+    },
+    "asset_fb3b89d281a93189910c": {
+      "dataset": "fib25",
+      "shape": [
+        250,
+        250,
+        250
+      ],
+      "dtype": "<u4",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "format": "tiff",
+      "source": "fib25_valid",
+      "member": "valid/InDistribution/FIB25-1/label_0.tif",
+      "content_sha256": "b091409c2445bb1a41e8d541af1d34839ac6d4ac95d8f16a4cdd8879af3c1cac"
+    },
+    "asset_fb6fc8e47533a398bdf5": {
+      "dataset": "microns_minnie",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "format": "tiff",
+      "source": "microns_minnie",
+      "member": "minnie_vol015_image.tif",
+      "crop_offset_zyx": [
+        0,
+        0,
+        0
+      ],
+      "content_sha256": "2dc29056ce62d1f76cac5361a14baa9f13dcd145316e31e51789f312a0873177"
+    },
+    "asset_fc45a1344a7e25279534": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/train/img_0192_0448_0832.h5",
+      "key": "main",
+      "content_sha256": "f10618f52f5494bd0be2ee1bd4bbad40dfdf4d8be6a95c6330ecb20c30f0c5ae"
+    },
+    "asset_fc82c1217c137cb11226": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/val/img_0256_0384_0896.h5",
+      "key": "main",
+      "content_sha256": "9dc2c6e3a1421bb8ecb74f194ddfd949e4fbc767845db0194828983fe99ad669"
+    },
+    "asset_fc934f6f12b90a657ff4": {
+      "dataset": "nucmm_z",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "format": "hdf5",
+      "source": "nucmm_z",
+      "member_suffix": "Image/val/img_0064_0512_1024.h5",
+      "key": "main",
+      "content_sha256": "337fddff56eea7067d39c0f59abcc759400451129a33216be5e72e7c0024e912"
+    },
+    "asset_fed24703f18d2e99b3b7": {
+      "dataset": "waspsyn",
+      "shape": [
+        155,
+        3
+      ],
+      "dtype": "<i8",
+      "chunks": [
+        155,
+        3
+      ],
+      "format": "waspsyn",
+      "source": "waspsyn",
+      "image_member": "training_set/train_sample3_vol1/img_zyx_3680-4096_2944-3360_4448-4864.h5",
+      "synapse_member": "training_set/train_sample3_vol1/syns_zyx_3680-4096_2944-3360_4448-4864.h5",
+      "operation": "points",
+      "content_sha256": "c78ae7a17e017bac1d189512f092cae194fa74a80d1c98814d018de7aa1e4557"
+    }
+  }
+}
