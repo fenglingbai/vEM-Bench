@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "repository": "JinyueGuo1998/vEM-Bench",
-  "revision": "60ad40a43e780fe39db57d99b79a2777bd7a3373",
+  "revision": "b287eed221ab9fc6f41bb648b8b2152722364a08",
   "assets": [
     {
       "asset_id": "asset_004132bc27b2b5820324",
@@ -37,8 +37,9 @@
     {
       "asset_id": "asset_0290cdc041ff2a8e5447",
       "archive_path": "assets/wtad/asset_0290cdc041ff2a8e5447.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "06a6185598ccb641fbd3459fbab6d8dbe0e6f76ebe10a918386ff7fecf8c90c3",
+      "status": "available",
+      "archive_bytes": 47426570
     },
     {
       "asset_id": "asset_0328bb82bd5f8e8b07a4",
@@ -86,8 +87,9 @@
     {
       "asset_id": "asset_09d15e1be52d6123dc98",
       "archive_path": "assets/mitoemv2/asset_09d15e1be52d6123dc98.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "d6276471b21ca1eefcab66d1c308febab1cad36bb5c3c90da69208361728b250",
+      "status": "available",
+      "archive_bytes": 130124921
     },
     {
       "asset_id": "asset_0a47568e33e6e6634f0f",
@@ -153,8 +155,9 @@
     {
       "asset_id": "asset_11d62573c44c23cdd15a",
       "archive_path": "assets/mitoemv2/asset_11d62573c44c23cdd15a.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "a697879f1950f14cece269b6eff0426774cd044c4378ca6e2b25dde673be8be5",
+      "status": "available",
+      "archive_bytes": 577155
     },
     {
       "asset_id": "asset_126790a54487673b338d",
@@ -245,8 +248,9 @@
     {
       "asset_id": "asset_1bd2620d944efe098654",
       "archive_path": "assets/wtad/asset_1bd2620d944efe098654.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "cbab30c314da87a458755cce86a6c78bda6b7ff8bbd0b9a16ea21e2e28e456ad",
+      "status": "available",
+      "archive_bytes": 48336121
     },
     {
       "asset_id": "asset_1f3a8e00f58c29a459d4",
@@ -258,14 +262,16 @@
     {
       "asset_id": "asset_1f979c90b8ae259c0f62",
       "archive_path": "assets/mitoemv2/asset_1f979c90b8ae259c0f62.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "f240b9ad63a5b5f95ed67b0ae2ea5b502c813402485671f8e3ef72ddfbc79bcd",
+      "status": "available",
+      "archive_bytes": 130619745
     },
     {
       "asset_id": "asset_21fffdc7592305eeded0",
       "archive_path": "assets/mitoemv2/asset_21fffdc7592305eeded0.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "cbb8c72a7e662f36ea76682bf2ddeca912983a928994a04bad8a74d87d833836",
+      "status": "available",
+      "archive_bytes": 537770
     },
     {
       "asset_id": "asset_234d752851fc59ec7d87",
@@ -294,8 +300,9 @@
     {
       "asset_id": "asset_2749f4ef3372d7a6bf8d",
       "archive_path": "assets/wtad/asset_2749f4ef3372d7a6bf8d.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "61d185c181bb737ccc6a842c378ed501968244e2806c6eb35ca85a6b1b74e5fc",
+      "status": "available",
+      "archive_bytes": 906427
     },
     {
       "asset_id": "asset_29479c0aeea324e0378c",
@@ -355,8 +362,9 @@
     {
       "asset_id": "asset_349e8b5b9b1170148cdb",
       "archive_path": "assets/mitoemv2/asset_349e8b5b9b1170148cdb.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "771fc973f27560c84de10b436a425eaf4041becb8d79a7aac75a4f7369df51a7",
+      "status": "available",
+      "archive_bytes": 129909043
     },
     {
       "asset_id": "asset_35064f5bc579e1638d1e",
@@ -379,8 +387,9 @@
     {
       "asset_id": "asset_374b75d2ec922158fd09",
       "archive_path": "assets/mitoemv2/asset_374b75d2ec922158fd09.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "23ba2c61ff6937dd97df509ddf31a7b5ac73d7a1a3a396a83c8062bbd1963da4",
+      "status": "available",
+      "archive_bytes": 129606559
     },
     {
       "asset_id": "asset_397878456f67a8548961",
@@ -476,8 +485,9 @@
     {
       "asset_id": "asset_4ae7fd6463024f4c0139",
       "archive_path": "assets/wtad/asset_4ae7fd6463024f4c0139.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "eda5b84c1582a1b98e67c949bc79eb985602ccdd43288c71dc13a32d56bcb0d8",
+      "status": "available",
+      "archive_bytes": 1380070
     },
     {
       "asset_id": "asset_4b8055fc54b1189d5b88",
@@ -501,8 +511,9 @@
     {
       "asset_id": "asset_4cc0804e36827035552b",
       "archive_path": "assets/wtad/asset_4cc0804e36827035552b.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "526b09d11acd057f08d96881143b0692d1056f4096778a2a539062e09399c457",
+      "status": "available",
+      "archive_bytes": 46450228
     },
     {
       "asset_id": "asset_4cf39c1f53f47beb56bd",
@@ -545,8 +556,9 @@
     {
       "asset_id": "asset_5071295688ab6547f0ba",
       "archive_path": "assets/mitoemv2/asset_5071295688ab6547f0ba.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "eb90aaf6c170ae2f3e81bcf56cb5605c02185e26acaa6c0b03d4de561b3c79d7",
+      "status": "available",
+      "archive_bytes": 129727747
     },
     {
       "asset_id": "asset_51a593b74e9fbfcf1540",
@@ -557,8 +569,9 @@
     {
       "asset_id": "asset_51fb7fcbee070ab15f3b",
       "archive_path": "assets/mitoemv2/asset_51fb7fcbee070ab15f3b.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "a5de836f0dbb0b700f05a080b822ffa56760e0ac6c69a6e8746678d69fb5286f",
+      "status": "available",
+      "archive_bytes": 618429
     },
     {
       "asset_id": "asset_52d059ab12d0b14ca390",
@@ -569,8 +582,9 @@
     {
       "asset_id": "asset_53a16708872ab7f2e807",
       "archive_path": "assets/mitoemv2/asset_53a16708872ab7f2e807.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "9d5d9aa4d8c9474a33aae23775b806451ab1eff5311993655cd01c93f485c12d",
+      "status": "available",
+      "archive_bytes": 580582
     },
     {
       "asset_id": "asset_5529c69cf98a6e872552",
@@ -647,8 +661,9 @@
     {
       "asset_id": "asset_5f029d3545de6eed388a",
       "archive_path": "assets/wtad/asset_5f029d3545de6eed388a.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "4ca0cbc360c3dc9dc5aebf18e9fb30aab051f3201c0d99b86fb334030f750392",
+      "status": "available",
+      "archive_bytes": 48456394
     },
     {
       "asset_id": "asset_5fbba601cc5e5f4ed851",
@@ -690,14 +705,16 @@
     {
       "asset_id": "asset_64e53f432250444e0f32",
       "archive_path": "assets/mitoemv2/asset_64e53f432250444e0f32.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "0981b622917fd87ee39cab9b8b4c4a6d303a2c0bd9abacbe6fd15ab074c06f80",
+      "status": "available",
+      "archive_bytes": 674676
     },
     {
       "asset_id": "asset_661a10e983c9760620a3",
       "archive_path": "assets/wtad/asset_661a10e983c9760620a3.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "7cdf3c05007f573d3ea25e60e270bd135a02260987eefb5ce4f2862fe31334bb",
+      "status": "available",
+      "archive_bytes": 47547118
     },
     {
       "asset_id": "asset_6d4797070e14d5db9433",
@@ -714,8 +731,9 @@
     {
       "asset_id": "asset_6e8571691b151fab1608",
       "archive_path": "assets/mitoemv2/asset_6e8571691b151fab1608.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "2a1c1670d37b75cf19c50f692b029f410ecaee6753f81c88c7c86aa5d89e0f6c",
+      "status": "available",
+      "archive_bytes": 129782907
     },
     {
       "asset_id": "asset_6ec76cc9fac4dbd8a77e",
@@ -781,8 +799,9 @@
     {
       "asset_id": "asset_7b0bb76b1ff5993982d2",
       "archive_path": "assets/mitoemv2/asset_7b0bb76b1ff5993982d2.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "28d96e1cec8da68ec09e65190764c3690b682c7d671ee0a0187911b3a4a50aeb",
+      "status": "available",
+      "archive_bytes": 128776412
     },
     {
       "asset_id": "asset_7b5bbc1a6a0a398fd82a",
@@ -853,8 +872,9 @@
     {
       "asset_id": "asset_83a56b6141048b48647f",
       "archive_path": "assets/wtad/asset_83a56b6141048b48647f.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "304eb45086c7224c9a901dc70c83d677b4d7903cd998a51af9c59ac7a74d463d",
+      "status": "available",
+      "archive_bytes": 48506045
     },
     {
       "asset_id": "asset_83fe2130ca3f6e8a61b0",
@@ -969,8 +989,9 @@
     {
       "asset_id": "asset_9c1670cbcbac9e29c94b",
       "archive_path": "assets/mitoemv2/asset_9c1670cbcbac9e29c94b.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "85c7a5527c6abab1695c3d7d02ff5956f8d8ed24bba0e82526c5287d7824e19e",
+      "status": "available",
+      "archive_bytes": 129246365
     },
     {
       "asset_id": "asset_9c22aec31db1f569527e",
@@ -1032,8 +1053,9 @@
     {
       "asset_id": "asset_a82346227b7237a49ba2",
       "archive_path": "assets/mitoemv2/asset_a82346227b7237a49ba2.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "c03511b9916643aaffd6f2737fbaaf0c44d12327b072b960fa03a6ff6d3ca453",
+      "status": "available",
+      "archive_bytes": 129589509
     },
     {
       "asset_id": "asset_a86b1f04ae0ab4af6a7f",
@@ -1094,8 +1116,9 @@
     {
       "asset_id": "asset_af7669b2b7373a124bf6",
       "archive_path": "assets/mitoemv2/asset_af7669b2b7373a124bf6.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "66a0a2cf4f1b003d1d291f4f22cde0524fb9f2d4612be139299117e777ec0cde",
+      "status": "available",
+      "archive_bytes": 491626
     },
     {
       "asset_id": "asset_afb0260dabce778748f8",
@@ -1106,8 +1129,9 @@
     {
       "asset_id": "asset_b134883188c7079e76dc",
       "archive_path": "assets/mitoemv2/asset_b134883188c7079e76dc.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "202f50fc18c51797365c9d77bef487765a09c57237e0c112d19919cd670cc763",
+      "status": "available",
+      "archive_bytes": 129986222
     },
     {
       "asset_id": "asset_b17c3edeb1c67b46f423",
@@ -1136,8 +1160,9 @@
     {
       "asset_id": "asset_b5910fc2bace7c7db991",
       "archive_path": "assets/wtad/asset_b5910fc2bace7c7db991.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "2f67a56767dd215c27436bd1567539f7bdd18d30e42380f33c76adec0c5f9b5e",
+      "status": "available",
+      "archive_bytes": 1352142
     },
     {
       "asset_id": "asset_b78cbfd4df1f9b84cdf4",
@@ -1166,8 +1191,9 @@
     {
       "asset_id": "asset_b957ce163b92b55d618c",
       "archive_path": "assets/mitoemv2/asset_b957ce163b92b55d618c.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "97a0f60f7dae7e9ddb78fc900693c7610efdd3c6633dbce420c736bfc401c8b4",
+      "status": "available",
+      "archive_bytes": 516073
     },
     {
       "asset_id": "asset_ba41cea9ed7c7e7c6c17",
@@ -1208,8 +1234,9 @@
     {
       "asset_id": "asset_c2126acd9bf582c3c29e",
       "archive_path": "assets/mitoemv2/asset_c2126acd9bf582c3c29e.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "5c03df309a0f7973586d696eb9ce1f2320efa7ffd1c311074aa1fc09c9f3ecbc",
+      "status": "available",
+      "archive_bytes": 524186
     },
     {
       "asset_id": "asset_c23356088c53203c7728",
@@ -1323,8 +1350,9 @@
     {
       "asset_id": "asset_ce2912fa0ad3cfd362ce",
       "archive_path": "assets/mitoemv2/asset_ce2912fa0ad3cfd362ce.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "2ef2c071c36b9165778dc8c9fbfc340d72eaa1c8fdb825a8bd2812db0bf72d7e",
+      "status": "available",
+      "archive_bytes": 129712909
     },
     {
       "asset_id": "asset_cf5e74126db0015a1b35",
@@ -1335,8 +1363,9 @@
     {
       "asset_id": "asset_d1f5b8c5a1dfea9ac8b7",
       "archive_path": "assets/mitoemv2/asset_d1f5b8c5a1dfea9ac8b7.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "6fc2d3dc2c575777d0390fc1d4b78aee46e2e1e900a14537eb81d993bc60bb55",
+      "status": "available",
+      "archive_bytes": 129585404
     },
     {
       "asset_id": "asset_d302f94eeac14c9e5bd6",
@@ -1377,8 +1406,9 @@
     {
       "asset_id": "asset_d81ba044ec572a6892df",
       "archive_path": "assets/mitoemv2/asset_d81ba044ec572a6892df.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "c85e944649735b3e2fde9732f5c2b6bbfbe1f2693796d95c6c78740e5fd9f7c6",
+      "status": "available",
+      "archive_bytes": 129304061
     },
     {
       "asset_id": "asset_d9e10fa0955c65340d8f",
@@ -1432,8 +1462,9 @@
     {
       "asset_id": "asset_e0921cc1d316c0b57c32",
       "archive_path": "assets/mitoemv2/asset_e0921cc1d316c0b57c32.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "770540e52dd9d156a01cbdf8f8a7486b111b4eba4e6c055bd77a5c0efb33cb2b",
+      "status": "available",
+      "archive_bytes": 567078
     },
     {
       "asset_id": "asset_e0bf9e383e754703209a",
@@ -1480,14 +1511,16 @@
     {
       "asset_id": "asset_e7581cc78fa1a657f6bf",
       "archive_path": "assets/mitoemv2/asset_e7581cc78fa1a657f6bf.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "4ab721796c8a162e3bc955c62d0dca3c66399a5beaa6ab67cd98223b8602f37d",
+      "status": "available",
+      "archive_bytes": 625160
     },
     {
       "asset_id": "asset_eafb5e39c3831c39ac23",
       "archive_path": "assets/mitoemv2/asset_eafb5e39c3831c39ac23.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "0eec4c08cfdd5d8fbf06cd0f2c09a1782cdd096609e608e52acaa72e9e488243",
+      "status": "available",
+      "archive_bytes": 501643
     },
     {
       "asset_id": "asset_ec69b52b88d4d9fb089e",
@@ -1591,8 +1624,9 @@
     {
       "asset_id": "asset_f6028f68e4fa897a12ce",
       "archive_path": "assets/mitoemv2/asset_f6028f68e4fa897a12ce.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "e196b542f44b27a9fe7c93b236de2ef661e426ebd22eec78a8ee160e7e1e839b",
+      "status": "available",
+      "archive_bytes": 130309171
     },
     {
       "asset_id": "asset_f66189c14af7a7021e10",
@@ -1658,8 +1692,9 @@
     {
       "asset_id": "asset_fd62f611c7a5f0212e1e",
       "archive_path": "assets/mitoemv2/asset_fd62f611c7a5f0212e1e.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "ac85fc32ae041f151ceb8c3815e09991d4bafb37c7d2fbafb64ce13eca380d3b",
+      "status": "available",
+      "archive_bytes": 129494840
     },
     {
       "asset_id": "asset_fed24703f18d2e99b3b7",
@@ -1670,8 +1705,9 @@
     {
       "asset_id": "asset_fee3afde3c6ccaf68b47",
       "archive_path": "assets/mitoemv2/asset_fee3afde3c6ccaf68b47.zip",
-      "sha256": null,
-      "status": "pending_publication"
+      "sha256": "10412c1c8d844d08492ee1a6a81a8a49c658567dd41e2349d541795e17a3bee1",
+      "status": "available",
+      "archive_bytes": 680065
     }
   ]
 }

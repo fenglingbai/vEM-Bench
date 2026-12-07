@@ -23,7 +23,7 @@ The example generates synthetic data; it is not a benchmark performance result. 
 
 ## Prepare data
 
-The [AxonEM data subset](https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench) is available on Hugging Face:
+The [AxonEM, WTAD, and MitoEM v2 data subsets](https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench) are available on Hugging Face:
 
 ```bash
 python scripts/download_data.py --task axonem_human_axon_instance_segmentation_001

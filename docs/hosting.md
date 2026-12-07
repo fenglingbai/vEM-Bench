@@ -1,6 +1,6 @@
 # Data access
 
-The [Hugging Face dataset](https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench) provides **26 prepared AxonEM assets**. The code distribution pins their immutable dataset commit in `data/hosting.json` and verifies the SHA-256 of every downloaded archive.
+The [Hugging Face dataset](https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench) provides **62 prepared assets: 26 AxonEM, 9 WTAD, and 27 MitoEM v2 assets**. The code distribution pins their immutable dataset commit in `data/hosting.json` and verifies the SHA-256 of every downloaded archive.
 
 ## Download a task's data
 
@@ -15,7 +15,7 @@ The first command lists inputs and available local references. The second downlo
 
 ## Coverage
 
-Hosted downloads currently cover the AxonEM subset. Other datasets use prepared-data import as described in [Data preparation](../data/README.md). Use `--list` to inspect availability before running a task. The downloader rejects a selected task if any required asset is unavailable.
+Hosted downloads currently cover the published AxonEM, WTAD, and MitoEM v2 subsets. Other datasets use prepared-data import as described in [Data preparation](../data/README.md). Use `--list` to inspect availability before running a task. The downloader rejects a selected task if any required asset is unavailable.
 
 ## Reproducibility
 

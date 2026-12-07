@@ -1,22 +1,6 @@
 {
   "sources": [
     {
-      "dataset_id": "wtad",
-      "name": "WTAD",
-      "source_website": null,
-      "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
-      "note": "Dataset licenses are separate from the code and task-document licenses.",
-      "publication_hint": null,
-      "source_version_confirmation": "pending",
-      "license_review": {
-        "checked_on": "2026-12-06",
-        "observed_license": "Not established",
-        "evidence_url": null,
-        "scope_note": "Local source metadata identifies the archive but does not establish a data license or authoritative download endpoint."
-      }
-    },
-    {
       "dataset_id": "fib25",
       "name": "FIB25",
       "source_website": "https://www.janelia.org/project-team/flyem/data-and-software-release",
@@ -185,25 +169,6 @@
       }
     },
     {
-      "dataset_id": "mitoemv2",
-      "name": "MitoEMv2-Pyra",
-      "source_website": null,
-      "data_redistribution_status": "not_yet_verified",
-      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
-      "note": "Dataset licenses are separate from the code and task-document licenses.",
-      "publication_hint": {
-        "title": "MitoEM Dataset: Large-Scale 3D Mitochondria Instance Segmentation from EM Images",
-        "doi": "10.1007/978-3-030-59722-1_7"
-      },
-      "source_version_confirmation": "pending",
-      "license_review": {
-        "checked_on": "2026-12-06",
-        "observed_license": "Not established",
-        "evidence_url": null,
-        "scope_note": "The MitoEM v1 website does not establish the license or identity of Dataset006 used here."
-      }
-    },
-    {
       "dataset_id": "microns_basil",
       "name": "MICrONS-Neuron-basil",
       "source_website": "https://www.microns-explorer.org/",
@@ -295,6 +260,47 @@
         "evidence_url": null,
         "scope_note": "Confirm the underlying Lucchi++ data rights before redistributing this derived image."
       }
+    },
+    {
+      "dataset_id": "wtad",
+      "name": "WTAD",
+      "source_website": "https://doi.org/10.1007/s12264-026-01606-5",
+      "data_redistribution_status": "authorized_by_data_rights_holder",
+      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "note": "Dataset licenses are separate from the code and task-document licenses.",
+      "publication_hint": {
+        "title": "Ultrastructural Evidence of Altered Dendritic Morphology in the Prefrontal Cortex of Alzheimer's Model Rats",
+        "doi": "10.1007/s12264-026-01606-5"
+      },
+      "source_version_confirmation": "project_used_images_and_annotations_authorized_by_rights_holder",
+      "license_review": {
+        "license": "CC-BY-4.0",
+        "scope": "WTAD images and annotations released by the data rights holder. The article itself is not included."
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "dataset_id": "mitoemv2",
+      "name": "MitoEMv2-Pyra",
+      "source_website": "https://zenodo.org/records/20417683",
+      "data_redistribution_status": "CC-BY-4.0_source_license",
+      "delivery": "Obtain data from the upstream provider under its terms. Supply the prepared arrays listed in asset_manifest.json.",
+      "note": "Dataset licenses are separate from the code and task-document licenses.",
+      "publication_hint": {
+        "title": "MitoEM 2.0: A Benchmark for Challenging 3D Mitochondria Instance Segmentation from EM Images",
+        "doi": "10.5281/zenodo.20417683",
+        "registered_creator": "Peng Liu"
+      },
+      "source_version_confirmation": "Dataset006_ME2-Pyra; source identified by the dataset contributor",
+      "license_review": {
+        "license": "CC-BY-4.0",
+        "evidence_url": "https://zenodo.org/records/20417683",
+        "scope": "MitoEM v2 Dataset006_ME2-Pyra images and annotations.",
+        "metadata_evidence": "https://api.datacite.org/dois/10.5281/zenodo.20417683"
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }
