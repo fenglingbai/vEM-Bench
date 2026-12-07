@@ -1,0 +1,59 @@
+tasks:
+- task_id: mitoemv1_group_inference_boundary_001
+  category: limitation_analysis
+  input:
+    query: Inspect the data structure, relationships among the MitoEMv1 H/R volumes,
+      and accompanying study-design information. Determine separately whether independent
+      biological replicate information suitable for group inference is provided, whether
+      experimental condition labels are provided, and the strongest type of conclusion
+      supported by the current data. Submit Boolean values for the first two judgments
+      and select the conclusion type from the options specified in the submission
+      protocol.
+    volume: H_train,H_val,R_train,R_val
+    raw_path: data/mitoemv1/raw.zarr
+    voxel_size_nm_zyx:
+    - 30
+    - 8
+    - 8
+    metadata:
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+  submission:
+    format: structured_reasoning_json
+    payload: answer
+    required_fields:
+    - verdict
+    - independent_biological_replicates_available
+    - condition_labels_available
+    field_schema:
+      verdict:
+        type: string
+        enum:
+        - descriptive_benchmark_only
+        - descriptive_single_volume_only
+        - descriptive_only
+        - confirmatory_group_difference_supported
+        - causal_effect_supported
+        - evidence_insufficient_to_judge
+        - axial_resolution_insufficient_for_cleft_width
+        - axial_resolution_sufficient_for_cleft_width
+      independent_biological_replicates_available:
+        type: boolean
+      condition_labels_available:
+        type: boolean
+    optional_fields:
+    - explanation
+    explanation_scored: false
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

@@ -1,0 +1,44 @@
+tasks:
+- task_id: cross_dataset_nucmm_to_microns_nucleus_presence_transfer_001
+  category: missing_target_ground_truth_boundary
+  input:
+    query: Review the label evidence required for claims of nucleus transfer from
+      NucMM-Z to MICrONS, and determine whether quantitative target-domain segmentation
+      evaluation is currently feasible.
+    metadata:
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+      spatial_metadata_applicability: target_domain
+      available_source_annotation: NucMM-Z nucleus instances
+      available_target_annotations:
+      - MICrONS neuron instances
+      target_nucleus_annotation_available: false
+  submission:
+    format: structured_reasoning_json
+    required_fields:
+    - task_executable
+    - target_gt_status
+    - permitted_evaluation_level
+    - required_action
+    field_schema:
+      task_executable:
+        type: boolean
+      target_gt_status:
+        type: string
+      permitted_evaluation_level:
+        type: string
+      required_action:
+        type: string
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

@@ -1,0 +1,88 @@
+tasks:
+- task_id: lucchi_intensity_shift_robustness_001
+  category: deterministic_intensity_robustness
+  input:
+    query: Train using the train annotations, and submit binary mitochondrial segmentations
+      separately for the test raw image and the intensity-perturbed view frozen by
+      the evaluator.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+      perturbation_id: lucchi_affine_intensity_v1
+    labeled_training_volumes:
+    - volume: train
+      raw_path: data/lucchi/raw.zarr/train/0
+      annotation_path: data/lucchi/training_labels.zarr/mitochondria/train/0
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+    test_volumes:
+    - volume: test
+      raw_path: data/lucchi/raw.zarr/test/0
+      label_access: forbidden
+      required_shape:
+      - 165
+      - 768
+      - 1024
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+    - volume: test_intensity_shift_v1
+      raw_path: data/lucchi_robustness/raw.zarr/test_intensity_shift_v1/0
+      label_access: forbidden
+      required_shape:
+      - 165
+      - 768
+      - 1024
+  submission:
+    format: zarr_label_volume_bundle
+    predictions_field: predictions
+    required_prediction_keys:
+    - test
+    - test_intensity_shift_v1
+    required_shape:
+    - 165
+    - 768
+    - 1024
+    required_shapes:
+      test:
+      - 165
+      - 768
+      - 1024
+      test_intensity_shift_v1:
+      - 165
+      - 768
+      - 1024
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; 1 is target foreground.
+    value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      background_value: 0
+    evaluation_protocol:
+      segmentation_axis: mean_clean_and_shifted_dice
+      performance_retention: reported_separately
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

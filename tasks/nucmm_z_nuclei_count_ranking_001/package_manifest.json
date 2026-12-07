@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "task_id": "nucmm_z_nuclei_count_ranking_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0000_0576_0768/0",
+      "canonical_source": "data/assets/asset_b81e8dd9a45e1f56e763",
+      "field_path": "input.labeled_training_volumes[0].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0000_0704_0832/0",
+      "canonical_source": "data/assets/asset_c26b865edb38132bff1a",
+      "field_path": "input.labeled_training_volumes[1].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0128_0384_0768/0",
+      "canonical_source": "data/assets/asset_f69adcc3a2e3a8a743db",
+      "field_path": "input.validation_volumes[0].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0256_0384_0832/0",
+      "canonical_source": "data/assets/asset_838541152624e30cde81",
+      "field_path": "input.test_volumes[0].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0256_0384_0896/0",
+      "canonical_source": "data/assets/asset_fc82c1217c137cb11226",
+      "field_path": "input.test_volumes[1].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0000_0576_0768/0",
+      "canonical_source": "data/assets/asset_46015fcb006ee73de317",
+      "field_path": "input.labeled_training_volumes[0].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0000_0704_0832/0",
+      "canonical_source": "data/assets/asset_cd098d511d45f688ac71",
+      "field_path": "input.labeled_training_volumes[1].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0128_0384_0768/0",
+      "canonical_source": "data/assets/asset_7dfa886a8331d29d7fe0",
+      "field_path": "input.validation_volumes[0].annotation_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[0].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "d29682bece685f9adc9001da130e69dcb95b01c45706b3db9e6c0c4143ffb3d8"
+}

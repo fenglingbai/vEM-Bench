@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "task_id": "hemibrain_neuron_morphology_analysis_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/hemibrain/raw.zarr/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0",
+      "canonical_source": "data/assets/asset_aeb85e87ef3ec98dc577",
+      "field_path": "input.labeled_training_volumes[0].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/hemibrain/raw.zarr/eb-outer-groundtruth-with-context-x20532-y3512-z14332/0",
+      "canonical_source": "data/assets/asset_84d9a73c0dd502f29bad",
+      "field_path": "input.labeled_training_volumes[1].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/hemibrain/raw.zarr/fb-inner-groundtruth-with-context-x17342-y4052-z14332/0",
+      "canonical_source": "data/assets/asset_4f59bd80edadb6d88b8a",
+      "field_path": "input.labeled_training_volumes[2].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/hemibrain/raw.zarr/fb-outer-groundtruth-with-context-x13542-y2462-z14332/0",
+      "canonical_source": "data/assets/asset_709353d7ca5870880179",
+      "field_path": "input.validation_volumes[0].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/hemibrain/raw.zarr/lh-groundtruth-with-context-x7737-y20781-z12444/0",
+      "canonical_source": "data/assets/asset_85f9ff4ebe6712311529",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/hemibrain/training_labels.zarr/annotation_valid/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0",
+      "canonical_source": "data/assets/asset_586f3c01cf4211eebd82",
+      "field_path": "input.labeled_training_volumes[0].annotation_valid_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[0].annotation_valid_path"
+      ]
+    },
+    {
+      "logical_path": "data/hemibrain/training_labels.zarr/annotation_valid/eb-outer-groundtruth-with-context-x20532-y3512-z14332/0",
+      "canonical_source": "data/assets/asset_7e427ef7e80eac64c677",
+      "field_path": "input.labeled_training_volumes[1].annotation_valid_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[1].annotation_valid_path"
+      ]
+    },
+    {
+      "logical_path": "data/hemibrain/training_labels.zarr/annotation_valid/fb-inner-groundtruth-with-context-x17342-y4052-z14332/0",
+      "canonical_source": "data/assets/asset_5d2e5fd157513ac14b26",
+      "field_path": "input.labeled_training_volumes[2].annotation_valid_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[2].annotation_valid_path"
+      ]
+    },
+    {
+      "logical_path": "data/hemibrain/training_labels.zarr/annotation_valid/fb-outer-groundtruth-with-context-x13542-y2462-z14332/0",
+      "canonical_source": "data/assets/asset_0b3c2225979d4dd47ce3",
+      "field_path": "input.validation_volumes[0].annotation_valid_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[0].annotation_valid_path"
+      ]
+    },
+    {
+      "logical_path": "data/hemibrain/training_labels.zarr/neurons/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0",
+      "canonical_source": "data/assets/asset_47abfd5dbad8022ac75d",
+      "field_path": "input.labeled_training_volumes[0].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/hemibrain/training_labels.zarr/neurons/eb-outer-groundtruth-with-context-x20532-y3512-z14332/0",
+      "canonical_source": "data/assets/asset_b394210a829998d4972a",
+      "field_path": "input.labeled_training_volumes[1].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/hemibrain/training_labels.zarr/neurons/fb-inner-groundtruth-with-context-x17342-y4052-z14332/0",
+      "canonical_source": "data/assets/asset_11ae6f3d8465908feba2",
+      "field_path": "input.labeled_training_volumes[2].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/hemibrain/training_labels.zarr/neurons/fb-outer-groundtruth-with-context-x13542-y2462-z14332/0",
+      "canonical_source": "data/assets/asset_4689f80616ba2e8a7d54",
+      "field_path": "input.validation_volumes[0].annotation_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[0].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "354745455bd06232822a8bfdb5699055b7c4096bf593f2f614d64096a13e5fde"
+}

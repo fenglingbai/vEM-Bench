@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "task_id": "nucmm_z_adjacent_patch_leakage_check_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [],
+  "task_card_sha256": "e2a3d8c12773ff2b82de1ecaf293dbae65d0a65a97d3372627b6e6ce9120d589"
+}

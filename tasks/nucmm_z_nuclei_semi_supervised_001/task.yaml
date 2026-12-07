@@ -1,0 +1,144 @@
+tasks:
+- task_id: nucmm_z_nuclei_semi_supervised_001
+  category: semi_supervised_instance_segmentation
+  input:
+    query: Train a 3D nucleus instance segmentation model using the raw images and
+      nucleus instance annotations of five labeled NucMM-Z training volumes, together
+      with the raw images of five unlabeled volumes. Then perform instance segmentation
+      using only the test-volume raw images. Do not access or use nucleus labels from
+      the test volumes or the unlabeled volumes.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+      voxel_size_provenance: ZYX calibration in nanometers; the arrays are not resampled.
+    labeled_training_volumes:
+    - volume: z_0000_0576_0768
+      raw_path: data/nucmm_z/raw.zarr/z_0000_0576_0768/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0000_0576_0768/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0000_0640_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0000_0640_0832/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0000_0640_0832/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0000_0640_0896
+      raw_path: data/nucmm_z/raw.zarr/z_0000_0640_0896/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0000_0640_0896/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0000_0704_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0000_0704_0832/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0000_0704_0832/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0064_0384_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0064_0384_0832/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0064_0384_0832/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    support_volumes:
+    - volume: z_0064_0448_0960
+      raw_path: data/nucmm_z/raw.zarr/z_0064_0448_0960/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0064_0512_1024
+      raw_path: data/nucmm_z/raw.zarr/z_0064_0512_1024/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0064_0576_0640
+      raw_path: data/nucmm_z/raw.zarr/z_0064_0576_0640/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0064_0704_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0064_0704_0832/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0064_0768_0512
+      raw_path: data/nucmm_z/raw.zarr/z_0064_0768_0512/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    query_volumes:
+    - volume: z_0256_0384_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0256_0384_0832/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0256_0384_0896
+      raw_path: data/nucmm_z/raw.zarr/z_0256_0384_0896/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    validation_policy: labeled_volumes_internal_split_only
+    volume_role_policy: only labeled_training_volumes labels are Agent-visible; support_volumes
+      are unlabeled; every query-volume label is private and forbidden
+  submission:
+    format: zarr_instance_volume_bundle
+    predictions_field: predictions
+    required_prediction_keys:
+    - z_0256_0384_0832
+    - z_0256_0384_0896
+    required_shapes:
+      z_0256_0384_0832:
+      - 64
+      - 64
+      - 64
+      z_0256_0384_0896:
+      - 64
+      - 64
+      - 64
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; positive integer values identify nuclei instances.
+    prediction_value_schema:
+      z_0256_0384_0832:
+        dtype_family: integer
+        background_value: 0
+        foreground_rule: positive_integer_instance_ids
+      z_0256_0384_0896:
+        dtype_family: integer
+        background_value: 0
+        foreground_rule: positive_integer_instance_ids
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

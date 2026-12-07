@@ -1,0 +1,226 @@
+tasks:
+- task_id: syconn_volume0_ultrastructure_component_morphometry_001
+  category: end_to_end_multiclass_component_morphometry
+  input:
+    query: Train using the complete multiclass semantic annotations of SyConn volumes
+      1–6, 17–22, and 25, and use annotations from volumes 28 and 29 to select the
+      model and hyperparameters. Using only the volume 0 raw image, perform multiclass
+      semantic segmentation of mitochondria, vesicle clouds, and synaptic junctions
+      in ROI z[0:128), y[0:512), x[0:512). Perform 26-connected component analysis
+      for each predicted class and report component counts, voxel fractions, and volume
+      lists. Do not access volume 0 labels.
+    labeled_training_volumes:
+    - volume: '1'
+      raw_path: data/syconn/raw.zarr/1/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/1/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '2'
+      raw_path: data/syconn/raw.zarr/2/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/2/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '3'
+      raw_path: data/syconn/raw.zarr/3/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/3/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '4'
+      raw_path: data/syconn/raw.zarr/4/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/4/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '5'
+      raw_path: data/syconn/raw.zarr/5/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/5/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '6'
+      raw_path: data/syconn/raw.zarr/6/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/6/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '17'
+      raw_path: data/syconn/raw.zarr/17/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/17/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '18'
+      raw_path: data/syconn/raw.zarr/18/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/18/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '19'
+      raw_path: data/syconn/raw.zarr/19/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/19/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '20'
+      raw_path: data/syconn/raw.zarr/20/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/20/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '21'
+      raw_path: data/syconn/raw.zarr/21/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/21/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '22'
+      raw_path: data/syconn/raw.zarr/22/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/22/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '25'
+      raw_path: data/syconn/raw.zarr/25/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/25/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    validation_volumes:
+    - volume: '28'
+      raw_path: data/syconn/raw.zarr/28/0
+      annotation_path: data/syconn/validation_labels.zarr/ultrastructure/28/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '29'
+      raw_path: data/syconn/raw.zarr/29/0
+      annotation_path: data/syconn/validation_labels.zarr/ultrastructure/29/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    query_volume:
+      volume: '0'
+      raw_path: data/syconn/raw.zarr/0/0
+      roi_zyx:
+      - - 0
+        - 128
+      - - 0
+        - 512
+      - - 0
+        - 512
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+      analysis_roi_zyx:
+      - - 0
+        - 128
+      - - 0
+        - 512
+      - - 0
+        - 512
+  submission:
+    format: zarr_multiclass_roi_with_scientific_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 128
+    - 512
+    - 512
+    value_semantics: 0=background; 1=mitochondria; 2=vesicle_cloud; 3=synaptic_junction.
+    required_answer_fields:
+    - mitochondria_component_count
+    - mitochondria_fraction
+    - mitochondria_volume_um3_list
+    - vesicle_cloud_component_count
+    - vesicle_cloud_fraction
+    - vesicle_cloud_volume_um3_list
+    - synaptic_junction_component_count
+    - synaptic_junction_fraction
+    - synaptic_junction_volume_um3_list
+    prediction_value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      - 2
+      - 3
+      background_value: 0
+    answer_field_schema:
+      mitochondria_component_count:
+        type: integer
+        minimum: 0
+        unit: count
+      mitochondria_fraction:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+      mitochondria_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      vesicle_cloud_component_count:
+        type: integer
+        minimum: 0
+        unit: count
+      vesicle_cloud_fraction:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+      vesicle_cloud_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      synaptic_junction_component_count:
+        type: integer
+        minimum: 0
+        unit: count
+      synaptic_junction_fraction:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+      synaptic_junction_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

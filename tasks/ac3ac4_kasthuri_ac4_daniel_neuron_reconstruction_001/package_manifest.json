@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "task_id": "ac3ac4_kasthuri_ac4_daniel_neuron_reconstruction_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/ac3ac4_kasthuri/raw.zarr/ac4/0",
+      "canonical_source": "data/assets/asset_ecff70050e646221874c",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "c80af066d91da5586b85d9a92d1214e173d656672bd0d93339a02c3c7f47c56f"
+}

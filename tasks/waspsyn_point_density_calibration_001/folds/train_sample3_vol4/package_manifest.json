@@ -1,0 +1,99 @@
+{
+  "task_id": "waspsyn_point_density_calibration_001",
+  "holdout": "train_sample3_vol4",
+  "task_card": "task.yaml",
+  "isolation_scope": "single_fold_single_fresh_run",
+  "data_mappings": [
+    {
+      "logical_path": "data/waspsyn/raw.zarr/train_sample3_vol0/0",
+      "canonical_source": "data/assets/asset_63e4e3abccc2d30d4c6a",
+      "field_path": "input.labeled_training_volumes[0].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/waspsyn/raw.zarr/train_sample3_vol1/0",
+      "canonical_source": "data/assets/asset_df7b26178ac713f51223",
+      "field_path": "input.labeled_training_volumes[1].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/waspsyn/raw.zarr/train_sample3_vol2/0",
+      "canonical_source": "data/assets/asset_d302f94eeac14c9e5bd6",
+      "field_path": "input.labeled_training_volumes[2].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/waspsyn/raw.zarr/train_sample3_vol3/0",
+      "canonical_source": "data/assets/asset_0328bb82bd5f8e8b07a4",
+      "field_path": "input.labeled_training_volumes[3].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[3].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/waspsyn/raw.zarr/train_sample3_vol4/0",
+      "canonical_source": "data/assets/asset_7b5bbc1a6a0a398fd82a",
+      "field_path": "input.test_volumes[0].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol0/0",
+      "canonical_source": "data/assets/asset_4d7c3401f9d06fbae757",
+      "data_kind": "label",
+      "access_role": "labeled_training",
+      "field_path": "input.labeled_training_volumes[0].annotation_path",
+      "field_paths": [
+        "input.labeled_training_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol1/0",
+      "canonical_source": "data/assets/asset_4358d75a4e3abab3aaed",
+      "data_kind": "label",
+      "access_role": "labeled_training",
+      "field_path": "input.labeled_training_volumes[1].annotation_path",
+      "field_paths": [
+        "input.labeled_training_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol2/0",
+      "canonical_source": "data/assets/asset_4b8055fc54b1189d5b88",
+      "data_kind": "label",
+      "access_role": "labeled_training",
+      "field_path": "input.labeled_training_volumes[2].annotation_path",
+      "field_paths": [
+        "input.labeled_training_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol3/0",
+      "canonical_source": "data/assets/asset_1844c004dad9a0f91544",
+      "data_kind": "label",
+      "access_role": "labeled_training",
+      "field_path": "input.labeled_training_volumes[3].annotation_path",
+      "field_paths": [
+        "input.labeled_training_volumes[3].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "208c54e9af2c3d7ae4208b32002f27a230d0eeec8e1b946d5431e103be4730ab"
+}

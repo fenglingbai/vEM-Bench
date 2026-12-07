@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "task_id": "cremi_generic_model_abc_cleft_reconstruction_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/cremi/raw.zarr/A/0",
+      "canonical_source": "data/assets/asset_d3052c40dc6adff3b7d3",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/cremi/raw.zarr/B/0",
+      "canonical_source": "data/assets/asset_c23356088c53203c7728",
+      "field_path": "input.query_volumes[1].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/cremi/raw.zarr/C/0",
+      "canonical_source": "data/assets/asset_e03b4e509c78d8ad31bc",
+      "field_path": "input.query_volumes[2].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[2].raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "12396ea771bef0501245ea24b349768b51b39620e787ce4c17d347c271f5b732"
+}

@@ -1,0 +1,162 @@
+tasks:
+- task_id: syconn_complete_roi_multiclass_generalization_001
+  category: multivolume_multiclass_generalization
+  input:
+    query: Train and validate using only fully annotated volumes, and predict four-class
+      ultrastructure semantic labels on three frozen, fully annotated ROIs.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    labeled_training_volumes:
+    - volume: '0'
+      raw_path: data/syconn/raw.zarr/0/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/0/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '1'
+      raw_path: data/syconn/raw.zarr/1/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/1/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '2'
+      raw_path: data/syconn/raw.zarr/2/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/2/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '3'
+      raw_path: data/syconn/raw.zarr/3/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/3/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '4'
+      raw_path: data/syconn/raw.zarr/4/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/4/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '5'
+      raw_path: data/syconn/raw.zarr/5/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/5/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '6'
+      raw_path: data/syconn/raw.zarr/6/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/6/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    validation_volumes:
+    - volume: '17'
+      raw_path: data/syconn/raw.zarr/17/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/17/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '18'
+      raw_path: data/syconn/raw.zarr/18/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/18/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    test_volumes:
+    - volume: '19'
+      raw_path: data/syconn/raw.zarr/19/0
+      label_access: forbidden
+      required_shape:
+      - 50
+      - 200
+      - 200
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '22'
+      raw_path: data/syconn/raw.zarr/22/0
+      label_access: forbidden
+      required_shape:
+      - 228
+      - 276
+      - 282
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '29'
+      raw_path: data/syconn/raw.zarr/29/0
+      label_access: forbidden
+      required_shape:
+      - 50
+      - 200
+      - 200
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+  submission:
+    format: zarr_label_volume_bundle
+    predictions_field: predictions
+    required_prediction_keys:
+    - '19'
+    - '22'
+    - '29'
+    required_shape:
+    - 50
+    - 200
+    - 200
+    required_shapes:
+      '19':
+      - 50
+      - 200
+      - 200
+      '22':
+      - 228
+      - 276
+      - 282
+      '29':
+      - 50
+      - 200
+      - 200
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0=background, 1=mitochondria, 2=vesicle cloud, 3=synaptic junction.
+    value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      - 2
+      - 3
+      background_value: 0
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

@@ -1,0 +1,53 @@
+tasks:
+- task_id: mitoemv2_pyra_mitochondria_classical_threshold_density_001
+  category: classical_cpu_analysis
+  input:
+    query: Without training any learning-based model, use only classical image-processing
+      methods (such as filtering, thresholding, and connected-component analysis on
+      the CPU) to estimate the mitochondrial foreground voxel fraction and mitochondrion
+      instance count from the raw image of MitoEMv2-Pyra test volume pyra_train15.
+      Do not access pyra_train15 labels.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    query_volumes:
+    - volume: pyra_train15
+      raw_path: data/mitoemv2/raw.zarr/pyra_train15/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    volume_role_policy: query-volume label is private and forbidden
+  submission:
+    format: structured_numeric_json
+    required_fields:
+    - foreground_fraction
+    - instance_count
+    field_schema:
+      foreground_fraction:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+      instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

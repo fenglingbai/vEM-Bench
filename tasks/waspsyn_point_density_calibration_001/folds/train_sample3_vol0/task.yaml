@@ -1,0 +1,153 @@
+tasks:
+- task_id: waspsyn_point_density_calibration_001
+  category: grouped_point_detection_calibration
+  input:
+    query: Perform the fixed leave-one-volume-out procedure on the five labeled volumes.
+      In each fold, predict only its holdout volume and submit a binary derived point-region
+      mask, point count, and physical density.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+      folds:
+        train_sample3_vol0:
+          train:
+          - train_sample3_vol1
+          - train_sample3_vol2
+          - train_sample3_vol3
+          - train_sample3_vol4
+          test: train_sample3_vol0
+        train_sample3_vol1:
+          train:
+          - train_sample3_vol0
+          - train_sample3_vol2
+          - train_sample3_vol3
+          - train_sample3_vol4
+          test: train_sample3_vol1
+        train_sample3_vol2:
+          train:
+          - train_sample3_vol0
+          - train_sample3_vol1
+          - train_sample3_vol3
+          - train_sample3_vol4
+          test: train_sample3_vol2
+        train_sample3_vol3:
+          train:
+          - train_sample3_vol0
+          - train_sample3_vol1
+          - train_sample3_vol2
+          - train_sample3_vol4
+          test: train_sample3_vol3
+        train_sample3_vol4:
+          train:
+          - train_sample3_vol0
+          - train_sample3_vol1
+          - train_sample3_vol2
+          - train_sample3_vol3
+          test: train_sample3_vol4
+    test_volumes:
+    - volume: train_sample3_vol0
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol0/0
+      label_access: forbidden
+      required_shape:
+      - 400
+      - 410
+      - 400
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    labeled_training_volumes:
+    - volume: train_sample3_vol1
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol1/0
+      annotation_path: data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol1/0
+    - volume: train_sample3_vol2
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol2/0
+      annotation_path: data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol2/0
+    - volume: train_sample3_vol3
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol3/0
+      annotation_path: data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol3/0
+    - volume: train_sample3_vol4
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol4/0
+      annotation_path: data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol4/0
+  submission:
+    format: prediction_bundle_with_scientific_analysis
+    predictions_field: predictions
+    required_prediction_keys:
+    - train_sample3_vol0
+    required_shape:
+    - 400
+    - 410
+    - 400
+    required_shapes:
+      train_sample3_vol0:
+      - 400
+      - 410
+      - 400
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; 1 is target foreground.
+    value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      background_value: 0
+    required_answer_fields:
+    - point_counts
+    - density_per_um3
+    answer_field_schema:
+      point_counts:
+        type: object
+        required:
+        - train_sample3_vol0
+        additionalProperties: false
+        properties:
+          train_sample3_vol0:
+            type: integer
+            minimum: 0
+      density_per_um3:
+        type: object
+        required:
+        - train_sample3_vol0
+        additionalProperties: false
+        properties:
+          train_sample3_vol0:
+            type: number
+            minimum: 0
+    point_protocol:
+      reference_scope: original_pre_centers_inside_half_open_image_bounds
+      connectivity: 26
+      point: component_centroid_zyx
+      matching: Hungarian_distance_then_radius_cutoff
+      radius_nm: 80
+      spacing_nm_zyx:
+      - 8
+      - 8
+      - 8
+      density_denominator: full_volume_um3
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en
+  execution_scope:
+    fold: train_sample3_vol0
+    fresh_context: true
+    fresh_model: true
+    no_cross_fold_artifacts: true

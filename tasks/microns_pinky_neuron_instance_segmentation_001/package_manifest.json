@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "task_id": "microns_pinky_neuron_instance_segmentation_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/microns_pinky/raw.zarr/pinky_vol101/0",
+      "canonical_source": "data/assets/asset_b5574efabd10a2acb552",
+      "field_path": "input.support_volumes[0].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_pinky/raw.zarr/pinky_vol102/0",
+      "canonical_source": "data/assets/asset_b17c3edeb1c67b46f423",
+      "field_path": "input.support_volumes[1].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_pinky/raw.zarr/pinky_vol103/0",
+      "canonical_source": "data/assets/asset_837dacf2c4328727ca9d",
+      "field_path": "input.support_volumes[2].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_pinky/raw.zarr/pinky_vol104/0",
+      "canonical_source": "data/assets/asset_b7ddb3d20abd3eb45a9f",
+      "field_path": "input.support_volumes[3].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[3].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_pinky/raw.zarr/pinky_vol401/0",
+      "canonical_source": "data/assets/asset_e0bf9e383e754703209a",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_pinky/raw.zarr/pinky_vol501/0",
+      "canonical_source": "data/assets/asset_3f7954dbe4df55b8f4c7",
+      "field_path": "input.query_volumes[1].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_pinky/training_labels.zarr/neuron/pinky_vol101/0",
+      "canonical_source": "data/assets/asset_4274914ccf88417baf14",
+      "field_path": "input.support_volumes[0].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_pinky/training_labels.zarr/neuron/pinky_vol102/0",
+      "canonical_source": "data/assets/asset_1aac8d62c2faddbb5432",
+      "field_path": "input.support_volumes[1].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_pinky/training_labels.zarr/neuron/pinky_vol103/0",
+      "canonical_source": "data/assets/asset_e4fe8d62cf1ea11b85d0",
+      "field_path": "input.support_volumes[2].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_pinky/training_labels.zarr/neuron/pinky_vol104/0",
+      "canonical_source": "data/assets/asset_0a47568e33e6e6634f0f",
+      "field_path": "input.support_volumes[3].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[3].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "3a039c348b1f38013514b0baa8e4a385a1ff85c168b646c2faaeff4df81a6bbb"
+}

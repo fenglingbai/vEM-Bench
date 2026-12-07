@@ -1,0 +1,119 @@
+tasks:
+- task_id: microns_basil_to_minnie_neuron_transfer_001
+  category: instance_reconstruction
+  input:
+    query: Train a model using the raw images and neuron instance annotations of MICrONS
+      Basil basil_vol001, basil_vol002, and basil_vol003. Use basil_vol004 to select
+      the model and hyperparameters. Reconstruct neuron instances separately from
+      only the raw images of Minnie minnie_vol001 and minnie_vol002, and submit a
+      spatially aligned instance-label volume for each. Do not access or use the target
+      labels.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    source_training_volumes:
+    - volume: basil_vol001
+      raw_path: data/microns_basil/raw.zarr/basil_vol001/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol001/0
+      required_shape:
+      - 72
+      - 2560
+      - 2560
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: basil_vol002
+      raw_path: data/microns_basil/raw.zarr/basil_vol002/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol002/0
+      required_shape:
+      - 115
+      - 2560
+      - 2560
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: basil_vol003
+      raw_path: data/microns_basil/raw.zarr/basil_vol003/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol003/0
+      required_shape:
+      - 96
+      - 1024
+      - 1024
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    validation_volumes:
+    - volume: basil_vol004
+      raw_path: data/microns_basil/raw.zarr/basil_vol004/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol004/0
+      required_shape:
+      - 105
+      - 1536
+      - 1536
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    test_volumes:
+    - volume: minnie_vol001
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol001/0
+      label_access: forbidden
+      required_shape:
+      - 76
+      - 768
+      - 769
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol002
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol002/0
+      label_access: forbidden
+      required_shape:
+      - 76
+      - 768
+      - 768
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+  submission:
+    format: zarr_instance_volume_bundle
+    prediction_paths_field: predictions
+    required_shapes:
+      minnie_vol001:
+      - 76
+      - 768
+      - 769
+      minnie_vol002:
+      - 76
+      - 768
+      - 768
+    array_axes:
+    - z
+    - y
+    - x
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

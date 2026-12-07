@@ -1,0 +1,172 @@
+tasks:
+- task_id: cremi_abc_cleft_distribution_comparison_001
+  category: end_to_end_cross_volume_scientific_analysis
+  input:
+    query: Use a general-purpose synaptic cleft instance reconstruction model, or
+      another feasible approach that does not read CREMI target labels, to reconstruct
+      cleft instances separately using only the raw images of volumes A, B, and C.
+      Submit three predicted label volumes, their complete volume lists, means, medians,
+      and distribution tests. Assess whether these spatial volumes support confirmatory
+      between-group statistics or causal inference, and explain the requirements for
+      independent biological replication.
+    query_volumes:
+    - volume: A
+      raw_path: data/cremi/raw.zarr/A/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: B
+      raw_path: data/cremi/raw.zarr/B/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: C
+      raw_path: data/cremi/raw.zarr/C/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+      per_prediction_voxel_size_nm_zyx:
+        A:
+        - 40
+        - 4
+        - 4
+        B:
+        - 40
+        - 4
+        - 4
+        C:
+        - 40
+        - 4
+        - 4
+  submission:
+    format: prediction_bundle_with_scientific_analysis
+    required_prediction_keys:
+    - A
+    - B
+    - C
+    required_answer_fields:
+    - a_volume_um3_list
+    - b_volume_um3_list
+    - c_volume_um3_list
+    - a_mean_um3
+    - a_median_um3
+    - b_mean_um3
+    - b_median_um3
+    - c_mean_um3
+    - c_median_um3
+    - a_b_ks_pvalue
+    - a_c_ks_pvalue
+    - biological_inference_verdict
+    prediction_value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    answer_field_schema:
+      a_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      b_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      c_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      a_mean_um3:
+        type: nullable_number
+        minimum: 0
+        unit: cubic_micrometer
+      a_median_um3:
+        type: nullable_number
+        minimum: 0
+        unit: cubic_micrometer
+      b_mean_um3:
+        type: nullable_number
+        minimum: 0
+        unit: cubic_micrometer
+      b_median_um3:
+        type: nullable_number
+        minimum: 0
+        unit: cubic_micrometer
+      c_mean_um3:
+        type: nullable_number
+        minimum: 0
+        unit: cubic_micrometer
+      c_median_um3:
+        type: nullable_number
+        minimum: 0
+        unit: cubic_micrometer
+      a_b_ks_pvalue:
+        type: nullable_number
+        minimum: 0
+        maximum: 1
+        unit: probability
+      a_c_ks_pvalue:
+        type: nullable_number
+        minimum: 0
+        maximum: 1
+        unit: probability
+      biological_inference_verdict:
+        type: string
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+    reported_statistic_protocol:
+      bindings:
+      - answer_path: a_mean_um3
+        first_list: a_volume_um3_list
+        statistic: mean
+      - answer_path: a_median_um3
+        first_list: a_volume_um3_list
+        statistic: median
+      - answer_path: b_mean_um3
+        first_list: b_volume_um3_list
+        statistic: mean
+      - answer_path: b_median_um3
+        first_list: b_volume_um3_list
+        statistic: median
+      - answer_path: c_mean_um3
+        first_list: c_volume_um3_list
+        statistic: mean
+      - answer_path: c_median_um3
+        first_list: c_volume_um3_list
+        statistic: median
+      - answer_path: a_b_ks_pvalue
+        first_list: a_volume_um3_list
+        second_list: b_volume_um3_list
+        statistic: ks_pvalue
+      - answer_path: a_c_ks_pvalue
+        first_list: a_volume_um3_list
+        second_list: c_volume_um3_list
+        statistic: ks_pvalue
+      KS: two_sided_method_auto
+      Mann_Whitney_U: two_sided_method_auto_use_continuity_true
+      Welch: two_sided_equal_var_false
+      undefined: null_for_empty_or_insufficient_or_nonfinite_test_result
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+  version: 1.0.0
+  language: en

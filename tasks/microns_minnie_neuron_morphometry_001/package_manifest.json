@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "task_id": "microns_minnie_neuron_morphometry_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol001/0",
+      "canonical_source": "data/assets/asset_86c7ae99a4639c4e73fa",
+      "field_path": "input.support_volumes[0].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol002/0",
+      "canonical_source": "data/assets/asset_ecc72c0a3d669469db5e",
+      "field_path": "input.support_volumes[1].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol003/0",
+      "canonical_source": "data/assets/asset_2993d21d92a705ceced2",
+      "field_path": "input.support_volumes[2].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol004/0",
+      "canonical_source": "data/assets/asset_17bba888bed7e9ea3ef2",
+      "field_path": "input.support_volumes[3].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[3].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol005/0",
+      "canonical_source": "data/assets/asset_4052e4fb923c559e89c8",
+      "field_path": "input.support_volumes[4].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[4].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol026/0",
+      "canonical_source": "data/assets/asset_815f8d938c74d28a4487",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol027/0",
+      "canonical_source": "data/assets/asset_a3d0c8cb6f91e5196388",
+      "field_path": "input.query_volumes[1].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol028/0",
+      "canonical_source": "data/assets/asset_05321c4c771064a4efee",
+      "field_path": "input.query_volumes[2].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol001/0",
+      "canonical_source": "data/assets/asset_6383af1909a6961a98d5",
+      "field_path": "input.support_volumes[0].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol002/0",
+      "canonical_source": "data/assets/asset_e0f91abb8d5d25d9f3b3",
+      "field_path": "input.support_volumes[1].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol003/0",
+      "canonical_source": "data/assets/asset_afb0260dabce778748f8",
+      "field_path": "input.support_volumes[2].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol004/0",
+      "canonical_source": "data/assets/asset_83fe2130ca3f6e8a61b0",
+      "field_path": "input.support_volumes[3].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[3].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol005/0",
+      "canonical_source": "data/assets/asset_254befdff90f90a92554",
+      "field_path": "input.support_volumes[4].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[4].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "146fec27ce8be68e6c98e76a5cdaddd1982502e46e5dfae7e5fca9eeba0b139b"
+}

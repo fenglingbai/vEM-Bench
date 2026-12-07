@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "task_id": "axonem_microns_to_ac3ac4_axon_transfer_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/ac3ac4_kasthuri/raw.zarr/ac3_full/0",
+      "canonical_source": "data/assets/asset_5b79309ae32cef1e71a5",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path",
+        "input.test_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/human_z0_y0_y0/0",
+      "canonical_source": "data/assets/asset_16a3a8b4421b620ba1cf",
+      "field_path": "input.source_training_volumes[0].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/training_labels.zarr/axons/human_z0_y0_y0/0",
+      "canonical_source": "data/assets/asset_4ba80ea439e783e641b4",
+      "field_path": "input.source_training_volumes[0].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/raw.zarr/basil_vol001/0",
+      "canonical_source": "data/assets/asset_e10139a8d3f5dbfc98c9",
+      "field_path": "input.source_training_volumes[1].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/training_labels.zarr/neuron/basil_vol001/0",
+      "canonical_source": "data/assets/asset_e4d295a086c88a7748e5",
+      "field_path": "input.source_training_volumes[1].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/ac3ac4_kasthuri/raw.zarr/ac4/0",
+      "canonical_source": "data/assets/asset_ecff70050e646221874c",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_path": "input.test_volumes[1].raw_path",
+      "field_paths": [
+        "input.test_volumes[1].raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "1aadcd77fb0988000991739f155db11923cebce88a05e7d5321ef037c0916acf"
+}

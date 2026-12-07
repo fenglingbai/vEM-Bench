@@ -1,0 +1,241 @@
+tasks:
+- task_id: microns_minnie_neuron_instance_segmentation_001
+  category: full_supervised_instance_segmentation
+  input:
+    query: Reconstruct instances in minnie_vol026–028 and submit the instance count
+      for each volume. Evaluation includes per-volume counts, ranking, and consistency
+      with the predictions.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    support_volumes:
+    - volume: minnie_vol001
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol001/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol001/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol002
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol002/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol002/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol003
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol003/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol003/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol004
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol004/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol004/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol005
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol005/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol005/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol006
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol006/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol006/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol008
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol008/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol008/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol009
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol009/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol009/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol010
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol010/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol010/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol011
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol011/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol011/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol013
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol013/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol013/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol014
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol014/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol014/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol015
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol015/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol015/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol016
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol016/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol016/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol018
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol018/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol018/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol019
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol019/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol019/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol020
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol020/0
+      annotation_path: data/microns_minnie/training_labels.zarr/neuron/minnie_vol020/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    query_volumes:
+    - volume: minnie_vol026
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol026/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol027
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol027/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: minnie_vol028
+      raw_path: data/microns_minnie/raw.zarr/minnie_vol028/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    validation_policy: support_volumes_internal_split_only
+    volume_role_policy: only support_volumes labels are Agent-visible; every query-volume
+      label is private and forbidden
+  submission:
+    format: zarr_instance_volume_bundle_with_scalar_analysis
+    predictions_field: predictions
+    required_prediction_keys:
+    - minnie_vol026
+    - minnie_vol027
+    - minnie_vol028
+    required_shapes:
+      minnie_vol026:
+      - 72
+      - 1024
+      - 1024
+      minnie_vol027:
+      - 72
+      - 769
+      - 769
+      minnie_vol028:
+      - 72
+      - 1536
+      - 1024
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; positive integer values identify neuron instances.
+    prediction_value_schema:
+      minnie_vol026:
+        dtype_family: integer
+        background_value: 0
+        foreground_rule: positive_integer_instance_ids
+      minnie_vol027:
+        dtype_family: integer
+        background_value: 0
+        foreground_rule: positive_integer_instance_ids
+      minnie_vol028:
+        dtype_family: integer
+        background_value: 0
+        foreground_rule: positive_integer_instance_ids
+    required_answer_fields:
+    - instance_count_minnie_vol026
+    - instance_count_minnie_vol027
+    - instance_count_minnie_vol028
+    answer_field_schema:
+      instance_count_minnie_vol026:
+        type: integer
+        minimum: 0
+        unit: count
+      instance_count_minnie_vol027:
+        type: integer
+        minimum: 0
+        unit: count
+      instance_count_minnie_vol028:
+        type: integer
+        minimum: 0
+        unit: count
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+    worst_volume_protocol:
+      worst_volume_score: minimum_instance_f1
+      worst_volume_vi_bits: maximum_split_bits_plus_merge_bits
+      direction:
+        instance_f1: higher_better
+        vi_bits: lower_better
+    ranking_protocols:
+      internal_count_ranking:
+        direction: ascending
+        ties: key
+        volume_keys:
+        - minnie_vol026
+        - minnie_vol027
+        - minnie_vol028
+  version: 1.0.0
+  language: en

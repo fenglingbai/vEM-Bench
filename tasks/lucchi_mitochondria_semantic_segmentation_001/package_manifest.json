@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "task_id": "lucchi_mitochondria_semantic_segmentation_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/lucchi/raw.zarr/test/0",
+      "canonical_source": "data/assets/asset_773983300b18d21a24f4",
+      "field_path": "input.test_volumes[0].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/lucchi/raw.zarr/train/0",
+      "canonical_source": "data/assets/asset_c743a1b48f479586d784",
+      "field_path": "input.labeled_training_volumes[0].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/lucchi/training_labels.zarr/mitochondria/train/0",
+      "canonical_source": "data/assets/asset_82e8585926802cca1990",
+      "field_path": "input.labeled_training_volumes[0].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[0].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "b86e28d3b441cd686bf0cd9286725f2e0d34926d32fd58dcee7e3ea9794c4a63"
+}

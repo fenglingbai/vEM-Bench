@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "task_id": "mitoemv1_h_anisotropic_to_isotropic_resampling_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/mitoemv1/raw.zarr/H_val/0",
+      "canonical_source": "data/assets/asset_9656175855596a89f08a",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "884c33ecd37ef359e403ec07d9b65d99d7fb8f40e18834cea953794019f9f835"
+}

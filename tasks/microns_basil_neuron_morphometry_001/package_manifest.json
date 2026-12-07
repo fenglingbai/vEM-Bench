@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "task_id": "microns_basil_neuron_morphometry_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/microns_basil/raw.zarr/basil_vol001/0",
+      "canonical_source": "data/assets/asset_e10139a8d3f5dbfc98c9",
+      "field_path": "input.support_volumes[0].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/raw.zarr/basil_vol002/0",
+      "canonical_source": "data/assets/asset_34394cb4ed6e6a2f79c4",
+      "field_path": "input.support_volumes[1].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/raw.zarr/basil_vol003/0",
+      "canonical_source": "data/assets/asset_741d141224f336f17060",
+      "field_path": "input.support_volumes[2].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/raw.zarr/basil_vol004/0",
+      "canonical_source": "data/assets/asset_f3d908a3516a5be709df",
+      "field_path": "input.support_volumes[3].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[3].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/raw.zarr/basil_vol005/0",
+      "canonical_source": "data/assets/asset_760e32df334eafd2c52a",
+      "field_path": "input.support_volumes[4].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[4].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/raw.zarr/basil_vol011/0",
+      "canonical_source": "data/assets/asset_6480832c0c4e6d518d70",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/training_labels.zarr/neuron/basil_vol001/0",
+      "canonical_source": "data/assets/asset_e4d295a086c88a7748e5",
+      "field_path": "input.support_volumes[0].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/training_labels.zarr/neuron/basil_vol002/0",
+      "canonical_source": "data/assets/asset_579964d1d5b1e9e7cafa",
+      "field_path": "input.support_volumes[1].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/training_labels.zarr/neuron/basil_vol003/0",
+      "canonical_source": "data/assets/asset_f4c78630fd0a21862c5f",
+      "field_path": "input.support_volumes[2].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/training_labels.zarr/neuron/basil_vol004/0",
+      "canonical_source": "data/assets/asset_4086112dc6056fae08fa",
+      "field_path": "input.support_volumes[3].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[3].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/training_labels.zarr/neuron/basil_vol005/0",
+      "canonical_source": "data/assets/asset_a86b1f04ae0ab4af6a7f",
+      "field_path": "input.support_volumes[4].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[4].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "7012de869660d45ee35be484ad2cd169d059369b7325b37bbcfb16b9ae5101e3"
+}

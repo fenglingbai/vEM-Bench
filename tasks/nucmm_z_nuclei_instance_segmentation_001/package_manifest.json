@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "task_id": "nucmm_z_nuclei_instance_segmentation_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0000_0576_0768/0",
+      "canonical_source": "data/assets/asset_b81e8dd9a45e1f56e763",
+      "field_path": "input.support_volumes[0].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0000_0640_0832/0",
+      "canonical_source": "data/assets/asset_4f76739c40ec7eea07f5",
+      "field_path": "input.support_volumes[1].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0000_0640_0896/0",
+      "canonical_source": "data/assets/asset_d5187102075c1b81f18e",
+      "field_path": "input.support_volumes[2].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0000_0704_0832/0",
+      "canonical_source": "data/assets/asset_c26b865edb38132bff1a",
+      "field_path": "input.support_volumes[3].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[3].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0064_0384_0832/0",
+      "canonical_source": "data/assets/asset_9bb8d623343acdf67e17",
+      "field_path": "input.support_volumes[4].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[4].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0256_0384_0832/0",
+      "canonical_source": "data/assets/asset_838541152624e30cde81",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0000_0576_0768/0",
+      "canonical_source": "data/assets/asset_46015fcb006ee73de317",
+      "field_path": "input.support_volumes[0].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0000_0640_0832/0",
+      "canonical_source": "data/assets/asset_646145cb2b45a81c143b",
+      "field_path": "input.support_volumes[1].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0000_0640_0896/0",
+      "canonical_source": "data/assets/asset_cda3919132cf576ad54f",
+      "field_path": "input.support_volumes[2].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0000_0704_0832/0",
+      "canonical_source": "data/assets/asset_cd098d511d45f688ac71",
+      "field_path": "input.support_volumes[3].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[3].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0064_0384_0832/0",
+      "canonical_source": "data/assets/asset_8f817af1aa1a6d7ffa00",
+      "field_path": "input.support_volumes[4].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[4].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "6aa0f25f380a440f99f63589a74f680db1b018eb372197c09c1a266f4063efc4"
+}

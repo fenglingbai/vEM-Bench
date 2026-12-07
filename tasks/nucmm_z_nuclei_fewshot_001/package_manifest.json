@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "task_id": "nucmm_z_nuclei_fewshot_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0000_0576_0768/0",
+      "canonical_source": "data/assets/asset_b81e8dd9a45e1f56e763",
+      "field_path": "input.support_volumes[0].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0256_0384_0832/0",
+      "canonical_source": "data/assets/asset_838541152624e30cde81",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0256_0384_0896/0",
+      "canonical_source": "data/assets/asset_fc82c1217c137cb11226",
+      "field_path": "input.query_volumes[1].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0000_0576_0768/0",
+      "canonical_source": "data/assets/asset_46015fcb006ee73de317",
+      "field_path": "input.support_volumes[0].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[0].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "25777ad6ba69229894a67e2b61ca1c8fe33e2dd336ef027d72e0fd0f3e45637e"
+}

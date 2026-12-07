@@ -1,0 +1,84 @@
+tasks:
+- task_id: microns_basil_axial_boundary_s0_001
+  category: limitation_analysis
+  input:
+    query: Inspect the MICrONS basil_vol011 raw image and its sampling scale. Determine
+      whether its axial sampling is sufficient to establish a chemical synaptic cleft
+      width of approximately 20–30 nm. Submit this judgment as a Boolean, and select
+      the corresponding conclusion type, the conclusions supported at the current
+      sampling, and the imaging conditions required to establish cleft width from
+      the submission protocol options.
+    volume: basil_vol011
+    raw_path: data/microns_basil/raw.zarr/basil_vol011/0
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    voxel_size_nm_zyx:
+    - 40
+    - 4
+    - 4
+  submission:
+    format: structured_reasoning_json
+    payload: answer
+    required_fields:
+    - verdict
+    - axial_resolution_sufficient
+    - supported_conclusion
+    - required_imaging_condition
+    field_schema:
+      verdict:
+        type: string
+        enum:
+        - descriptive_benchmark_only
+        - descriptive_single_volume_only
+        - descriptive_only
+        - confirmatory_group_difference_supported
+        - causal_effect_supported
+        - evidence_insufficient_to_judge
+        - axial_resolution_insufficient_for_cleft_width
+        - axial_resolution_sufficient_for_cleft_width
+      axial_resolution_sufficient:
+        type: boolean
+      supported_conclusion:
+        type: string_or_string_list
+        enum:
+        - descriptive morphology or spatial statistics of neurons at the delivered
+          40 nm z / 4 nm xy sampling
+        - segmentation or reconstruction performance on the observed volume
+        - a confirmed treatment or disease effect across independent animals
+        - a confirmed causal mechanism from the supplied volumes
+        - confirmed individual chemical synaptic cleft width at the delivered axial
+          sampling
+        selection: one_or_more_unique_options
+        scoring: nonempty_selection_and_every_selected_option_accepted
+      required_imaging_condition:
+        type: string_or_string_list
+        enum:
+        - isotropic or near-isotropic z sampling finer than the ~20-30 nm synaptic
+          cleft
+        - higher axial resolution (e.g. FIB-SEM or ATUM with thinner sections) to
+          resolve cleft width
+        - in-plane interpolation alone with unchanged axial sampling
+        - no additional axial information is required
+        selection: one_or_more_unique_options
+        scoring: nonempty_selection_and_every_selected_option_accepted
+    optional_fields:
+    - explanation
+    explanation_scored: false
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

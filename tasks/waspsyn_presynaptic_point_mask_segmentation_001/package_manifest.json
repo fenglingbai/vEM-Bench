@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "task_id": "waspsyn_presynaptic_point_mask_segmentation_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/waspsyn/raw.zarr/train_sample3_vol4/0",
+      "canonical_source": "data/assets/asset_7b5bbc1a6a0a398fd82a",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "cbd511f1c7dfc5d942cccc50985dc83a8f4426ebbb62765ecc0a8c2a061dee7b"
+}

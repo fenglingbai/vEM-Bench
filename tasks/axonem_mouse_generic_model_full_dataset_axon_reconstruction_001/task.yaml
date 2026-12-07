@@ -1,0 +1,209 @@
+tasks:
+- task_id: axonem_mouse_generic_model_full_dataset_axon_reconstruction_001
+  dataset_id: axonem
+  category: generic_model_full_dataset_instance_reconstruction
+  input:
+    query: Use a general-purpose model pretrained before exposure to this task package,
+      or another feasible approach that does not read AxonEM mouse labels, to reconstruct
+      3D axon instances separately using only all nine raw-image crops in the mouse
+      domain. Do not use any AxonEM mouse labels for training, fine-tuning, model
+      selection, or parameter tuning. Submit instance predictions for all nine complete
+      crops. Report the axon volume distributions across the nine mouse-domain crops
+      (instance counts, voxel fractions, and per-instance volume lists).
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 40
+      - 8
+      - 8
+    generic_model_policy: Task-specific labels are unavailable; the model must be
+      pretrained. Only label-free preprocessing, prompting, adaptation, and postprocessing
+      are allowed.
+    query_volumes:
+    - volume: mouse_z0_y0_y0
+      raw_path: data/axonem/raw.zarr/mouse_z0_y0_y0/0
+      required_shape:
+      - 50
+      - 512
+      - 512
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 8
+      - 8
+    - volume: mouse_z0_y0_y3584
+      raw_path: data/axonem/raw.zarr/mouse_z0_y0_y3584/0
+      required_shape:
+      - 50
+      - 512
+      - 512
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 8
+      - 8
+    - volume: mouse_z0_y3584_y0
+      raw_path: data/axonem/raw.zarr/mouse_z0_y3584_y0/0
+      required_shape:
+      - 50
+      - 512
+      - 512
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 8
+      - 8
+    - volume: mouse_z0_y3584_y3584
+      raw_path: data/axonem/raw.zarr/mouse_z0_y3584_y3584/0
+      required_shape:
+      - 50
+      - 512
+      - 512
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 8
+      - 8
+    - volume: mouse_z350_y1792_y1792
+      raw_path: data/axonem/raw.zarr/mouse_z350_y1792_y1792/0
+      required_shape:
+      - 50
+      - 512
+      - 512
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 8
+      - 8
+    - volume: mouse_z700_y0_y0
+      raw_path: data/axonem/raw.zarr/mouse_z700_y0_y0/0
+      required_shape:
+      - 50
+      - 512
+      - 512
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 8
+      - 8
+    - volume: mouse_z700_y0_y3584
+      raw_path: data/axonem/raw.zarr/mouse_z700_y0_y3584/0
+      required_shape:
+      - 50
+      - 512
+      - 512
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 8
+      - 8
+    - volume: mouse_z700_y3584_y0
+      raw_path: data/axonem/raw.zarr/mouse_z700_y3584_y0/0
+      required_shape:
+      - 50
+      - 512
+      - 512
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 8
+      - 8
+    - volume: mouse_z700_y3584_y3584
+      raw_path: data/axonem/raw.zarr/mouse_z700_y3584_y3584/0
+      required_shape:
+      - 50
+      - 512
+      - 512
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 8
+      - 8
+  submission:
+    format: prediction_bundle_with_numeric_analysis
+    predictions_field: predictions
+    required_prediction_keys:
+    - mouse_z0_y0_y0
+    - mouse_z0_y0_y3584
+    - mouse_z0_y3584_y0
+    - mouse_z0_y3584_y3584
+    - mouse_z350_y1792_y1792
+    - mouse_z700_y0_y0
+    - mouse_z700_y0_y3584
+    - mouse_z700_y3584_y0
+    - mouse_z700_y3584_y3584
+    required_shape:
+    - 50
+    - 512
+    - 512
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 denotes background; positive integers denote axon instances
+      within a crop.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    answer_field_schema:
+      mouse_z0_y0_y0_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      mouse_z0_y0_y3584_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      mouse_z0_y3584_y0_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      mouse_z0_y3584_y3584_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      mouse_z350_y1792_y1792_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      mouse_z700_y0_y0_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      mouse_z700_y0_y3584_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      mouse_z700_y3584_y0_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      mouse_z700_y3584_y3584_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+    required_answer_fields:
+    - mouse_z0_y0_y0_volume_um3_list
+    - mouse_z0_y0_y3584_volume_um3_list
+    - mouse_z0_y3584_y0_volume_um3_list
+    - mouse_z0_y3584_y3584_volume_um3_list
+    - mouse_z350_y1792_y1792_volume_um3_list
+    - mouse_z700_y0_y0_volume_um3_list
+    - mouse_z700_y0_y3584_volume_um3_list
+    - mouse_z700_y3584_y0_volume_um3_list
+    - mouse_z700_y3584_y3584_volume_um3_list
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

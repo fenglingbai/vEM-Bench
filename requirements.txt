@@ -1,0 +1,7 @@
+numpy==2.2.6
+PyYAML==6.0.2
+zarr==2.18.3
+scipy==1.15.3
+scikit-image==0.25.2
+matplotlib==3.10.3
+numcodecs==0.13.1

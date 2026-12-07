@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "task_id": "mitoemv2_pyra_mitochondria_fewshot_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train01/0",
+      "canonical_source": "data/assets/asset_d81ba044ec572a6892df",
+      "field_path": "input.support_volumes[0].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train15/0",
+      "canonical_source": "data/assets/asset_fd62f611c7a5f0212e1e",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train16/0",
+      "canonical_source": "data/assets/asset_ce2912fa0ad3cfd362ce",
+      "field_path": "input.query_volumes[1].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train17/0",
+      "canonical_source": "data/assets/asset_d1f5b8c5a1dfea9ac8b7",
+      "field_path": "input.query_volumes[2].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/training_labels.zarr/mitochondria/pyra_train01/0",
+      "canonical_source": "data/assets/asset_51fb7fcbee070ab15f3b",
+      "field_path": "input.support_volumes[0].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[0].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "89e38ff06cd95a37c05ddc36eb3b21c9cfa4abe5dac93946a4a2796e4013dd6e"
+}

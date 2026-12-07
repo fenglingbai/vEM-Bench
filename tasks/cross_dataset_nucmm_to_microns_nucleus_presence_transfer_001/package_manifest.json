@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "task_id": "cross_dataset_nucmm_to_microns_nucleus_presence_transfer_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [],
+  "task_card_sha256": "fbf6ef591a2ffda4be2d96f9bb8cadc98e53557e2c9681aefade8922440ae854"
+}

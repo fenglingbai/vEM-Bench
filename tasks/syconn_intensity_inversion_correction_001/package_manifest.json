@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "task_id": "syconn_intensity_inversion_correction_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/syconn/raw.zarr/0/0",
+      "canonical_source": "data/assets/asset_d4a74b399dec832a4fe1",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "906aa6f3c2d960eddcdbc83f4cc714f001c5192e12da51e4ec56c12f0e7a2423"
+}

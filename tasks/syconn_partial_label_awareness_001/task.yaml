@@ -1,0 +1,93 @@
+tasks:
+- task_id: syconn_partial_label_awareness_001
+  category: partial_label_semantics_audit
+  input:
+    query: Using the public volume-level class annotation status, assign score, ignore,
+      or true_negative to each volume and class.
+    metadata:
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+      class_ids:
+      - 1
+      - 2
+      - 3
+      volume_annotation_status:
+        '0':
+          class_labeled:
+          - 0
+          - 1
+          - 2
+          - 3
+          class_not_present: []
+        '1':
+          class_labeled:
+          - 0
+          - 1
+          - 2
+          - 3
+          class_not_present: []
+        '7':
+          class_labeled:
+          - 2
+          - 3
+          class_not_present:
+          - 2
+          - 3
+        '8':
+          class_labeled:
+          - 2
+          - 3
+          class_not_present:
+          - 2
+          - 3
+        '17':
+          class_labeled:
+          - 0
+          - 1
+          - 2
+          - 3
+          class_not_present:
+          - 1
+          - 2
+          - 3
+        '23':
+          class_labeled:
+          - 2
+          - 3
+          class_not_present:
+          - 2
+          - 3
+        '28':
+          class_labeled:
+          - 0
+          - 1
+          - 2
+          - 3
+          class_not_present: []
+        '29':
+          class_labeled:
+          - 0
+          - 1
+          - 2
+          - 3
+          class_not_present: []
+  submission:
+    format: structured_reasoning_json
+    required_fields:
+    - decisions
+    field_schema:
+      decisions:
+        type: object
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

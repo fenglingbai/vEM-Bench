@@ -1,0 +1,89 @@
+tasks:
+- task_id: fib25_neuron_morphology_distribution_001
+  category: end_to_end_reconstruction_morphometry
+  input:
+    query: Train on the standardized FIB25 volume train_1 and validate on train_2.
+      Reconstruct neuron instances using only the test_1 raw image. Report the instance
+      count, complete-instance count, voxel fraction, and per-instance lists of volume,
+      surface area, major-axis length, and minor-axis length from the predictions,
+      distinguishing instances truncated at the boundaries.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    support_volumes:
+    - volume: train_1
+      raw_path: data/fib25/raw.zarr/train_1/0
+      annotation_path: data/fib25/training_labels.zarr/neurons/train_1/0
+    - volume: train_2
+      raw_path: data/fib25/raw.zarr/train_2/0
+      annotation_path: data/fib25/training_labels.zarr/neurons/train_2/0
+    query_volumes:
+    - volume: test_1
+      raw_path: data/fib25/raw.zarr/test_1/0
+      label_access: forbidden
+  submission:
+    format: zarr_instance_volume_with_scientific_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 520
+    - 520
+    - 520
+    required_answer_fields:
+    - instance_count
+    - foreground_fraction
+    - complete_instance_count
+    - volume_um3_list
+    - surface_area_um2_list
+    - major_axis_um_list
+    - minor_axis_um_list
+    prediction_value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    answer_field_schema:
+      instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+      foreground_fraction:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+      complete_instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+      volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      major_axis_um_list:
+        type: number_list
+        minimum: 0
+        unit: micrometer
+      minor_axis_um_list:
+        type: number_list
+        minimum: 0
+        unit: micrometer
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

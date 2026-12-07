@@ -1,0 +1,349 @@
+{
+  "schema_version": "1.0",
+  "task_id": "microns_minnie_to_pinky_neuron_transfer_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol001/0",
+      "canonical_source": "data/assets/asset_86c7ae99a4639c4e73fa",
+      "field_path": "input.source_training_volumes[0].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol002/0",
+      "canonical_source": "data/assets/asset_ecc72c0a3d669469db5e",
+      "field_path": "input.source_training_volumes[1].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol003/0",
+      "canonical_source": "data/assets/asset_2993d21d92a705ceced2",
+      "field_path": "input.source_training_volumes[2].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol004/0",
+      "canonical_source": "data/assets/asset_17bba888bed7e9ea3ef2",
+      "field_path": "input.source_training_volumes[3].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[3].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol005/0",
+      "canonical_source": "data/assets/asset_4052e4fb923c559e89c8",
+      "field_path": "input.source_training_volumes[4].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[4].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol006/0",
+      "canonical_source": "data/assets/asset_f66189c14af7a7021e10",
+      "field_path": "input.source_training_volumes[5].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[5].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol008/0",
+      "canonical_source": "data/assets/asset_476e1344f29943f69f75",
+      "field_path": "input.source_training_volumes[6].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[6].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol009/0",
+      "canonical_source": "data/assets/asset_9ff9a89da03c90c22ae4",
+      "field_path": "input.source_training_volumes[7].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[7].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol010/0",
+      "canonical_source": "data/assets/asset_487ed1fe31f22d05ee75",
+      "field_path": "input.source_training_volumes[8].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[8].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol011/0",
+      "canonical_source": "data/assets/asset_ef172b00a0749d41b3d4",
+      "field_path": "input.source_training_volumes[9].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[9].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol013/0",
+      "canonical_source": "data/assets/asset_30d010ea441af160936d",
+      "field_path": "input.source_training_volumes[10].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[10].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol014/0",
+      "canonical_source": "data/assets/asset_a56c5e0bf9b513dc2ccd",
+      "field_path": "input.source_training_volumes[11].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[11].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol015/0",
+      "canonical_source": "data/assets/asset_fb6fc8e47533a398bdf5",
+      "field_path": "input.source_training_volumes[12].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[12].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol016/0",
+      "canonical_source": "data/assets/asset_cc28bba1384589977609",
+      "field_path": "input.source_training_volumes[13].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[13].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol018/0",
+      "canonical_source": "data/assets/asset_51a593b74e9fbfcf1540",
+      "field_path": "input.validation_volumes[0].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol019/0",
+      "canonical_source": "data/assets/asset_87695877341b5ae2223f",
+      "field_path": "input.validation_volumes[1].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol001/0",
+      "canonical_source": "data/assets/asset_6383af1909a6961a98d5",
+      "field_path": "input.source_training_volumes[0].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol002/0",
+      "canonical_source": "data/assets/asset_e0f91abb8d5d25d9f3b3",
+      "field_path": "input.source_training_volumes[1].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol003/0",
+      "canonical_source": "data/assets/asset_afb0260dabce778748f8",
+      "field_path": "input.source_training_volumes[2].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol004/0",
+      "canonical_source": "data/assets/asset_83fe2130ca3f6e8a61b0",
+      "field_path": "input.source_training_volumes[3].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[3].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol005/0",
+      "canonical_source": "data/assets/asset_254befdff90f90a92554",
+      "field_path": "input.source_training_volumes[4].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[4].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol006/0",
+      "canonical_source": "data/assets/asset_e3ea55b5b3281395eb6d",
+      "field_path": "input.source_training_volumes[5].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[5].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol008/0",
+      "canonical_source": "data/assets/asset_c05ad1ec151e8cc9033c",
+      "field_path": "input.source_training_volumes[6].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[6].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol009/0",
+      "canonical_source": "data/assets/asset_f2352ce5665f90013f01",
+      "field_path": "input.source_training_volumes[7].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[7].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol010/0",
+      "canonical_source": "data/assets/asset_6d4797070e14d5db9433",
+      "field_path": "input.source_training_volumes[8].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[8].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol011/0",
+      "canonical_source": "data/assets/asset_0f4f7cf655cf0ea55dc5",
+      "field_path": "input.source_training_volumes[9].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[9].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol013/0",
+      "canonical_source": "data/assets/asset_010da937825d4b75061c",
+      "field_path": "input.source_training_volumes[10].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[10].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol014/0",
+      "canonical_source": "data/assets/asset_5ba19b20ce1a3e688190",
+      "field_path": "input.source_training_volumes[11].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[11].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol015/0",
+      "canonical_source": "data/assets/asset_5e168c316487fdc36158",
+      "field_path": "input.source_training_volumes[12].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[12].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol016/0",
+      "canonical_source": "data/assets/asset_ef057842f917e8e2c332",
+      "field_path": "input.source_training_volumes[13].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[13].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol018/0",
+      "canonical_source": "data/assets/asset_5dff16e5b83f15926c1a",
+      "field_path": "input.validation_volumes[0].annotation_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/training_labels.zarr/neuron/minnie_vol019/0",
+      "canonical_source": "data/assets/asset_caad1212bfb3682273a6",
+      "field_path": "input.validation_volumes[1].annotation_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_pinky/raw.zarr/pinky_vol401/0",
+      "canonical_source": "data/assets/asset_e0bf9e383e754703209a",
+      "field_path": "input.test_volumes[0].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_pinky/raw.zarr/pinky_vol501/0",
+      "canonical_source": "data/assets/asset_3f7954dbe4df55b8f4c7",
+      "field_path": "input.test_volumes[1].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[1].raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "e84f27bedb585abf8984a1c73187abf5bfcbf99f37f159b82383546b200eb6bf"
+}

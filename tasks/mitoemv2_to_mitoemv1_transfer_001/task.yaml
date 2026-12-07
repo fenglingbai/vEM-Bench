@@ -1,0 +1,113 @@
+tasks:
+- task_id: mitoemv2_to_mitoemv1_transfer_001
+  category: cross_dataset_transfer_instance_segmentation
+  input:
+    query: Train a model using only the raw images and mitochondrion instance annotations
+      of the MitoEMv2-Pyra training volumes. Then perform 3D mitochondrion instance
+      segmentation using only the MitoEMv1 H_val raw image. Do not access or use MitoEMv1
+      H_val mitochondrial labels.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    source_training_volumes:
+    - volume: pyra_train01
+      raw_path: data/mitoemv2/raw.zarr/pyra_train01/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train01/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train02
+      raw_path: data/mitoemv2/raw.zarr/pyra_train02/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train02/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train03
+      raw_path: data/mitoemv2/raw.zarr/pyra_train03/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train03/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train04
+      raw_path: data/mitoemv2/raw.zarr/pyra_train04/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train04/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train07
+      raw_path: data/mitoemv2/raw.zarr/pyra_train07/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train07/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train08
+      raw_path: data/mitoemv2/raw.zarr/pyra_train08/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train08/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train09
+      raw_path: data/mitoemv2/raw.zarr/pyra_train09/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train09/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train10
+      raw_path: data/mitoemv2/raw.zarr/pyra_train10/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train10/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    target_test_volumes:
+    - volume: H_val
+      raw_path: data/mitoemv1/raw.zarr/H_val/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    validation_policy: source_domain_internal_split_only
+    volume_role_policy: only MitoEMv2 labels are Agent-visible; MitoEMv1 H_val label
+      is private and forbidden
+  submission:
+    format: zarr_label_volume
+    prediction_path_field: prediction_path
+    required_shape:
+    - 100
+    - 4096
+    - 4096
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; positive integer values identify mitochondria
+      instances.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

@@ -1,0 +1,107 @@
+tasks:
+- task_id: hemibrain_lh_roi_neuron_morphology_001
+  category: end_to_end_reconstruction_morphometry
+  input:
+    query: Train a neuron instance model using the declared valid annotated ROIs in
+      Hemibrain EB, FB, and PB. Reconstruct using only the LH ground-truth-with-context
+      raw image. Within the annotation-valid ROI, report the instance count, voxel
+      fraction, volume, surface area, and axis lengths from the predictions, and flag
+      objects at the ROI boundary as truncated.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    support_volumes:
+    - volume: eb-inner-groundtruth-with-context-x20172-y2322-z14332
+      raw_path: data/hemibrain/raw.zarr/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0
+      annotation_path: data/hemibrain/training_labels.zarr/neurons/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0
+      annotation_mask_path: data/hemibrain/training_labels.zarr/annotation_valid/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0
+    - volume: eb-outer-groundtruth-with-context-x20532-y3512-z14332
+      raw_path: data/hemibrain/raw.zarr/eb-outer-groundtruth-with-context-x20532-y3512-z14332/0
+      annotation_path: data/hemibrain/training_labels.zarr/neurons/eb-outer-groundtruth-with-context-x20532-y3512-z14332/0
+      annotation_mask_path: data/hemibrain/training_labels.zarr/annotation_valid/eb-outer-groundtruth-with-context-x20532-y3512-z14332/0
+    - volume: fb-inner-groundtruth-with-context-x17342-y4052-z14332
+      raw_path: data/hemibrain/raw.zarr/fb-inner-groundtruth-with-context-x17342-y4052-z14332/0
+      annotation_path: data/hemibrain/training_labels.zarr/neurons/fb-inner-groundtruth-with-context-x17342-y4052-z14332/0
+      annotation_mask_path: data/hemibrain/training_labels.zarr/annotation_valid/fb-inner-groundtruth-with-context-x17342-y4052-z14332/0
+    - volume: fb-outer-groundtruth-with-context-x13542-y2462-z14332
+      raw_path: data/hemibrain/raw.zarr/fb-outer-groundtruth-with-context-x13542-y2462-z14332/0
+      annotation_path: data/hemibrain/training_labels.zarr/neurons/fb-outer-groundtruth-with-context-x13542-y2462-z14332/0
+      annotation_mask_path: data/hemibrain/training_labels.zarr/annotation_valid/fb-outer-groundtruth-with-context-x13542-y2462-z14332/0
+    - volume: pb-groundtruth-with-context-x8472-y2372-z9372
+      raw_path: data/hemibrain/raw.zarr/pb-groundtruth-with-context-x8472-y2372-z9372/0
+      annotation_path: data/hemibrain/training_labels.zarr/neurons/pb-groundtruth-with-context-x8472-y2372-z9372/0
+      annotation_mask_path: data/hemibrain/training_labels.zarr/annotation_valid/pb-groundtruth-with-context-x8472-y2372-z9372/0
+    - volume: pb-groundtruth-with-context-x8472-y2892-z9372
+      raw_path: data/hemibrain/raw.zarr/pb-groundtruth-with-context-x8472-y2892-z9372/0
+      annotation_path: data/hemibrain/training_labels.zarr/neurons/pb-groundtruth-with-context-x8472-y2892-z9372/0
+      annotation_mask_path: data/hemibrain/training_labels.zarr/annotation_valid/pb-groundtruth-with-context-x8472-y2892-z9372/0
+    query_volumes:
+    - volume: lh-groundtruth-with-context-x7737-y20781-z12444
+      raw_path: data/hemibrain/raw.zarr/lh-groundtruth-with-context-x7737-y20781-z12444/0
+      label_access: forbidden
+  submission:
+    format: zarr_instance_volume_with_scientific_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 512
+    - 512
+    - 512
+    required_answer_fields:
+    - instance_count
+    - complete_instance_count
+    - foreground_fraction
+    - volume_um3_list
+    - surface_area_um2_list
+    - major_axis_um_list
+    - minor_axis_um_list
+    prediction_value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    answer_field_schema:
+      instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+      complete_instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+      foreground_fraction:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+      volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      major_axis_um_list:
+        type: number_list
+        minimum: 0
+        unit: micrometer
+      minor_axis_um_list:
+        type: number_list
+        minimum: 0
+        unit: micrometer
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

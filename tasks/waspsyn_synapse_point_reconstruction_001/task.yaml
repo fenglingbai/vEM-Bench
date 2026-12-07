@@ -1,0 +1,103 @@
+tasks:
+- task_id: waspsyn_synapse_point_reconstruction_001
+  category: binary_point_mask_segmentation
+  input:
+    query: Reconstruct the derived binary presynaptic-point mask for WaspSyn and report
+      connected-component counts and densities. Do not interpret derived regions as
+      complete synapse instances.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    labeled_training_volumes:
+    - volume: train_sample3_vol0
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol0/0
+      annotation_path: data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol0/0
+      required_shape:
+      - 400
+      - 410
+      - 400
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    - volume: train_sample3_vol1
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol1/0
+      annotation_path: data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol1/0
+      required_shape:
+      - 416
+      - 416
+      - 416
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    - volume: train_sample3_vol2
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol2/0
+      annotation_path: data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol2/0
+      required_shape:
+      - 416
+      - 416
+      - 416
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    validation_volumes:
+    - volume: train_sample3_vol3
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol3/0
+      annotation_path: data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol3/0
+      required_shape:
+      - 416
+      - 416
+      - 416
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    test_volumes:
+    - volume: train_sample3_vol4
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol4/0
+      label_access: forbidden
+      required_shape:
+      - 416
+      - 416
+      - 416
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+  submission:
+    format: zarr_label_volume
+    array_axes:
+    - z
+    - y
+    - x
+    value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      background_value: 0
+    value_semantics: 0 is background; 1 is a derived presynaptic-point region.
+    prediction_path_field: prediction_path
+    required_shape:
+    - 416
+    - 416
+    - 416
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

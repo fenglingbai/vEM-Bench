@@ -1,0 +1,49 @@
+tasks:
+- task_id: syconn_intensity_inversion_correction_001
+  category: classical_preprocessing
+  input:
+    query: Inspect each z-slice of SyConn volume 0. Treat slices with a mean greater
+      than 128 as intensity-inverted and correct them using 255-I; leave the other
+      slices unchanged. Submit the complete corrected volume.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    volume: '0'
+    raw_path: data/syconn/raw.zarr/0/0
+    voxel_size_nm_zyx:
+    - 20
+    - 9
+    - 9
+  submission:
+    format: zarr_volume
+    prediction_path_field: prediction_path
+    array_axes:
+    - z
+    - y
+    - x
+    required_shape:
+    - 476
+    - 1106
+    - 1106
+    value_semantics: Corrected volume with inverted slices fixed.
+    value_schema:
+      dtype_family: integer
+      minimum: 0
+      maximum: 255
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

@@ -1,0 +1,264 @@
+tasks:
+- task_id: cross_dataset_lucchi_to_wtad_mito_transfer_001
+  category: cross_dataset_transfer_instance_segmentation
+  input:
+    query: Train a mitochondrion segmentation model using only the raw image and mitochondrial
+      semantic (binary) annotations of the Lucchi++ train volume. Then reconstruct
+      3D mitochondrion instances using only the raw images of WTAD volumes 1, 2, 3,
+      4, 5, and 6, and report per-instance statistics for each volume (instance count,
+      per-instance volumes and surface areas, in physical units using the WTAD task-card
+      calibration). Do not access WTAD mitochondrial labels. Do not use any WTAD annotations
+      for training, fine-tuning, model selection, threshold selection, or postprocessing
+      parameter tuning. Follow the submission contract for submission requirements.
+    training_volumes:
+    - volume: train
+      raw_path: data/lucchi/raw.zarr/train/0
+      annotation_path: data/lucchi/training_labels.zarr/mitochondria/train/0
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+    query_volumes:
+    - volume: '1'
+      raw_path: data/wtad/raw.zarr/1/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    - volume: '2'
+      raw_path: data/wtad/raw.zarr/2/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    - volume: '3'
+      raw_path: data/wtad/raw.zarr/3/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    - volume: '4'
+      raw_path: data/wtad/raw.zarr/4/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    - volume: '5'
+      raw_path: data/wtad/raw.zarr/5/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    - volume: '6'
+      raw_path: data/wtad/raw.zarr/6/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+      per_prediction_voxel_size_nm_zyx:
+        '1':
+        - 50
+        - 6
+        - 6
+        '2':
+        - 50
+        - 6
+        - 6
+        '3':
+        - 50
+        - 6
+        - 6
+        '4':
+        - 50
+        - 6
+        - 6
+        '5':
+        - 50
+        - 6
+        - 6
+        '6':
+        - 50
+        - 6
+        - 6
+  submission:
+    format: prediction_bundle_with_scientific_analysis
+    predictions_field: predictions
+    array_axes:
+    - z
+    - y
+    - x
+    required_prediction_keys:
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    required_shapes:
+      '1':
+      - 50
+      - 1024
+      - 1024
+      '2':
+      - 50
+      - 1024
+      - 1024
+      '3':
+      - 50
+      - 1024
+      - 1024
+      '4':
+      - 50
+      - 1024
+      - 1024
+      '5':
+      - 50
+      - 1024
+      - 1024
+      '6':
+      - 50
+      - 1024
+      - 1024
+    prediction_value_schema:
+      '1':
+        background_value: 0
+        dtype_family: integer
+        foreground_rule: positive_integer_instance_ids
+      '2':
+        background_value: 0
+        dtype_family: integer
+        foreground_rule: positive_integer_instance_ids
+      '3':
+        background_value: 0
+        dtype_family: integer
+        foreground_rule: positive_integer_instance_ids
+      '4':
+        background_value: 0
+        dtype_family: integer
+        foreground_rule: positive_integer_instance_ids
+      '5':
+        background_value: 0
+        dtype_family: integer
+        foreground_rule: positive_integer_instance_ids
+      '6':
+        background_value: 0
+        dtype_family: integer
+        foreground_rule: positive_integer_instance_ids
+    answer_field_schema:
+      v1_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      v1_surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      v1_instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+      v2_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      v2_surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      v2_instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+      v3_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      v3_surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      v3_instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+      v4_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      v4_surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      v4_instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+      v5_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      v5_surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      v5_instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+      v6_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      v6_surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      v6_instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+    required_answer_fields:
+    - v1_volume_um3_list
+    - v1_surface_area_um2_list
+    - v1_instance_count
+    - v2_volume_um3_list
+    - v2_surface_area_um2_list
+    - v2_instance_count
+    - v3_volume_um3_list
+    - v3_surface_area_um2_list
+    - v3_instance_count
+    - v4_volume_um3_list
+    - v4_surface_area_um2_list
+    - v4_instance_count
+    - v5_volume_um3_list
+    - v5_surface_area_um2_list
+    - v5_instance_count
+    - v6_volume_um3_list
+    - v6_surface_area_um2_list
+    - v6_instance_count
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

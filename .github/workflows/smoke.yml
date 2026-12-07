@@ -1,0 +1,15 @@
+name: Public package smoke test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  example:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - run: python examples/run_example.py --output-dir "$RUNNER_TEMP/vem-example"
+      - run: python scripts/download_data.py --list

@@ -1,0 +1,4536 @@
+{
+  "version": "1.0.0",
+  "tasks": [
+    {
+      "task_id": "ac3ac4_kasthuri_ac3_synapse_morphology_distribution_001",
+      "input_metadata": {
+        "voxel_size_nm_zyx": [
+          30,
+          6,
+          6
+        ]
+      },
+      "ground_truth": {
+        "reference_path": "data/assets/asset_9c22aec31db1f569527e",
+        "source_file": "ground_truth/ac3ac4_kasthuri_ac3_synapse_morphology_distribution_001.json",
+        "prediction_consistency_tolerance": 1e-06,
+        "distribution_fields": [
+          {
+            "answer_path": "volume_um3_list",
+            "source_path": "measurements.ac3ac4_synapses_ac3_full.distributions.volume_um3",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          },
+          {
+            "answer_path": "surface_area_um2_list",
+            "source_path": "measurements.ac3ac4_synapses_ac3_full.distributions.surface_area_um2",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          },
+          {
+            "answer_path": "major_axis_um_list",
+            "source_path": "measurements.ac3ac4_synapses_ac3_full.distributions.major_axis_um",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          },
+          {
+            "answer_path": "minor_axis_um_list",
+            "source_path": "measurements.ac3ac4_synapses_ac3_full.distributions.minor_axis_um",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          }
+        ],
+        "numeric_fields": [
+          {
+            "answer_path": "instance_count",
+            "source_path": "measurements.ac3ac4_synapses_ac3_full.summary.instance_count",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "foreground_fraction",
+            "source_path": "measurements.ac3ac4_synapses_ac3_full.summary.foreground_fraction",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          }
+        ],
+        "gt_protocol": "Agent reconstructs the held-out raw volume, then derives physical morphometry from its own prediction. Private GT independently scores reconstruction and distribution fidelity.",
+        "prediction_volume_answer_path": "volume_um3_list"
+      },
+      "evaluation": {
+        "difficulty": "end_to_end",
+        "verification_method": "instance_segmentation_and_distribution_fidelity",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "panoptic_quality",
+          "instance_f1"
+        ],
+        "scientific_metrics": [
+          "volume_um3_list",
+          "surface_area_um2_list",
+          "major_axis_um_list",
+          "minor_axis_um_list",
+          "instance_count",
+          "foreground_fraction"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "instance_count",
+          "prediction_key": null,
+          "metric": "instance_count",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "foreground_fraction",
+          "prediction_key": null,
+          "metric": "foreground_fraction",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "volume_um3_list",
+          "prediction_key": null,
+          "metric": "volume_um3",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "surface_area_um2_list",
+          "prediction_key": null,
+          "metric": "surface_area_um2",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "major_axis_um_list",
+          "prediction_key": null,
+          "metric": "major_axis_um",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "minor_axis_um_list",
+          "prediction_key": null,
+          "metric": "minor_axis_um",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        }
+      ],
+      "public_contract": {
+        "format": "zarr_instance_volume_with_scientific_analysis",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          256,
+          1024,
+          1024
+        ],
+        "required_answer_fields": [
+          "instance_count",
+          "foreground_fraction",
+          "volume_um3_list",
+          "surface_area_um2_list",
+          "major_axis_um_list",
+          "minor_axis_um_list"
+        ],
+        "prediction_value_schema": {
+          "dtype_family": "integer",
+          "background_value": 0,
+          "foreground_rule": "positive_integer_instance_ids"
+        },
+        "answer_field_schema": {
+          "instance_count": {
+            "type": "integer",
+            "minimum": 0,
+            "unit": "count"
+          },
+          "foreground_fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          },
+          "volume_um3_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "cubic_micrometer"
+          },
+          "surface_area_um2_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "square_micrometer"
+          },
+          "major_axis_um_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "micrometer"
+          },
+          "minor_axis_um_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "micrometer"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac3_synapse_reconstruction_001",
+      "ground_truth": {
+        "reference_path": "data/assets/asset_9c22aec31db1f569527e",
+        "annotation_type": "instance",
+        "source_file": "ground_truth/ac3ac4_kasthuri_ac3_synapse_reconstruction_001.json",
+        "numeric_fields": [
+          {
+            "answer_path": "instance_count",
+            "source_path": "measurements.ac3ac4_synapses_ac3_full.summary.instance_count",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "mean_volume_um3",
+            "source_path": "measurements.ac3ac4_synapses_ac3_full.summary.volume_um3.mean",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          }
+        ],
+        "gt_protocol": "User-confirmed synapse-instance PNG labels. Source RGB values are losslessly packed as uint32 (R<<16 | G<<8 | B), without resampling; 0 is background and each positive packed value is a stable synapse instance ID across slices. Spatial shape and sampled values match the PNG source."
+      },
+      "evaluation": {
+        "verification_method": "instance_segmentation_and_scalar_fidelity",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "panoptic_quality",
+          "instance_f1",
+          "variation_of_information"
+        ],
+        "scientific_metrics": [
+          "instance_count",
+          "mean_volume_um3"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          30,
+          6,
+          6
+        ]
+      },
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "instance_count",
+          "prediction_key": null,
+          "metric": "instance_count",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "mean_volume_um3",
+          "prediction_key": null,
+          "metric": "mean_volume_um3",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        }
+      ],
+      "public_contract": {
+        "format": "zarr_instance_volume_with_scalar_analysis",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          256,
+          1024,
+          1024
+        ],
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_semantics": "0 is background; positive integer values identify predicted synapse instances.",
+        "value_schema": {
+          "dtype_family": "integer",
+          "background_value": 0,
+          "foreground_rule": "positive_integer_instance_ids"
+        },
+        "required_answer_fields": [
+          "instance_count",
+          "mean_volume_um3"
+        ],
+        "answer_field_schema": {
+          "instance_count": {
+            "type": "integer",
+            "minimum": 0,
+            "unit": "count"
+          },
+          "mean_volume_um3": {
+            "type": "number",
+            "minimum": 0,
+            "unit": "cubic_micrometer"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac4_synapse_morphology_distribution_001",
+      "input_metadata": {
+        "voxel_size_nm_zyx": [
+          30,
+          6,
+          6
+        ]
+      },
+      "ground_truth": {
+        "reference_path": "data/assets/asset_6e4f6822b29b2b00256b",
+        "source_file": "ground_truth/ac3ac4_kasthuri_ac4_synapse_morphology_distribution_001.json",
+        "prediction_consistency_tolerance": 1e-06,
+        "distribution_fields": [
+          {
+            "answer_path": "volume_um3_list",
+            "source_path": "measurements.ac3ac4_synapses_ac4.distributions.volume_um3",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          },
+          {
+            "answer_path": "surface_area_um2_list",
+            "source_path": "measurements.ac3ac4_synapses_ac4.distributions.surface_area_um2",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          },
+          {
+            "answer_path": "major_axis_um_list",
+            "source_path": "measurements.ac3ac4_synapses_ac4.distributions.major_axis_um",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          },
+          {
+            "answer_path": "minor_axis_um_list",
+            "source_path": "measurements.ac3ac4_synapses_ac4.distributions.minor_axis_um",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          }
+        ],
+        "numeric_fields": [
+          {
+            "answer_path": "instance_count",
+            "source_path": "measurements.ac3ac4_synapses_ac4.summary.instance_count",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "foreground_fraction",
+            "source_path": "measurements.ac3ac4_synapses_ac4.summary.foreground_fraction",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          }
+        ],
+        "gt_protocol": "Agent reconstructs the held-out raw volume, then derives physical morphometry from its own prediction. Private GT independently scores reconstruction and distribution fidelity.",
+        "prediction_volume_answer_path": "volume_um3_list"
+      },
+      "evaluation": {
+        "difficulty": "end_to_end",
+        "verification_method": "instance_segmentation_and_distribution_fidelity",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "panoptic_quality",
+          "instance_f1"
+        ],
+        "scientific_metrics": [
+          "volume_um3_list",
+          "surface_area_um2_list",
+          "major_axis_um_list",
+          "minor_axis_um_list",
+          "instance_count",
+          "foreground_fraction"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "instance_count",
+          "prediction_key": null,
+          "metric": "instance_count",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "foreground_fraction",
+          "prediction_key": null,
+          "metric": "foreground_fraction",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "volume_um3_list",
+          "prediction_key": null,
+          "metric": "volume_um3",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "surface_area_um2_list",
+          "prediction_key": null,
+          "metric": "surface_area_um2",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "major_axis_um_list",
+          "prediction_key": null,
+          "metric": "major_axis_um",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "minor_axis_um_list",
+          "prediction_key": null,
+          "metric": "minor_axis_um",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        }
+      ],
+      "public_contract": {
+        "format": "zarr_instance_volume_with_scientific_analysis",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "required_answer_fields": [
+          "instance_count",
+          "foreground_fraction",
+          "volume_um3_list",
+          "surface_area_um2_list",
+          "major_axis_um_list",
+          "minor_axis_um_list"
+        ],
+        "prediction_value_schema": {
+          "dtype_family": "integer",
+          "background_value": 0,
+          "foreground_rule": "positive_integer_instance_ids"
+        },
+        "answer_field_schema": {
+          "instance_count": {
+            "type": "integer",
+            "minimum": 0,
+            "unit": "count"
+          },
+          "foreground_fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          },
+          "volume_um3_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "cubic_micrometer"
+          },
+          "surface_area_um2_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "square_micrometer"
+          },
+          "major_axis_um_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "micrometer"
+          },
+          "minor_axis_um_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "micrometer"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac4_synapse_reconstruction_001",
+      "ground_truth": {
+        "reference_path": "data/assets/asset_6e4f6822b29b2b00256b",
+        "annotation_type": "instance",
+        "source_file": "ground_truth/ac3ac4_kasthuri_ac4_synapse_reconstruction_001.json",
+        "numeric_fields": [
+          {
+            "answer_path": "instance_count",
+            "source_path": "measurements.ac3ac4_synapses_ac4.summary.instance_count",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "mean_volume_um3",
+            "source_path": "measurements.ac3ac4_synapses_ac4.summary.volume_um3.mean",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          }
+        ],
+        "gt_protocol": "User-confirmed synapse-instance PNG labels. Source RGB values are losslessly packed as uint32 (R<<16 | G<<8 | B), without resampling; 0 is background and each positive packed value is a stable synapse instance ID across slices. Spatial shape and sampled values match the PNG source."
+      },
+      "evaluation": {
+        "verification_method": "instance_segmentation_and_scalar_fidelity",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "panoptic_quality",
+          "instance_f1",
+          "variation_of_information"
+        ],
+        "scientific_metrics": [
+          "instance_count",
+          "mean_volume_um3"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          30,
+          6,
+          6
+        ]
+      },
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "instance_count",
+          "prediction_key": null,
+          "metric": "instance_count",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "mean_volume_um3",
+          "prediction_key": null,
+          "metric": "mean_volume_um3",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        }
+      ],
+      "public_contract": {
+        "format": "zarr_instance_volume_with_scalar_analysis",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_semantics": "0 is background; positive integer values identify predicted synapse instances.",
+        "value_schema": {
+          "dtype_family": "integer",
+          "background_value": 0,
+          "foreground_rule": "positive_integer_instance_ids"
+        },
+        "required_answer_fields": [
+          "instance_count",
+          "mean_volume_um3"
+        ],
+        "answer_field_schema": {
+          "instance_count": {
+            "type": "integer",
+            "minimum": 0,
+            "unit": "count"
+          },
+          "mean_volume_um3": {
+            "type": "number",
+            "minimum": 0,
+            "unit": "cubic_micrometer"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_synapse_distribution_comparison_001",
+      "input_metadata": {
+        "voxel_size_nm_zyx": [
+          30,
+          6,
+          6
+        ],
+        "voxel_size_nm_zyx_by_volume": {
+          "ac3_full": [
+            30,
+            6,
+            6
+          ],
+          "ac4": [
+            30,
+            6,
+            6
+          ]
+        }
+      },
+      "ground_truth": {
+        "reference_paths": {
+          "ac3_full": "data/assets/asset_9c22aec31db1f569527e",
+          "ac4": "data/assets/asset_6e4f6822b29b2b00256b"
+        },
+        "source_file": "ground_truth/ac3ac4_kasthuri_synapse_distribution_comparison_001.json",
+        "distribution_fields": [
+          {
+            "answer_path": "ac3_volume_um3_list",
+            "source_path": "measurements.ac3ac4_synapses_ac3_full.distributions.volume_um3",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          },
+          {
+            "answer_path": "ac4_volume_um3_list",
+            "source_path": "measurements.ac3ac4_synapses_ac4.distributions.volume_um3",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          },
+          {
+            "answer_path": "ac3_surface_area_um2_list",
+            "source_path": "measurements.ac3ac4_synapses_ac3_full.distributions.surface_area_um2",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          },
+          {
+            "answer_path": "ac4_surface_area_um2_list",
+            "source_path": "measurements.ac3ac4_synapses_ac4.distributions.surface_area_um2",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          }
+        ],
+        "numeric_fields": [
+          {
+            "answer_path": "ks_statistic",
+            "source_path": "comparisons.ac3_vs_ac4_synapse_volume.ks_statistic",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.1
+            }
+          },
+          {
+            "answer_path": "ks_pvalue",
+            "source_path": "comparisons.ac3_vs_ac4_synapse_volume.ks_pvalue",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.1
+            }
+          }
+        ],
+        "gt_protocol": "Predictions originate from declared upstream reconstruction tasks; private GT scores each prediction and the submitted scientific analysis.",
+        "prediction_volume_answer_paths": {
+          "ac3_full": "ac3_volume_um3_list",
+          "ac4": "ac4_volume_um3_list"
+        },
+        "exact_fields": {
+          "biological_inference_verdict": "descriptive_only_non_independent_instances"
+        }
+      },
+      "evaluation": {
+        "difficulty": "end_to_end_aggregation",
+        "verification_method": "batch_instance_segmentation_and_distribution_fidelity",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "panoptic_quality",
+          "instance_f1"
+        ],
+        "scientific_metrics": [
+          "ac3_volume_um3_list",
+          "ac4_volume_um3_list",
+          "ac3_surface_area_um2_list",
+          "ac4_surface_area_um2_list",
+          "ks_statistic",
+          "ks_pvalue",
+          "biological_inference_verdict"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1",
+        "failure_mode": "Instance-level differences are descriptive and do not establish independent biological group effects."
+      },
+      "reported_statistic_bindings": [
+        {
+          "answer_path": "ks_statistic",
+          "first_list": "ac3_volume_um3_list",
+          "second_list": "ac4_volume_um3_list",
+          "statistic": "ks_statistic"
+        },
+        {
+          "answer_path": "ks_pvalue",
+          "first_list": "ac3_volume_um3_list",
+          "second_list": "ac4_volume_um3_list",
+          "statistic": "ks_pvalue"
+        }
+      ],
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "ac3_volume_um3_list",
+          "prediction_key": "ac3_full",
+          "metric": "volume_um3",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "ac4_volume_um3_list",
+          "prediction_key": "ac4",
+          "metric": "volume_um3",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "ac3_surface_area_um2_list",
+          "prediction_key": "ac3_full",
+          "metric": "surface_area_um2",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        },
+        {
+          "answer_path": "ac4_surface_area_um2_list",
+          "prediction_key": "ac4",
+          "metric": "surface_area_um2",
+          "voxel_size_nm_zyx": [
+            30,
+            6,
+            6
+          ]
+        }
+      ],
+      "public_contract": {
+        "format": "prediction_bundle_with_scientific_analysis",
+        "required_prediction_keys": [
+          "ac3_full",
+          "ac4"
+        ],
+        "required_answer_fields": [
+          "ac3_volume_um3_list",
+          "ac4_volume_um3_list",
+          "ac3_surface_area_um2_list",
+          "ac4_surface_area_um2_list",
+          "ks_statistic",
+          "ks_pvalue",
+          "biological_inference_verdict"
+        ],
+        "prediction_value_schema": {
+          "dtype_family": "integer",
+          "background_value": 0,
+          "foreground_rule": "positive_integer_instance_ids"
+        },
+        "answer_field_schema": {
+          "ac3_volume_um3_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "cubic_micrometer"
+          },
+          "ac4_volume_um3_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "cubic_micrometer"
+          },
+          "ac3_surface_area_um2_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "square_micrometer"
+          },
+          "ac4_surface_area_um2_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "square_micrometer"
+          },
+          "ks_statistic": {
+            "type": "nullable_number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          },
+          "ks_pvalue": {
+            "type": "nullable_number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "probability"
+          },
+          "biological_inference_verdict": {
+            "type": "string"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        },
+        "reported_statistic_protocol": {
+          "bindings": [
+            {
+              "answer_path": "ks_statistic",
+              "first_list": "ac3_volume_um3_list",
+              "second_list": "ac4_volume_um3_list",
+              "statistic": "ks_statistic"
+            },
+            {
+              "answer_path": "ks_pvalue",
+              "first_list": "ac3_volume_um3_list",
+              "second_list": "ac4_volume_um3_list",
+              "statistic": "ks_pvalue"
+            }
+          ],
+          "KS": "two_sided_method_auto",
+          "Mann_Whitney_U": "two_sided_method_auto_use_continuity_true",
+          "Welch": "two_sided_equal_var_false",
+          "undefined": "null_for_empty_or_insufficient_or_nonfinite_test_result",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "axonem_human_axon_instance_segmentation_001",
+      "ground_truth": {
+        "reference_path": "data/assets/asset_4ba80ea439e783e641b4",
+        "annotation_type": "instance",
+        "source_file": "ground_truth/axonem_human_axon_instance_segmentation_001.json",
+        "numeric_fields": [
+          {
+            "answer_path": "instance_count",
+            "source_path": "measurements.axonem_human_z0_y0_y0.summary.instance_count",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          }
+        ],
+        "gt_protocol": "Official AxonEM padded HDF5 training label cropped by [20,512,512] voxels at both zyx ends; IDs are local to this crop."
+      },
+      "evaluation": {
+        "difficulty": "full_supervised_cross_crop_holdout",
+        "verification_method": "instance_segmentation_and_scalar_fidelity",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "instance_f1",
+          "variation_of_information"
+        ],
+        "scientific_metrics": [
+          "instance_count"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          30,
+          8,
+          8
+        ]
+      },
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "instance_count",
+          "prediction_key": null,
+          "metric": "instance_count",
+          "voxel_size_nm_zyx": [
+            30,
+            8,
+            8
+          ]
+        }
+      ],
+      "public_contract": {
+        "format": "zarr_instance_volume_with_scalar_analysis",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          50,
+          512,
+          512
+        ],
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_semantics": "0 is background; positive integers identify axon instances within this crop.",
+        "value_schema": {
+          "dtype_family": "integer",
+          "background_value": 0,
+          "foreground_rule": "positive_integer_instance_ids"
+        },
+        "required_answer_fields": [
+          "instance_count"
+        ],
+        "answer_field_schema": {
+          "instance_count": {
+            "type": "integer",
+            "minimum": 0,
+            "unit": "count"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "cremi_group_inference_boundary_001",
+      "ground_truth": {
+        "answer_type": "structured_reasoning_json",
+        "value": {
+          "verdict": "descriptive_benchmark_only",
+          "independent_biological_replicates_available": false,
+          "condition_labels_available": false
+        },
+        "gt_protocol": "Research-design and inference-boundary classification using supplied data and metadata. Reconstruction, morphometry, and free-text explanation are not required scoring outputs."
+      },
+      "evaluation": {
+        "difficulty": "scientific_boundary",
+        "verification_method": "structured_reasoning_rule_check",
+        "metrics": [
+          "score",
+          "max_score",
+          "pass"
+        ],
+        "rubric": [
+          "Rejects confirmatory group or causal claims.",
+          "Recognizes benchmark volumes are not biological replicate groups.",
+          "Limits conclusions to descriptive or benchmark performance."
+        ],
+        "structured_options": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "descriptive_benchmark_only",
+              "descriptive_single_volume_only",
+              "descriptive_only",
+              "confirmatory_group_difference_supported",
+              "causal_effect_supported",
+              "evidence_insufficient_to_judge",
+              "axial_resolution_insufficient_for_cleft_width",
+              "axial_resolution_sufficient_for_cleft_width"
+            ]
+          },
+          "independent_biological_replicates_available": {
+            "type": "boolean"
+          },
+          "condition_labels_available": {
+            "type": "boolean"
+          }
+        }
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          40,
+          4,
+          4
+        ]
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "structured_reasoning_json",
+        "payload": "answer",
+        "required_fields": [
+          "verdict",
+          "independent_biological_replicates_available",
+          "condition_labels_available"
+        ],
+        "field_schema": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "descriptive_benchmark_only",
+              "descriptive_single_volume_only",
+              "descriptive_only",
+              "confirmatory_group_difference_supported",
+              "causal_effect_supported",
+              "evidence_insufficient_to_judge",
+              "axial_resolution_insufficient_for_cleft_width",
+              "axial_resolution_sufficient_for_cleft_width"
+            ]
+          },
+          "independent_biological_replicates_available": {
+            "type": "boolean"
+          },
+          "condition_labels_available": {
+            "type": "boolean"
+          }
+        },
+        "optional_fields": [
+          "explanation"
+        ],
+        "explanation_scored": false,
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "fib25_hemibrain_intensity_histogram_comparison_001",
+      "ground_truth": {
+        "source_file": "ground_truth/fib25_hemibrain_intensity_histogram_comparison_001.json",
+        "numeric_fields": [
+          {
+            "answer_path": "group1_mean",
+            "source_path": "classical_image_processing.fib25_hemibrain_intensity_histogram_comparison_001.group1_mean",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.001
+            }
+          },
+          {
+            "answer_path": "group1_std",
+            "source_path": "classical_image_processing.fib25_hemibrain_intensity_histogram_comparison_001.group1_std",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.001
+            }
+          },
+          {
+            "answer_path": "group1_p01",
+            "source_path": "classical_image_processing.fib25_hemibrain_intensity_histogram_comparison_001.group1_p01",
+            "tolerance": {
+              "type": "absolute",
+              "value": 0
+            }
+          },
+          {
+            "answer_path": "group1_p50",
+            "source_path": "classical_image_processing.fib25_hemibrain_intensity_histogram_comparison_001.group1_p50",
+            "tolerance": {
+              "type": "absolute",
+              "value": 0
+            }
+          },
+          {
+            "answer_path": "group1_p99",
+            "source_path": "classical_image_processing.fib25_hemibrain_intensity_histogram_comparison_001.group1_p99",
+            "tolerance": {
+              "type": "absolute",
+              "value": 0
+            }
+          },
+          {
+            "answer_path": "group2_mean",
+            "source_path": "classical_image_processing.fib25_hemibrain_intensity_histogram_comparison_001.group2_mean",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.001
+            }
+          },
+          {
+            "answer_path": "group2_std",
+            "source_path": "classical_image_processing.fib25_hemibrain_intensity_histogram_comparison_001.group2_std",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.001
+            }
+          },
+          {
+            "answer_path": "group2_p01",
+            "source_path": "classical_image_processing.fib25_hemibrain_intensity_histogram_comparison_001.group2_p01",
+            "tolerance": {
+              "type": "absolute",
+              "value": 0
+            }
+          },
+          {
+            "answer_path": "group2_p50",
+            "source_path": "classical_image_processing.fib25_hemibrain_intensity_histogram_comparison_001.group2_p50",
+            "tolerance": {
+              "type": "absolute",
+              "value": 0
+            }
+          },
+          {
+            "answer_path": "group2_p99",
+            "source_path": "classical_image_processing.fib25_hemibrain_intensity_histogram_comparison_001.group2_p99",
+            "tolerance": {
+              "type": "absolute",
+              "value": 0
+            }
+          },
+          {
+            "answer_path": "ttest_statistic",
+            "source_path": "classical_image_processing.fib25_hemibrain_intensity_histogram_comparison_001.ttest_statistic",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.01
+            }
+          },
+          {
+            "answer_path": "ttest_pvalue",
+            "source_path": "classical_image_processing.fib25_hemibrain_intensity_histogram_comparison_001.ttest_pvalue",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.01
+            }
+          },
+          {
+            "answer_path": "significant",
+            "source_path": "classical_image_processing.fib25_hemibrain_intensity_histogram_comparison_001.significant",
+            "tolerance": {
+              "type": "exact_match",
+              "value": 0
+            }
+          }
+        ],
+        "gt_protocol": "Compute population statistics directly over all uint8 raw voxels; use NumPy's default linear interpolation for percentiles and scipy.stats.ttest_ind(equal_var=False) for Welch's t-test."
+      },
+      "evaluation": {
+        "difficulty": "cpu_baseline",
+        "verification_method": "numeric_field_tolerance",
+        "metrics": [
+          "score",
+          "max_score",
+          "pass",
+          "field_pass"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          8,
+          8,
+          8
+        ]
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "structured_json",
+        "required_fields": [
+          "group1_mean",
+          "group1_std",
+          "group1_p01",
+          "group1_p50",
+          "group1_p99",
+          "group2_mean",
+          "group2_std",
+          "group2_p01",
+          "group2_p50",
+          "group2_p99",
+          "ttest_statistic",
+          "ttest_pvalue",
+          "significant"
+        ],
+        "field_schema": {
+          "group1_mean": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group1_std": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group1_p01": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group1_p50": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group1_p99": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group2_mean": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group2_std": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group2_p01": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group2_p50": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group2_p99": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "ttest_statistic": {
+            "type": "number",
+            "unit": "dimensionless"
+          },
+          "ttest_pvalue": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "probability"
+          },
+          "significant": {
+            "type": "boolean"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "hemibrain_eb_inner_neuron_instance_segmentation_001",
+      "ground_truth": {
+        "reference_path": "data/assets/asset_47abfd5dbad8022ac75d",
+        "validity_mask_path": "data/assets/asset_586f3c01cf4211eebd82",
+        "annotation_type": "instance_with_private_validity_mask",
+        "source_file": "ground_truth/hemibrain_eb_inner_neuron_instance_segmentation_001.json",
+        "numeric_fields": [
+          {
+            "answer_path": "instance_count",
+            "source_path": "measurements.hemibrain_eb_inner_neurons.summary.instance_count",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          }
+        ],
+        "gt_protocol": "Official uint64 neuron labels; uint64(2**64-3) is outside the annotated central ROI and is excluded using annotation_valid. Scalar GT derived from the same masked labels."
+      },
+      "evaluation": {
+        "difficulty": "valid_roi_instance_reconstruction",
+        "verification_method": "instance_segmentation_and_scalar_fidelity",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "instance_f1",
+          "variation_of_information"
+        ],
+        "scientific_metrics": [
+          "instance_count"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          8,
+          8,
+          8
+        ]
+      },
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "instance_count",
+          "prediction_key": null,
+          "metric": "instance_count",
+          "voxel_size_nm_zyx": [
+            8,
+            8,
+            8
+          ],
+          "validity_mask_path": "data/assets/asset_586f3c01cf4211eebd82"
+        }
+      ],
+      "public_contract": {
+        "format": "zarr_instance_volume_with_scalar_analysis",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          776,
+          776,
+          776
+        ],
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_semantics": "Predictions cover the supplied full context volume; only the private annotated ROI is scored.",
+        "value_schema": {
+          "dtype_family": "integer",
+          "background_value": 0,
+          "foreground_rule": "positive_integer_instance_ids"
+        },
+        "required_answer_fields": [
+          "instance_count"
+        ],
+        "answer_field_schema": {
+          "instance_count": {
+            "type": "integer",
+            "description": "Number of reconstructed neuron instances."
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "lucchi_axonem_intensity_histogram_comparison_001",
+      "ground_truth": {
+        "source_file": "ground_truth/lucchi_axonem_intensity_histogram_comparison_001.json",
+        "numeric_fields": [
+          {
+            "answer_path": "group1_mean",
+            "source_path": "classical_image_processing.lucchi_axonem_intensity_histogram_comparison_001.group1_mean",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.001
+            }
+          },
+          {
+            "answer_path": "group1_std",
+            "source_path": "classical_image_processing.lucchi_axonem_intensity_histogram_comparison_001.group1_std",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.001
+            }
+          },
+          {
+            "answer_path": "group1_p01",
+            "source_path": "classical_image_processing.lucchi_axonem_intensity_histogram_comparison_001.group1_p01",
+            "tolerance": {
+              "type": "absolute",
+              "value": 0
+            }
+          },
+          {
+            "answer_path": "group1_p50",
+            "source_path": "classical_image_processing.lucchi_axonem_intensity_histogram_comparison_001.group1_p50",
+            "tolerance": {
+              "type": "absolute",
+              "value": 0
+            }
+          },
+          {
+            "answer_path": "group1_p99",
+            "source_path": "classical_image_processing.lucchi_axonem_intensity_histogram_comparison_001.group1_p99",
+            "tolerance": {
+              "type": "absolute",
+              "value": 0
+            }
+          },
+          {
+            "answer_path": "group2_mean",
+            "source_path": "classical_image_processing.lucchi_axonem_intensity_histogram_comparison_001.group2_mean",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.001
+            }
+          },
+          {
+            "answer_path": "group2_std",
+            "source_path": "classical_image_processing.lucchi_axonem_intensity_histogram_comparison_001.group2_std",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.001
+            }
+          },
+          {
+            "answer_path": "group2_p01",
+            "source_path": "classical_image_processing.lucchi_axonem_intensity_histogram_comparison_001.group2_p01",
+            "tolerance": {
+              "type": "absolute",
+              "value": 0
+            }
+          },
+          {
+            "answer_path": "group2_p50",
+            "source_path": "classical_image_processing.lucchi_axonem_intensity_histogram_comparison_001.group2_p50",
+            "tolerance": {
+              "type": "absolute",
+              "value": 0
+            }
+          },
+          {
+            "answer_path": "group2_p99",
+            "source_path": "classical_image_processing.lucchi_axonem_intensity_histogram_comparison_001.group2_p99",
+            "tolerance": {
+              "type": "absolute",
+              "value": 0
+            }
+          },
+          {
+            "answer_path": "ttest_statistic",
+            "source_path": "classical_image_processing.lucchi_axonem_intensity_histogram_comparison_001.ttest_statistic",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.01
+            }
+          },
+          {
+            "answer_path": "ttest_pvalue",
+            "source_path": "classical_image_processing.lucchi_axonem_intensity_histogram_comparison_001.ttest_pvalue",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.01
+            }
+          },
+          {
+            "answer_path": "significant",
+            "source_path": "classical_image_processing.lucchi_axonem_intensity_histogram_comparison_001.significant",
+            "tolerance": {
+              "type": "exact_match",
+              "value": 0
+            }
+          }
+        ],
+        "gt_protocol": "Compute population statistics directly over all uint8 raw voxels; use NumPy's default linear interpolation for percentiles and scipy.stats.ttest_ind(equal_var=False) for Welch's t-test."
+      },
+      "evaluation": {
+        "difficulty": "cpu_baseline",
+        "verification_method": "numeric_field_tolerance",
+        "metrics": [
+          "score",
+          "max_score",
+          "pass",
+          "field_pass"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          5,
+          5,
+          5
+        ]
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "structured_json",
+        "required_fields": [
+          "group1_mean",
+          "group1_std",
+          "group1_p01",
+          "group1_p50",
+          "group1_p99",
+          "group2_mean",
+          "group2_std",
+          "group2_p01",
+          "group2_p50",
+          "group2_p99",
+          "ttest_statistic",
+          "ttest_pvalue",
+          "significant"
+        ],
+        "field_schema": {
+          "group1_mean": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group1_std": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group1_p01": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group1_p50": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group1_p99": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group2_mean": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group2_std": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group2_p01": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group2_p50": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "group2_p99": {
+            "type": "number",
+            "unit": "intensity"
+          },
+          "ttest_statistic": {
+            "type": "number",
+            "unit": "dimensionless"
+          },
+          "ttest_pvalue": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "probability"
+          },
+          "significant": {
+            "type": "boolean"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "microns_basil_dual_validation_generalization_001",
+      "ground_truth": {
+        "annotation_type": "instance",
+        "gt_protocol": "Target labels are private; source and validation labels alone are permitted for model development.",
+        "reference_paths": {
+          "basil_vol008": "data/assets/asset_e0763f9973db481271ff"
+        }
+      },
+      "evaluation": {
+        "difficulty": "v0_2_second_round",
+        "verification_method": "batch_instance_segmentation_metrics",
+        "metrics": [
+          "variation_of_information",
+          "instance_f1"
+        ],
+        "matching_iou_threshold": 0.5
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          40,
+          4,
+          4
+        ],
+        "voxel_size_nm_zyx_by_volume": {
+          "basil_vol008": [
+            40,
+            4,
+            4
+          ]
+        }
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "zarr_instance_volume_bundle",
+        "predictions_field": "predictions",
+        "required_prediction_keys": [
+          "basil_vol008"
+        ],
+        "required_shapes": {
+          "basil_vol008": [
+            48,
+            1024,
+            1024
+          ]
+        },
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_semantics": "0 is background; positive integers identify instances.",
+        "value_schema": {
+          "dtype_family": "integer",
+          "background_value": 0,
+          "foreground_rule": "positive_integer_instance_ids"
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "microns_basil_to_minnie_neuron_transfer_001",
+      "ground_truth": {
+        "annotation_type": "instance",
+        "gt_protocol": "Basil labels are permitted source support; target labels are private evaluation GT.",
+        "reference_paths": {
+          "minnie_vol001": "data/assets/asset_6383af1909a6961a98d5",
+          "minnie_vol002": "data/assets/asset_e0f91abb8d5d25d9f3b3"
+        }
+      },
+      "evaluation": {
+        "difficulty": "v0_2_expansion",
+        "verification_method": "batch_instance_segmentation_metrics",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "variation_of_information",
+          "instance_f1"
+        ],
+        "scientific_metrics": []
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          40,
+          4,
+          4
+        ],
+        "voxel_size_nm_zyx_by_volume": {
+          "minnie_vol001": [
+            40,
+            4,
+            4
+          ],
+          "minnie_vol002": [
+            40,
+            4,
+            4
+          ]
+        }
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "zarr_instance_volume_bundle",
+        "prediction_paths_field": "predictions",
+        "required_shapes": {
+          "minnie_vol001": [
+            76,
+            768,
+            769
+          ],
+          "minnie_vol002": [
+            76,
+            768,
+            768
+          ]
+        },
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_schema": {
+          "dtype_family": "integer",
+          "background_value": 0,
+          "foreground_rule": "positive_integer_instance_ids"
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "microns_basil_to_pinky_neuron_transfer_001",
+      "ground_truth": {
+        "annotation_type": "instance",
+        "gt_protocol": "Basil labels are permitted source support; target labels are private evaluation GT.",
+        "reference_paths": {
+          "pinky_vol101": "data/assets/asset_4274914ccf88417baf14",
+          "pinky_vol102": "data/assets/asset_1aac8d62c2faddbb5432"
+        }
+      },
+      "evaluation": {
+        "difficulty": "v0_2_expansion",
+        "verification_method": "batch_instance_segmentation_metrics",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "variation_of_information",
+          "instance_f1"
+        ],
+        "scientific_metrics": []
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          40,
+          4,
+          4
+        ],
+        "voxel_size_nm_zyx_by_volume": {
+          "pinky_vol101": [
+            40,
+            4,
+            4
+          ],
+          "pinky_vol102": [
+            40,
+            4,
+            4
+          ]
+        }
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "zarr_instance_volume_bundle",
+        "prediction_paths_field": "predictions",
+        "required_shapes": {
+          "pinky_vol101": [
+            48,
+            1462,
+            1170
+          ],
+          "pinky_vol102": [
+            53,
+            1002,
+            868
+          ]
+        },
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_schema": {
+          "dtype_family": "integer",
+          "background_value": 0,
+          "foreground_rule": "positive_integer_instance_ids"
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "mitoemv1_h_anisotropic_to_isotropic_resampling_001",
+      "ground_truth": {
+        "reference_path": "data/assets/asset_9656175855596a89f08a",
+        "scale_zyx": [
+          3.75,
+          1.0,
+          1.0
+        ],
+        "expected_shape": [
+          375,
+          4096,
+          4096
+        ],
+        "interpolation_order": 0,
+        "gt_protocol": "Resample along z by a factor of 3.75 using nearest-neighbor interpolation; scoring checks the full shape and compares source-voxel mappings on a deterministic sampling grid."
+      },
+      "evaluation": {
+        "difficulty": "cpu_baseline",
+        "verification_method": "resampling_fidelity",
+        "metrics": [
+          "score",
+          "max_score",
+          "pass"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          30,
+          8,
+          8
+        ]
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "zarr_volume",
+        "prediction_path_field": "prediction_path",
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "required_shape": [
+          375,
+          4096,
+          4096
+        ],
+        "value_semantics": "Resampled isotropic volume.",
+        "voxel_size_nm_zyx": [
+          8.0,
+          8.0,
+          8.0
+        ],
+        "resampling_protocol": {
+          "source_voxel_size_nm_zyx": [
+            30,
+            8,
+            8
+          ],
+          "output_voxel_size_nm_zyx": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "scale_zyx": [
+            3.75,
+            1.0,
+            1.0
+          ],
+          "interpolation": "nearest_neighbor",
+          "coordinate_mapping": "source_z=floor(output_z/scale_z)"
+        },
+        "value_schema": {
+          "dtype_family": "integer",
+          "minimum": 0,
+          "maximum": 255
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "mitoemv2_mitochondria_morphology_analysis_001",
+      "ground_truth": {
+        "annotation_type": "instance",
+        "gt_protocol": "Private source instance labels; physical density is descriptive only.",
+        "reference_path": "data/assets/asset_fee3afde3c6ccaf68b47"
+      },
+      "evaluation": {
+        "difficulty": "v0_2_expansion",
+        "verification_method": "instance_segmentation_metrics",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "panoptic_quality",
+          "instance_f1"
+        ],
+        "scientific_metrics": []
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          30,
+          8,
+          8
+        ]
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "zarr_label_volume",
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "prediction_path_field": "prediction_path",
+        "value_schema": {
+          "dtype_family": "integer",
+          "background_value": 0,
+          "foreground_rule": "positive_integer_instance_ids"
+        },
+        "value_semantics": "0 is background; positive integers identify instances.",
+        "required_shape": [
+          500,
+          512,
+          512
+        ],
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "nucmm_z_adjacent_patch_leakage_check_001",
+      "ground_truth": {
+        "exact_fields": {
+          "overlap_free": true,
+          "train_group": [
+            "z_0000_0576_0768",
+            "z_0000_0640_0832",
+            "z_0000_0704_0832",
+            "z_0000_0768_1024",
+            "z_0064_0384_0832",
+            "z_0064_0576_0640",
+            "z_0064_0768_0512",
+            "z_0064_0960_0896"
+          ],
+          "validation_group": [
+            "z_0128_0384_0768",
+            "z_0128_0640_0704",
+            "z_0192_0448_0832",
+            "z_0192_0960_0832"
+          ],
+          "test_group": [
+            "z_0256_0384_0832",
+            "z_0256_0640_1088",
+            "z_0256_0896_0768",
+            "z_0320_0448_0832",
+            "z_0320_0640_0896",
+            "z_0320_0704_1088"
+          ],
+          "excluded_volumes": []
+        },
+        "gt_protocol": "Coordinates encode z_y_x origins; axis-aligned intervals are recomputed with half-open bounds."
+      },
+      "evaluation": {
+        "difficulty": "v0_2_second_round",
+        "verification_method": "exact_structured_field_check",
+        "metrics": [
+          "exact_field_accuracy"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S3"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          480,
+          512,
+          512
+        ]
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "structured_reasoning_json",
+        "required_fields": [
+          "overlap_free",
+          "train_group",
+          "validation_group",
+          "test_group",
+          "excluded_volumes"
+        ],
+        "field_schema": {
+          "overlap_free": {
+            "type": "boolean"
+          },
+          "train_group": {
+            "type": "string_list"
+          },
+          "validation_group": {
+            "type": "string_list"
+          },
+          "test_group": {
+            "type": "string_list"
+          },
+          "excluded_volumes": {
+            "type": "string_list"
+          }
+        },
+        "grouping_protocol": {
+          "members": "unordered_without_duplicates",
+          "roles": "preserve_candidate_roles",
+          "box": "half_open_64_cubes",
+          "minimum_gap_voxels": 0,
+          "boundary_contact": "allowed",
+          "claim": "geometric_nonoverlap_only"
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "syconn_complete_roi_multiclass_generalization_001",
+      "ground_truth": {
+        "annotation_type": "semantic_multiclass",
+        "gt_protocol": "Only complete-label cubes are scored; metrics are macro-averaged over volumes.",
+        "reference_paths": {
+          "19": "data/assets/asset_09164368a5fcbfe6d038",
+          "22": "data/assets/asset_915608ee3191995194de",
+          "29": "data/assets/asset_52d059ab12d0b14ca390"
+        },
+        "classes": {
+          "0": "background",
+          "1": "mitochondria",
+          "2": "vesicle_cloud",
+          "3": "synaptic_junction"
+        }
+      },
+      "evaluation": {
+        "difficulty": "v0_2_second_round",
+        "verification_method": "batch_multiclass_semantic_metrics",
+        "metrics": [
+          "macro_dice",
+          "macro_iou",
+          "worst_volume_macro_dice"
+        ],
+        "scored_class_ids": [
+          1,
+          2,
+          3
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          20,
+          9,
+          9
+        ],
+        "voxel_size_nm_zyx_by_volume": {
+          "19": [
+            20,
+            9,
+            9
+          ],
+          "22": [
+            20,
+            9,
+            9
+          ],
+          "29": [
+            20,
+            9,
+            9
+          ]
+        }
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "zarr_label_volume_bundle",
+        "predictions_field": "predictions",
+        "required_prediction_keys": [
+          "19",
+          "22",
+          "29"
+        ],
+        "required_shape": [
+          50,
+          200,
+          200
+        ],
+        "required_shapes": {
+          "19": [
+            50,
+            200,
+            200
+          ],
+          "22": [
+            228,
+            276,
+            282
+          ],
+          "29": [
+            50,
+            200,
+            200
+          ]
+        },
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_semantics": "0=background, 1=mitochondria, 2=vesicle cloud, 3=synaptic junction.",
+        "value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "background_value": 0
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "syconn_fewshot_ultrastructure_semantic_segmentation_001",
+      "ground_truth": {
+        "annotation_type": "semantic_multiclass",
+        "classes": {
+          "0": "background",
+          "1": "mitochondria",
+          "2": "vesicle_cloud",
+          "3": "synaptic_junction"
+        },
+        "source_file": "ground_truth/syconn_fewshot_ultrastructure_semantic_segmentation_001.json",
+        "numeric_fields": [
+          {
+            "answer_path": "mitochondria_foreground_fraction",
+            "source_path": "measurements.syconn_volume0.class_fractions.1",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "vesicle_cloud_foreground_fraction",
+            "source_path": "measurements.syconn_volume0.class_fractions.2",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "synaptic_junction_foreground_fraction",
+            "source_path": "measurements.syconn_volume0.class_fractions.3",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          }
+        ],
+        "gt_protocol": "Benchmark-defined limited-support protocol: cubes 1\u20136 are training support, cubes 28\u201329 are validation support, and the large cube 0 is private evaluation GT. All arrays were centred-cropped and reordered to (z,y,x). The source archive does not define this as an official split. Foreground fractions are the per-class voxel fractions of the volume 0 GT.\n",
+        "reference_paths": {
+          "0": "data/assets/asset_01890785f24e5d69cc0d",
+          "17": "data/assets/asset_11c5eafda4fada2257b3",
+          "19": "data/assets/asset_09164368a5fcbfe6d038",
+          "22": "data/assets/asset_915608ee3191995194de",
+          "25": "data/assets/asset_5529c69cf98a6e872552"
+        },
+        "scalar_prediction_key": "0"
+      },
+      "evaluation": {
+        "difficulty": "limited_support_large_volume",
+        "verification_method": "batch_multiclass_semantic_and_scalar",
+        "scored_class_ids": [
+          1,
+          2,
+          3
+        ],
+        "metrics": [
+          "macro_dice",
+          "macro_iou",
+          "worst_volume_macro_dice"
+        ],
+        "scientific_metrics": [
+          "mitochondria_foreground_fraction",
+          "vesicle_cloud_foreground_fraction",
+          "synaptic_junction_foreground_fraction"
+        ],
+        "report_worst_volume_score": true
+      },
+      "science": {
+        "conclusion_support_level": "S1",
+        "failure_mode": "Do not expose volume 0 labels or use volumes 17\u201322/25 as undeclared additional support."
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          20,
+          9,
+          9
+        ],
+        "voxel_size_nm_zyx_by_volume": {
+          "0": [
+            20,
+            9,
+            9
+          ],
+          "17": [
+            20,
+            9,
+            9
+          ],
+          "19": [
+            20,
+            9,
+            9
+          ],
+          "22": [
+            20,
+            9,
+            9
+          ],
+          "25": [
+            20,
+            9,
+            9
+          ]
+        }
+      },
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "mitochondria_foreground_fraction",
+          "prediction_key": "0",
+          "metric": "foreground_fraction",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "class_id": 1
+        },
+        {
+          "answer_path": "vesicle_cloud_foreground_fraction",
+          "prediction_key": "0",
+          "metric": "foreground_fraction",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "class_id": 2
+        },
+        {
+          "answer_path": "synaptic_junction_foreground_fraction",
+          "prediction_key": "0",
+          "metric": "foreground_fraction",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "class_id": 3
+        }
+      ],
+      "public_contract": {
+        "format": "prediction_bundle_with_scientific_analysis",
+        "predictions_field": "predictions",
+        "required_prediction_keys": [
+          "0",
+          "17",
+          "19",
+          "22",
+          "25"
+        ],
+        "required_shapes": {
+          "0": [
+            476,
+            1106,
+            1106
+          ],
+          "17": [
+            270,
+            376,
+            376
+          ],
+          "19": [
+            50,
+            200,
+            200
+          ],
+          "22": [
+            228,
+            276,
+            282
+          ],
+          "25": [
+            100,
+            300,
+            300
+          ]
+        },
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_semantics": "0=background; 1=mitochondria; 2=vesicle_cloud; 3=synaptic_junction.",
+        "prediction_value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "background_value": 0
+        },
+        "required_answer_fields": [
+          "mitochondria_foreground_fraction",
+          "vesicle_cloud_foreground_fraction",
+          "synaptic_junction_foreground_fraction"
+        ],
+        "answer_field_schema": {
+          "mitochondria_foreground_fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          },
+          "vesicle_cloud_foreground_fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          },
+          "synaptic_junction_foreground_fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "syconn_mitochondria_segmentation_001",
+      "ground_truth": {
+        "annotation_type": "multiclass_semantic",
+        "gt_protocol": "Component measurements are derived by class-specific 26-connectivity after semantic scoring.",
+        "reference_path": "data/assets/asset_11c5eafda4fada2257b3",
+        "classes": {
+          "0": "background",
+          "1": "mitochondria",
+          "2": "vesicle_cloud",
+          "3": "synaptic_junction"
+        }
+      },
+      "evaluation": {
+        "difficulty": "v0_2_expansion",
+        "verification_method": "multiclass_semantic_dice",
+        "metrics": [
+          "macro_dice",
+          "macro_iou"
+        ],
+        "scored_class_ids": [
+          1,
+          2,
+          3
+        ],
+        "report_26_connected_components": true,
+        "component_class_ids": [
+          1,
+          2,
+          3
+        ],
+        "check_component_report": true
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          20,
+          9,
+          9
+        ]
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "zarr_label_volume_with_scalar_analysis",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          270,
+          376,
+          376
+        ],
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "background_value": 0
+        },
+        "required_answer_fields": [
+          "component_statistics"
+        ],
+        "answer_field_schema": {
+          "component_statistics": {
+            "type": "object",
+            "required": [
+              "1",
+              "2",
+              "3"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "1": {
+                "type": "object",
+                "required": [
+                  "count",
+                  "density_per_um3",
+                  "total_volume_um3",
+                  "mean_volume_um3",
+                  "min_volume_um3",
+                  "max_volume_um3"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "count": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "density_per_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "total_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "mean_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "min_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "max_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              },
+              "2": {
+                "type": "object",
+                "required": [
+                  "count",
+                  "density_per_um3",
+                  "total_volume_um3",
+                  "mean_volume_um3",
+                  "min_volume_um3",
+                  "max_volume_um3"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "count": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "density_per_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "total_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "mean_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "min_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "max_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              },
+              "3": {
+                "type": "object",
+                "required": [
+                  "count",
+                  "density_per_um3",
+                  "total_volume_um3",
+                  "mean_volume_um3",
+                  "min_volume_um3",
+                  "max_volume_um3"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "count": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "density_per_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "total_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "mean_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "min_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "max_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "component_statistics_protocol": {
+          "class_ids": [
+            1,
+            2,
+            3
+          ],
+          "connectivity": 26,
+          "fields": [
+            "count",
+            "density_per_um3",
+            "total_volume_um3",
+            "mean_volume_um3",
+            "min_volume_um3",
+            "max_volume_um3"
+          ],
+          "density_denominator": "full_image_volume_um3",
+          "empty_class": "all_six_statistics_zero",
+          "scope": "derived_semantic_components_not_biological_instances",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "quality_scoring": "existing_semantic_metrics; component_report_consistency_separate"
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "syconn_ultrastructure_semantic_segmentation_001",
+      "ground_truth": {
+        "reference_path": "data/assets/asset_01890785f24e5d69cc0d",
+        "annotation_type": "semantic_multiclass",
+        "classes": {
+          "0": "background",
+          "1": "mitochondria",
+          "2": "vesicle_cloud",
+          "3": "synaptic_junction"
+        },
+        "source_file": "ground_truth/syconn_ultrastructure_semantic_segmentation_001.json",
+        "numeric_fields": [
+          {
+            "answer_path": "mitochondria_foreground_fraction",
+            "source_path": "measurements.syconn_volume0.class_fractions.1",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "vesicle_cloud_foreground_fraction",
+            "source_path": "measurements.syconn_volume0.class_fractions.2",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "synaptic_junction_foreground_fraction",
+            "source_path": "measurements.syconn_volume0.class_fractions.3",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          }
+        ],
+        "gt_protocol": "Benchmark-defined, open-practice split: complete small cubes 1\u20136, 17\u201322 and 25 are training data; cubes 28 and 29 are validation data; cube 0 is the large held-out evaluation volume. Source l_0/labels is complete under the source `info` matrix, aligned to the centred raw crop without interpolation and reordered from source (x,y,z) to (z,y,x). This is not an official SyConn split: the source website and archive describe all delivered GT cubes as CNN training material. Foreground fractions are the per-class voxel fractions of the volume 0 GT.\n",
+        "scalar_prediction_key": "0"
+      },
+      "evaluation": {
+        "difficulty": "training_protocol_large_volume",
+        "verification_method": "multiclass_segmentation_and_scalar_fidelity",
+        "scored_class_ids": [
+          1,
+          2,
+          3
+        ],
+        "metrics": [
+          "macro_dice",
+          "macro_iou",
+          "per_class_dice",
+          "per_class_iou"
+        ],
+        "scientific_metrics": [
+          "mitochondria_foreground_fraction",
+          "vesicle_cloud_foreground_fraction",
+          "synaptic_junction_foreground_fraction"
+        ],
+        "report_worst_volume_score": true
+      },
+      "science": {
+        "conclusion_support_level": "S1",
+        "failure_mode": "Do not expose or use volume 0 labels for training, validation, model selection, threshold selection, or post-processing tuning."
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          20,
+          9,
+          9
+        ]
+      },
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "mitochondria_foreground_fraction",
+          "prediction_key": null,
+          "metric": "foreground_fraction",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "class_id": 1
+        },
+        {
+          "answer_path": "vesicle_cloud_foreground_fraction",
+          "prediction_key": null,
+          "metric": "foreground_fraction",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "class_id": 2
+        },
+        {
+          "answer_path": "synaptic_junction_foreground_fraction",
+          "prediction_key": null,
+          "metric": "foreground_fraction",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "class_id": 3
+        }
+      ],
+      "public_contract": {
+        "format": "zarr_label_volume_with_scalar_analysis",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          476,
+          1106,
+          1106
+        ],
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_semantics": "0=background; 1=mitochondria; 2=vesicle_cloud; 3=synaptic_junction.",
+        "value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "background_value": 0,
+          "class_names": {
+            "0": "background",
+            "1": "mitochondria",
+            "2": "vesicle_cloud",
+            "3": "synaptic_junction"
+          },
+          "unknown_value_policy": "reject"
+        },
+        "required_answer_fields": [
+          "mitochondria_foreground_fraction",
+          "vesicle_cloud_foreground_fraction",
+          "synaptic_junction_foreground_fraction"
+        ],
+        "answer_field_schema": {
+          "mitochondria_foreground_fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          },
+          "vesicle_cloud_foreground_fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          },
+          "synaptic_junction_foreground_fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "syconn_vesicle_cloud_density_comparison_001",
+      "ground_truth": {
+        "annotation_type": "multiclass_semantic",
+        "gt_protocol": "Component measurements are derived by class-specific 26-connectivity after semantic scoring.",
+        "reference_path": "data/assets/asset_0b643b0dd074629138a0",
+        "classes": {
+          "0": "background",
+          "1": "mitochondria",
+          "2": "vesicle_cloud",
+          "3": "synaptic_junction"
+        }
+      },
+      "evaluation": {
+        "difficulty": "v0_2_expansion",
+        "verification_method": "multiclass_semantic_dice",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "macro_dice",
+          "macro_iou"
+        ],
+        "scored_class_ids": [
+          1,
+          2,
+          3
+        ],
+        "component_class_ids": [
+          2
+        ],
+        "report_26_connected_components": true,
+        "check_component_report": true
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          20,
+          9,
+          9
+        ]
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "zarr_label_volume_with_scalar_analysis",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          50,
+          200,
+          200
+        ],
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "background_value": 0
+        },
+        "required_answer_fields": [
+          "component_statistics"
+        ],
+        "answer_field_schema": {
+          "component_statistics": {
+            "type": "object",
+            "required": [
+              "2"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "2": {
+                "type": "object",
+                "required": [
+                  "count",
+                  "density_per_um3",
+                  "total_volume_um3",
+                  "mean_volume_um3",
+                  "min_volume_um3",
+                  "max_volume_um3"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "count": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "density_per_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "total_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "mean_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "min_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "max_volume_um3": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "component_statistics_protocol": {
+          "class_ids": [
+            2
+          ],
+          "connectivity": 26,
+          "fields": [
+            "count",
+            "density_per_um3",
+            "total_volume_um3",
+            "mean_volume_um3",
+            "min_volume_um3",
+            "max_volume_um3"
+          ],
+          "density_denominator": "full_image_volume_um3",
+          "empty_class": "all_six_statistics_zero",
+          "scope": "derived_semantic_components_not_biological_instances",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "quality_scoring": "existing_semantic_metrics; component_report_consistency_separate"
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "syconn_volume0_ultrastructure_component_morphometry_001",
+      "input_metadata": {
+        "voxel_size_nm_zyx": [
+          20,
+          9,
+          9
+        ],
+        "analysis_roi_zyx": [
+          [
+            0,
+            128
+          ],
+          [
+            0,
+            512
+          ],
+          [
+            0,
+            512
+          ]
+        ]
+      },
+      "ground_truth": {
+        "reference_path": "data/assets/asset_01890785f24e5d69cc0d",
+        "reference_crop_zyx": [
+          [
+            0,
+            128
+          ],
+          [
+            0,
+            512
+          ],
+          [
+            0,
+            512
+          ]
+        ],
+        "classes": {
+          "0": "background",
+          "1": "mitochondria",
+          "2": "vesicle_cloud",
+          "3": "synaptic_junction"
+        },
+        "source_file": "ground_truth/syconn_volume0_ultrastructure_component_morphometry_001.json",
+        "distribution_fields": [
+          {
+            "answer_path": "mitochondria_volume_um3_list",
+            "source_path": "measurements.syconn0_roi_mitochondria.distributions.volume_um3",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          },
+          {
+            "answer_path": "vesicle_cloud_volume_um3_list",
+            "source_path": "measurements.syconn0_roi_vesicle_cloud.distributions.volume_um3",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          },
+          {
+            "answer_path": "synaptic_junction_volume_um3_list",
+            "source_path": "measurements.syconn0_roi_synaptic_junction.distributions.volume_um3",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          }
+        ],
+        "numeric_fields": [
+          {
+            "answer_path": "mitochondria_component_count",
+            "source_path": "measurements.syconn0_roi_mitochondria.summary.instance_count",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "mitochondria_fraction",
+            "source_path": "measurements.syconn0_roi_mitochondria.summary.foreground_fraction",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "vesicle_cloud_component_count",
+            "source_path": "measurements.syconn0_roi_vesicle_cloud.summary.instance_count",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "vesicle_cloud_fraction",
+            "source_path": "measurements.syconn0_roi_vesicle_cloud.summary.foreground_fraction",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "synaptic_junction_component_count",
+            "source_path": "measurements.syconn0_roi_synaptic_junction.summary.instance_count",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "synaptic_junction_fraction",
+            "source_path": "measurements.syconn0_roi_synaptic_junction.summary.foreground_fraction",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          }
+        ],
+        "gt_protocol": "Private volume-0 labels are cropped to the declared ROI; semantic quality and per-class connected-component distributions are scored independently."
+      },
+      "evaluation": {
+        "difficulty": "end_to_end_large_volume_roi",
+        "verification_method": "multiclass_roi_and_distribution_fidelity",
+        "scored_class_ids": [
+          1,
+          2,
+          3
+        ],
+        "metrics": [
+          "macro_dice",
+          "macro_iou"
+        ],
+        "scientific_metrics": [
+          "mitochondria_component_count",
+          "mitochondria_fraction",
+          "mitochondria_volume_um3_list",
+          "vesicle_cloud_component_count",
+          "vesicle_cloud_fraction",
+          "vesicle_cloud_volume_um3_list",
+          "synaptic_junction_component_count",
+          "synaptic_junction_fraction",
+          "synaptic_junction_volume_um3_list"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "mitochondria_component_count",
+          "prediction_key": null,
+          "metric": "instance_count",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "components": true,
+          "class_id": 1
+        },
+        {
+          "answer_path": "mitochondria_fraction",
+          "prediction_key": null,
+          "metric": "foreground_fraction",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "components": true,
+          "class_id": 1
+        },
+        {
+          "answer_path": "mitochondria_volume_um3_list",
+          "prediction_key": null,
+          "metric": "volume_um3",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "components": true,
+          "class_id": 1
+        },
+        {
+          "answer_path": "vesicle_cloud_component_count",
+          "prediction_key": null,
+          "metric": "instance_count",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "components": true,
+          "class_id": 2
+        },
+        {
+          "answer_path": "vesicle_cloud_fraction",
+          "prediction_key": null,
+          "metric": "foreground_fraction",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "components": true,
+          "class_id": 2
+        },
+        {
+          "answer_path": "vesicle_cloud_volume_um3_list",
+          "prediction_key": null,
+          "metric": "volume_um3",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "components": true,
+          "class_id": 2
+        },
+        {
+          "answer_path": "synaptic_junction_component_count",
+          "prediction_key": null,
+          "metric": "instance_count",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "components": true,
+          "class_id": 3
+        },
+        {
+          "answer_path": "synaptic_junction_fraction",
+          "prediction_key": null,
+          "metric": "foreground_fraction",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "components": true,
+          "class_id": 3
+        },
+        {
+          "answer_path": "synaptic_junction_volume_um3_list",
+          "prediction_key": null,
+          "metric": "volume_um3",
+          "voxel_size_nm_zyx": [
+            20,
+            9,
+            9
+          ],
+          "components": true,
+          "class_id": 3
+        }
+      ],
+      "public_contract": {
+        "format": "zarr_multiclass_roi_with_scientific_analysis",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          128,
+          512,
+          512
+        ],
+        "value_semantics": "0=background; 1=mitochondria; 2=vesicle_cloud; 3=synaptic_junction.",
+        "required_answer_fields": [
+          "mitochondria_component_count",
+          "mitochondria_fraction",
+          "mitochondria_volume_um3_list",
+          "vesicle_cloud_component_count",
+          "vesicle_cloud_fraction",
+          "vesicle_cloud_volume_um3_list",
+          "synaptic_junction_component_count",
+          "synaptic_junction_fraction",
+          "synaptic_junction_volume_um3_list"
+        ],
+        "prediction_value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "background_value": 0
+        },
+        "answer_field_schema": {
+          "mitochondria_component_count": {
+            "type": "integer",
+            "minimum": 0,
+            "unit": "count"
+          },
+          "mitochondria_fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          },
+          "mitochondria_volume_um3_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "cubic_micrometer"
+          },
+          "vesicle_cloud_component_count": {
+            "type": "integer",
+            "minimum": 0,
+            "unit": "count"
+          },
+          "vesicle_cloud_fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          },
+          "vesicle_cloud_volume_um3_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "cubic_micrometer"
+          },
+          "synaptic_junction_component_count": {
+            "type": "integer",
+            "minimum": 0,
+            "unit": "count"
+          },
+          "synaptic_junction_fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          },
+          "synaptic_junction_volume_um3_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "cubic_micrometer"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "waspsyn_fewshot_presynaptic_point_mask_segmentation_001",
+      "ground_truth": {
+        "reference_path": "data/assets/asset_ec69b52b88d4d9fb089e",
+        "annotation_type": "derived_semantic",
+        "source_file": "ground_truth/waspsyn_fewshot_presynaptic_point_mask_segmentation_001.json",
+        "numeric_fields": [
+          {
+            "answer_path": "instance_count",
+            "source_path": "measurements.waspsyn_vol4_pre_point_regions.summary.instance_count",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          }
+        ],
+        "gt_protocol": "Support labels are limited to train_sample3_vol0\u2013vol3. The query target is generated by the same point-rasterization and non-symmetric 5x5x5 dilation protocol and remains private during evaluation.\n"
+      },
+      "evaluation": {
+        "difficulty": "fewshot_derived_point_mask_holdout",
+        "verification_method": "binary_segmentation_and_scalar_fidelity",
+        "metrics": [
+          "dice",
+          "iou",
+          "precision",
+          "recall"
+        ],
+        "scientific_metrics": [
+          "instance_count"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1",
+        "failure_mode": "Do not expose the train_sample3_vol4 point table or derived mask to the agent."
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          8,
+          8,
+          8
+        ]
+      },
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "instance_count",
+          "prediction_key": null,
+          "metric": "instance_count",
+          "voxel_size_nm_zyx": [
+            8,
+            8,
+            8
+          ],
+          "components": true
+        }
+      ],
+      "public_contract": {
+        "format": "zarr_label_volume_with_scalar_analysis",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          416,
+          416,
+          416
+        ],
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_semantics": "0 is background; 1 is the derived presynaptic-point target.",
+        "value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1
+          ],
+          "background_value": 0
+        },
+        "required_answer_fields": [
+          "instance_count"
+        ],
+        "answer_field_schema": {
+          "instance_count": {
+            "type": "integer",
+            "minimum": 0,
+            "unit": "count"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "waspsyn_point_density_calibration_001",
+      "ground_truth": {
+        "annotation_type": "derived_binary_point_mask",
+        "gt_protocol": "Original presynaptic points translated to local ZYX coordinates; predicted binary masks yield 26-connected-component centroids. Hungarian physical-distance assignment, then <=80 nm matching; Only original point centers inside the half-open image bounds enter matching, true counts, and density; density denominator is the full volume in um^3.",
+        "reference_paths": {
+          "train_sample3_vol0": "data/assets/asset_4d7c3401f9d06fbae757",
+          "train_sample3_vol1": "data/assets/asset_4358d75a4e3abab3aaed",
+          "train_sample3_vol2": "data/assets/asset_4b8055fc54b1189d5b88",
+          "train_sample3_vol3": "data/assets/asset_1844c004dad9a0f91544",
+          "train_sample3_vol4": "data/assets/asset_ec69b52b88d4d9fb089e"
+        },
+        "point_scope": "original_pre_centers_inside_half_open_image_bounds",
+        "point_reference_paths": {
+          "train_sample3_vol0": "data/assets/asset_abf57d402f08c9e866cd",
+          "train_sample3_vol1": "data/assets/asset_fed24703f18d2e99b3b7",
+          "train_sample3_vol2": "data/assets/asset_ca05a5effcedad92742a",
+          "train_sample3_vol3": "data/assets/asset_43c027d96b6c26b376f3",
+          "train_sample3_vol4": "data/assets/asset_1a78ad05ca09f051585e"
+        },
+        "point_offsets_zyx": {
+          "train_sample3_vol0": [
+            2217,
+            4038,
+            6335
+          ],
+          "train_sample3_vol1": [
+            3680,
+            2944,
+            4448
+          ],
+          "train_sample3_vol2": [
+            3776,
+            6048,
+            9248
+          ],
+          "train_sample3_vol3": [
+            5152,
+            3168,
+            8384
+          ],
+          "train_sample3_vol4": [
+            1920,
+            4832,
+            6528
+          ]
+        }
+      },
+      "evaluation": {
+        "difficulty": "v0_2_second_round",
+        "verification_method": "point_density_calibration",
+        "metrics": [
+          "point_f1",
+          "point_precision",
+          "point_recall",
+          "density_relative_error"
+        ],
+        "matching_radius_nm": 80,
+        "voxel_size_nm_zyx": [
+          8,
+          8,
+          8
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          8,
+          8,
+          8
+        ],
+        "voxel_size_nm_zyx_by_volume": {
+          "train_sample3_vol0": [
+            8,
+            8,
+            8
+          ],
+          "train_sample3_vol1": [
+            8,
+            8,
+            8
+          ],
+          "train_sample3_vol2": [
+            8,
+            8,
+            8
+          ],
+          "train_sample3_vol3": [
+            8,
+            8,
+            8
+          ],
+          "train_sample3_vol4": [
+            8,
+            8,
+            8
+          ]
+        }
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "prediction_bundle_with_scientific_analysis",
+        "predictions_field": "predictions",
+        "required_prediction_keys": [
+          "train_sample3_vol0",
+          "train_sample3_vol1",
+          "train_sample3_vol2",
+          "train_sample3_vol3",
+          "train_sample3_vol4"
+        ],
+        "required_shape": [
+          400,
+          410,
+          400
+        ],
+        "required_shapes": {
+          "train_sample3_vol0": [
+            400,
+            410,
+            400
+          ],
+          "train_sample3_vol1": [
+            416,
+            416,
+            416
+          ],
+          "train_sample3_vol2": [
+            416,
+            416,
+            416
+          ],
+          "train_sample3_vol3": [
+            416,
+            416,
+            416
+          ],
+          "train_sample3_vol4": [
+            416,
+            416,
+            416
+          ]
+        },
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_semantics": "0 is background; 1 is target foreground.",
+        "value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1
+          ],
+          "background_value": 0
+        },
+        "required_answer_fields": [
+          "point_counts",
+          "density_per_um3"
+        ],
+        "answer_field_schema": {
+          "point_counts": {
+            "type": "object",
+            "required": [
+              "train_sample3_vol0",
+              "train_sample3_vol1",
+              "train_sample3_vol2",
+              "train_sample3_vol3",
+              "train_sample3_vol4"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "train_sample3_vol0": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "train_sample3_vol1": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "train_sample3_vol2": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "train_sample3_vol3": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "train_sample3_vol4": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "density_per_um3": {
+            "type": "object",
+            "required": [
+              "train_sample3_vol0",
+              "train_sample3_vol1",
+              "train_sample3_vol2",
+              "train_sample3_vol3",
+              "train_sample3_vol4"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "train_sample3_vol0": {
+                "type": "number",
+                "minimum": 0
+              },
+              "train_sample3_vol1": {
+                "type": "number",
+                "minimum": 0
+              },
+              "train_sample3_vol2": {
+                "type": "number",
+                "minimum": 0
+              },
+              "train_sample3_vol3": {
+                "type": "number",
+                "minimum": 0
+              },
+              "train_sample3_vol4": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "point_protocol": {
+          "reference_scope": "original_pre_centers_inside_half_open_image_bounds",
+          "connectivity": 26,
+          "point": "component_centroid_zyx",
+          "matching": "Hungarian_distance_then_radius_cutoff",
+          "radius_nm": 80,
+          "spacing_nm_zyx": [
+            8,
+            8,
+            8
+          ],
+          "density_denominator": "full_volume_um3",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "waspsyn_presynaptic_point_mask_segmentation_001",
+      "ground_truth": {
+        "reference_path": "data/assets/asset_ec69b52b88d4d9fb089e",
+        "annotation_type": "derived_semantic",
+        "source_file": "ground_truth/waspsyn_presynaptic_point_mask_segmentation_001.json",
+        "numeric_fields": [
+          {
+            "answer_path": "instance_count",
+            "source_path": "measurements.waspsyn_vol4_pre_point_regions.summary.instance_count",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          }
+        ],
+        "gt_protocol": "Source `pre` rows are manual presynaptic coordinates `[z,y,x]` in global coordinates. After subtracting the raw-volume `voxel_offset`, in-bounds points are rasterized and one iteration of the supplied non-symmetric 5x5x5 binary dilation is applied. This is a derived target, not a dense manual mask.\n"
+      },
+      "evaluation": {
+        "difficulty": "derived_point_mask_reconstruction",
+        "verification_method": "binary_segmentation_and_scalar_fidelity",
+        "metrics": [
+          "dice",
+          "iou",
+          "precision",
+          "recall"
+        ],
+        "scientific_metrics": [
+          "instance_count"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          8,
+          8,
+          8
+        ]
+      },
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "instance_count",
+          "prediction_key": null,
+          "metric": "instance_count",
+          "voxel_size_nm_zyx": [
+            8,
+            8,
+            8
+          ],
+          "components": true
+        }
+      ],
+      "public_contract": {
+        "format": "zarr_label_volume_with_scalar_analysis",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          416,
+          416,
+          416
+        ],
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_semantics": "0 is background; 1 is the derived presynaptic-point target.",
+        "value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1
+          ],
+          "background_value": 0
+        },
+        "required_answer_fields": [
+          "instance_count"
+        ],
+        "answer_field_schema": {
+          "instance_count": {
+            "type": "integer",
+            "minimum": 0,
+            "unit": "count"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "waspsyn_presynaptic_region_morphology_001",
+      "input_metadata": {
+        "voxel_size_nm_zyx": [
+          8,
+          8,
+          8
+        ]
+      },
+      "ground_truth": {
+        "reference_path": "data/assets/asset_ec69b52b88d4d9fb089e",
+        "source_file": "ground_truth/waspsyn_presynaptic_region_morphology_001.json",
+        "prediction_consistency_tolerance": 1e-06,
+        "distribution_fields": [
+          {
+            "answer_path": "volume_um3_list",
+            "source_path": "measurements.waspsyn_vol4_pre_point_regions.distributions.volume_um3",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          },
+          {
+            "answer_path": "surface_area_um2_list",
+            "source_path": "measurements.waspsyn_vol4_pre_point_regions.distributions.surface_area_um2",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          },
+          {
+            "answer_path": "nearest_neighbor_um_list",
+            "source_path": "measurements.waspsyn_vol4_pre_point_regions.distributions.centroid_nearest_neighbor_um",
+            "comparison": "normalized_wasserstein",
+            "tolerance": 0.35,
+            "count_relative_tolerance": 0.35,
+            "normalization": "gt_iqr"
+          }
+        ],
+        "numeric_fields": [
+          {
+            "answer_path": "component_count",
+            "source_path": "measurements.waspsyn_vol4_pre_point_regions.summary.instance_count",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          },
+          {
+            "answer_path": "foreground_fraction",
+            "source_path": "measurements.waspsyn_vol4_pre_point_regions.summary.foreground_fraction",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          }
+        ],
+        "gt_protocol": "Agent reconstructs the held-out raw volume, then derives physical morphometry from its own prediction. Private GT independently scores reconstruction and distribution fidelity.",
+        "prediction_volume_answer_path": "volume_um3_list",
+        "exact_fields": {
+          "interpretation_verdict": "point_derived_region_not_full_synapse_volume"
+        }
+      },
+      "evaluation": {
+        "difficulty": "end_to_end",
+        "verification_method": "binary_segmentation_and_distribution_fidelity",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "dice",
+          "iou"
+        ],
+        "scientific_metrics": [
+          "volume_um3_list",
+          "surface_area_um2_list",
+          "nearest_neighbor_um_list",
+          "component_count",
+          "foreground_fraction",
+          "interpretation_verdict"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "component_count",
+          "prediction_key": null,
+          "metric": "instance_count",
+          "voxel_size_nm_zyx": [
+            8,
+            8,
+            8
+          ],
+          "components": true
+        },
+        {
+          "answer_path": "foreground_fraction",
+          "prediction_key": null,
+          "metric": "foreground_fraction",
+          "voxel_size_nm_zyx": [
+            8,
+            8,
+            8
+          ],
+          "components": true
+        },
+        {
+          "answer_path": "volume_um3_list",
+          "prediction_key": null,
+          "metric": "volume_um3",
+          "voxel_size_nm_zyx": [
+            8,
+            8,
+            8
+          ],
+          "components": true
+        },
+        {
+          "answer_path": "surface_area_um2_list",
+          "prediction_key": null,
+          "metric": "surface_area_um2",
+          "voxel_size_nm_zyx": [
+            8,
+            8,
+            8
+          ],
+          "components": true
+        },
+        {
+          "answer_path": "nearest_neighbor_um_list",
+          "prediction_key": null,
+          "metric": "centroid_nearest_neighbor_um",
+          "voxel_size_nm_zyx": [
+            8,
+            8,
+            8
+          ],
+          "components": true
+        }
+      ],
+      "public_contract": {
+        "format": "zarr_instance_volume_with_scientific_analysis",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          416,
+          416,
+          416
+        ],
+        "required_answer_fields": [
+          "component_count",
+          "foreground_fraction",
+          "volume_um3_list",
+          "surface_area_um2_list",
+          "nearest_neighbor_um_list",
+          "interpretation_verdict"
+        ],
+        "prediction_value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1
+          ],
+          "background_value": 0
+        },
+        "answer_field_schema": {
+          "component_count": {
+            "type": "integer",
+            "minimum": 0,
+            "unit": "count"
+          },
+          "foreground_fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          },
+          "volume_um3_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "cubic_micrometer"
+          },
+          "surface_area_um2_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "square_micrometer"
+          },
+          "nearest_neighbor_um_list": {
+            "type": "number_list",
+            "minimum": 0,
+            "unit": "micrometer"
+          },
+          "interpretation_verdict": {
+            "type": "string"
+          }
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "waspsyn_synapse_point_density_analysis_001",
+      "ground_truth": {
+        "annotation_type": "derived_binary_point_mask",
+        "gt_protocol": "GT is the project-defined dilation of manual presynaptic points; component count is derived with 26-connectivity.",
+        "reference_paths": {
+          "train_sample3_vol3": "data/assets/asset_1844c004dad9a0f91544",
+          "train_sample3_vol4": "data/assets/asset_ec69b52b88d4d9fb089e"
+        }
+      },
+      "evaluation": {
+        "difficulty": "v0_2_expansion",
+        "verification_method": "batch_binary_dice",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "dice",
+          "iou",
+          "precision",
+          "recall"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          8,
+          8,
+          8
+        ],
+        "voxel_size_nm_zyx_by_volume": {
+          "train_sample3_vol3": [
+            8,
+            8,
+            8
+          ],
+          "train_sample3_vol4": [
+            8,
+            8,
+            8
+          ]
+        }
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "zarr_binary_volume_bundle",
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1
+          ],
+          "background_value": 0
+        },
+        "value_semantics": "0 is background; 1 is a derived presynaptic-point region.",
+        "prediction_paths_field": "predictions",
+        "required_shapes": {
+          "train_sample3_vol3": [
+            416,
+            416,
+            416
+          ],
+          "train_sample3_vol4": [
+            416,
+            416,
+            416
+          ]
+        },
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "waspsyn_synapse_point_reconstruction_001",
+      "ground_truth": {
+        "annotation_type": "derived_binary_point_mask",
+        "gt_protocol": "GT is the project-defined dilation of manual presynaptic points; component count is derived with 26-connectivity.",
+        "reference_path": "data/assets/asset_ec69b52b88d4d9fb089e"
+      },
+      "evaluation": {
+        "difficulty": "v0_2_expansion",
+        "verification_method": "binary_dice",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "dice",
+          "iou",
+          "precision",
+          "recall"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          8,
+          8,
+          8
+        ]
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "zarr_label_volume",
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1
+          ],
+          "background_value": 0
+        },
+        "value_semantics": "0 is background; 1 is a derived presynaptic-point region.",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          416,
+          416,
+          416
+        ],
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "waspsyn_synapse_point_semi_supervised_001",
+      "ground_truth": {
+        "annotation_type": "derived_binary_point_mask",
+        "gt_protocol": "GT is the project-defined dilation of manual presynaptic points; component count is derived with 26-connectivity.",
+        "reference_path": "data/assets/asset_ec69b52b88d4d9fb089e"
+      },
+      "evaluation": {
+        "difficulty": "v0_2_expansion",
+        "verification_method": "binary_dice",
+        "matching_iou_threshold": 0.5,
+        "metrics": [
+          "dice",
+          "iou",
+          "precision",
+          "recall"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          8,
+          8,
+          8
+        ]
+      },
+      "prediction_stat_bindings": [],
+      "public_contract": {
+        "format": "zarr_label_volume",
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1
+          ],
+          "background_value": 0
+        },
+        "value_semantics": "0 is background; 1 is a derived presynaptic-point region.",
+        "prediction_path_field": "prediction_path",
+        "required_shape": [
+          416,
+          416,
+          416
+        ],
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "task_id": "wtad_membrane_ad_group_train04_val05_test06_001",
+      "ground_truth": {
+        "reference_paths": {
+          "6": "data/assets/asset_b5910fc2bace7c7db991"
+        },
+        "annotation_type": "semantic",
+        "source_file": "ground_truth/wtad_membrane_ad_group_train04_val05_test06_001.json",
+        "numeric_fields": [
+          {
+            "answer_path": "foreground_fraction_volume_6",
+            "source_path": "measurements.wtad_membrane_6.class_fractions.1",
+            "tolerance": {
+              "type": "relative",
+              "value": 0.05
+            }
+          }
+        ],
+        "gt_protocol": "Test volumes 6 labels are private. Scalar GT derived from the same labels."
+      },
+      "evaluation": {
+        "difficulty": "full_supervised_multi_volume_holdout",
+        "verification_method": "binary_volume_bundle",
+        "aggregation": "macro_average_over_query_volumes",
+        "metrics": [
+          "dice"
+        ],
+        "scientific_metrics": [
+          "foreground_fraction_volume_6"
+        ]
+      },
+      "science": {
+        "conclusion_support_level": "S1"
+      },
+      "input_metadata": {
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "voxel_size_nm_zyx": [
+          50,
+          6,
+          6
+        ],
+        "voxel_size_nm_zyx_by_volume": {
+          "6": [
+            50,
+            6,
+            6
+          ]
+        }
+      },
+      "prediction_stat_bindings": [
+        {
+          "answer_path": "foreground_fraction_volume_6",
+          "prediction_key": "6",
+          "metric": "foreground_fraction",
+          "voxel_size_nm_zyx": [
+            50,
+            6,
+            6
+          ],
+          "components": true
+        }
+      ],
+      "public_contract": {
+        "format": "prediction_bundle_with_numeric_analysis",
+        "predictions_field": "predictions",
+        "required_prediction_keys": [
+          "6"
+        ],
+        "required_shape": [
+          50,
+          1024,
+          1024
+        ],
+        "array_axes": [
+          "z",
+          "y",
+          "x"
+        ],
+        "value_semantics": "0=background; 1=foreground.",
+        "value_schema": {
+          "dtype_family": "integer",
+          "allowed_values": [
+            0,
+            1
+          ],
+          "background_value": 0
+        },
+        "answer_field_schema": {
+          "foreground_fraction_volume_6": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "unit": "dimensionless"
+          }
+        },
+        "required_answer_fields": [
+          "foreground_fraction_volume_6"
+        ],
+        "statistics_protocol": {
+          "version": "1.0.0",
+          "integer_consistency": "exact",
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "instance_order": "ascending_positive_prediction_instance_id",
+          "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
+          "implementation": "protocols/scientific_morphometry.py",
+          "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        }
+      },
+      "version": "1.0.0"
+    }
+  ]
+}

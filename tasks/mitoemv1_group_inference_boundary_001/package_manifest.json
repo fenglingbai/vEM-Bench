@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "task_id": "mitoemv1_group_inference_boundary_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/mitoemv1/raw.zarr/H_train/0",
+      "canonical_source": "data/assets/asset_d9e10fa0955c65340d8f",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/mitoemv1/raw.zarr/H_val/0",
+      "canonical_source": "data/assets/asset_9656175855596a89f08a",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/mitoemv1/raw.zarr/R_train/0",
+      "canonical_source": "data/assets/asset_0f51f8c29301e1a93170",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/mitoemv1/raw.zarr/R_val/0",
+      "canonical_source": "data/assets/asset_0a5bbf1ab6401aa23e76",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    }
+  ],
+  "task_card_sha256": "cae0a4a1db4379b44920ed96b1306d6b5bab86b853abc8afead4a99b63249dcc"
+}

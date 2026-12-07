@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "task_id": "syconn_volume0_ultrastructure_component_morphometry_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/syconn/raw.zarr/0/0",
+      "canonical_source": "data/assets/asset_d4a74b399dec832a4fe1",
+      "field_path": "input.query_volume.raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volume.raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/1/0",
+      "canonical_source": "data/assets/asset_c861c5555736280310a2",
+      "field_path": "input.labeled_training_volumes[0].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/17/0",
+      "canonical_source": "data/assets/asset_d7b2118d4f75c8f4971e",
+      "field_path": "input.labeled_training_volumes[6].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[6].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/18/0",
+      "canonical_source": "data/assets/asset_a19b52f03367256a682a",
+      "field_path": "input.labeled_training_volumes[7].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[7].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/19/0",
+      "canonical_source": "data/assets/asset_72fbd8f9a551a73c5a93",
+      "field_path": "input.labeled_training_volumes[8].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[8].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/2/0",
+      "canonical_source": "data/assets/asset_7cbe1d85a8647d2e90bb",
+      "field_path": "input.labeled_training_volumes[1].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/20/0",
+      "canonical_source": "data/assets/asset_f7c480a514a82d57c9fd",
+      "field_path": "input.labeled_training_volumes[9].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[9].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/21/0",
+      "canonical_source": "data/assets/asset_ba41cea9ed7c7e7c6c17",
+      "field_path": "input.labeled_training_volumes[10].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[10].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/22/0",
+      "canonical_source": "data/assets/asset_bad17b0c1a782df768d6",
+      "field_path": "input.labeled_training_volumes[11].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[11].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/25/0",
+      "canonical_source": "data/assets/asset_25d9e3f57fd5308bdc37",
+      "field_path": "input.labeled_training_volumes[12].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[12].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/28/0",
+      "canonical_source": "data/assets/asset_2dbcfe20f09aca5223e9",
+      "field_path": "input.validation_volumes[0].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/29/0",
+      "canonical_source": "data/assets/asset_4bf576561f6187286845",
+      "field_path": "input.validation_volumes[1].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/3/0",
+      "canonical_source": "data/assets/asset_234d752851fc59ec7d87",
+      "field_path": "input.labeled_training_volumes[2].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/4/0",
+      "canonical_source": "data/assets/asset_4e20fbf909c3c45911aa",
+      "field_path": "input.labeled_training_volumes[3].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[3].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/5/0",
+      "canonical_source": "data/assets/asset_cf5e74126db0015a1b35",
+      "field_path": "input.labeled_training_volumes[4].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[4].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/6/0",
+      "canonical_source": "data/assets/asset_b78cbfd4df1f9b84cdf4",
+      "field_path": "input.labeled_training_volumes[5].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[5].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/1/0",
+      "canonical_source": "data/assets/asset_f29e709b4001604456c0",
+      "field_path": "input.labeled_training_volumes[0].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/17/0",
+      "canonical_source": "data/assets/asset_11c5eafda4fada2257b3",
+      "field_path": "input.labeled_training_volumes[6].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[6].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/18/0",
+      "canonical_source": "data/assets/asset_028f9f2ab9c0fc985f14",
+      "field_path": "input.labeled_training_volumes[7].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[7].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/19/0",
+      "canonical_source": "data/assets/asset_09164368a5fcbfe6d038",
+      "field_path": "input.labeled_training_volumes[8].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[8].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/2/0",
+      "canonical_source": "data/assets/asset_36070decbb20ccc1678e",
+      "field_path": "input.labeled_training_volumes[1].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/20/0",
+      "canonical_source": "data/assets/asset_b2147a60f36a632f57dc",
+      "field_path": "input.labeled_training_volumes[9].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[9].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/21/0",
+      "canonical_source": "data/assets/asset_be3e5a8e8d32d26069b1",
+      "field_path": "input.labeled_training_volumes[10].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[10].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/22/0",
+      "canonical_source": "data/assets/asset_915608ee3191995194de",
+      "field_path": "input.labeled_training_volumes[11].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[11].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/25/0",
+      "canonical_source": "data/assets/asset_5529c69cf98a6e872552",
+      "field_path": "input.labeled_training_volumes[12].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[12].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/3/0",
+      "canonical_source": "data/assets/asset_ecd0c1f27c14e9d620f6",
+      "field_path": "input.labeled_training_volumes[2].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/4/0",
+      "canonical_source": "data/assets/asset_dc2c4d41e2094509abf6",
+      "field_path": "input.labeled_training_volumes[3].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[3].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/5/0",
+      "canonical_source": "data/assets/asset_0b643b0dd074629138a0",
+      "field_path": "input.labeled_training_volumes[4].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[4].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/6/0",
+      "canonical_source": "data/assets/asset_341bc826dd6ad3f5087d",
+      "field_path": "input.labeled_training_volumes[5].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[5].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/validation_labels.zarr/ultrastructure/28/0",
+      "canonical_source": "data/assets/asset_8e9ce305c3b1c453d2c5",
+      "field_path": "input.validation_volumes[0].annotation_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/validation_labels.zarr/ultrastructure/29/0",
+      "canonical_source": "data/assets/asset_52d059ab12d0b14ca390",
+      "field_path": "input.validation_volumes[1].annotation_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[1].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "978a5979ba80cc4033c9f401008eac7a7e30183841fee8a3811187ce28e742e7"
+}

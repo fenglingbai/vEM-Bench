@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "task_id": "hemibrain_lh_neuron_instance_segmentation_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/hemibrain/raw.zarr/lh-groundtruth-with-context-x7737-y20781-z12444/0",
+      "canonical_source": "data/assets/asset_85f9ff4ebe6712311529",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "b6137f9c25b841890088c01d07c84835f058f8b7412030d1f3d601b91b6268d0"
+}

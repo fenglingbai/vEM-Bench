@@ -1,0 +1,43 @@
+tasks:
+- task_id: hemibrain_eb_inner_neuron_instance_segmentation_001
+  category: segmentation
+  input:
+    query: Perform 3D neuron instance segmentation on the Hemibrain EB-inner ground-truth-with-context
+      volume and submit an instance label volume spatially aligned with the raw image.
+      Then count the reconstructed neurons.
+    volume: eb-inner-groundtruth-with-context-x20172-y2322-z14332
+    raw_path: data/hemibrain/raw.zarr/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0
+  submission:
+    format: zarr_instance_volume_with_scalar_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 776
+    - 776
+    - 776
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: Predictions cover the supplied full context volume; only the
+      private annotated ROI is scored.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    required_answer_fields:
+    - instance_count
+    answer_field_schema:
+      instance_count:
+        type: integer
+        description: Number of reconstructed neuron instances.
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

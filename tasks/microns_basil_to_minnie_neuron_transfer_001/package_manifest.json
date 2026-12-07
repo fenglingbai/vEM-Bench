@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "task_id": "microns_basil_to_minnie_neuron_transfer_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/microns_basil/raw.zarr/basil_vol001/0",
+      "canonical_source": "data/assets/asset_e10139a8d3f5dbfc98c9",
+      "field_path": "input.source_training_volumes[0].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/raw.zarr/basil_vol002/0",
+      "canonical_source": "data/assets/asset_34394cb4ed6e6a2f79c4",
+      "field_path": "input.source_training_volumes[1].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/raw.zarr/basil_vol003/0",
+      "canonical_source": "data/assets/asset_741d141224f336f17060",
+      "field_path": "input.source_training_volumes[2].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/raw.zarr/basil_vol004/0",
+      "canonical_source": "data/assets/asset_f3d908a3516a5be709df",
+      "field_path": "input.validation_volumes[0].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/training_labels.zarr/neuron/basil_vol001/0",
+      "canonical_source": "data/assets/asset_e4d295a086c88a7748e5",
+      "field_path": "input.source_training_volumes[0].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/training_labels.zarr/neuron/basil_vol002/0",
+      "canonical_source": "data/assets/asset_579964d1d5b1e9e7cafa",
+      "field_path": "input.source_training_volumes[1].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/training_labels.zarr/neuron/basil_vol003/0",
+      "canonical_source": "data/assets/asset_f4c78630fd0a21862c5f",
+      "field_path": "input.source_training_volumes[2].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_basil/training_labels.zarr/neuron/basil_vol004/0",
+      "canonical_source": "data/assets/asset_4086112dc6056fae08fa",
+      "field_path": "input.validation_volumes[0].annotation_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol001/0",
+      "canonical_source": "data/assets/asset_86c7ae99a4639c4e73fa",
+      "field_path": "input.test_volumes[0].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/microns_minnie/raw.zarr/minnie_vol002/0",
+      "canonical_source": "data/assets/asset_ecc72c0a3d669469db5e",
+      "field_path": "input.test_volumes[1].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[1].raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "983f1ba5ba078a66e269dbb4166f0cde8f8a65d5c4e1cf7d8091a9566d300ed7"
+}

@@ -1,0 +1,19 @@
+{
+  "classical_image_processing": {
+    "lucchi_axonem_intensity_histogram_comparison_001": {
+      "group1_mean": 140.48185582016453,
+      "group1_p01": 80.0,
+      "group1_p50": 142.0,
+      "group1_p99": 196.0,
+      "group1_std": 30.394869109764855,
+      "group2_mean": 142.88986724853515,
+      "group2_p01": 32.0,
+      "group2_p50": 150.0,
+      "group2_p99": 226.0,
+      "group2_std": 48.2233697688652,
+      "significant": true,
+      "ttest_pvalue": 0.0,
+      "ttest_statistic": -177.26071201143594
+    }
+  }
+}

@@ -1,0 +1,6025 @@
+{
+  "schema_version": "1.0",
+  "version": "1.0.0",
+  "arrays_bundled": false,
+  "assets": [
+    {
+      "asset_id": "asset_004132bc27b2b5820324",
+      "path": "data/assets/asset_004132bc27b2b5820324",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/human_z0_y0_y3584/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_010da937825d4b75061c",
+      "path": "data/assets/asset_010da937825d4b75061c",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol013/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "dd6d0e70231a56cec579a16a780dac5b1d672ed056c642dc46aa48757e742a6f",
+      "logical_bytes": 89653248
+    },
+    {
+      "asset_id": "asset_01890785f24e5d69cc0d",
+      "path": "data/assets/asset_01890785f24e5d69cc0d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/0/0",
+      "shape": [
+        476,
+        1106,
+        1106
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c0f3c0b11b90b9ddd63ae8de5d040664d27b0528b3f24bf2d45e0ee0dfe4a549",
+      "logical_bytes": 582260336
+    },
+    {
+      "asset_id": "asset_0193807c13a2324e905b",
+      "path": "data/assets/asset_0193807c13a2324e905b",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/raw.zarr/pb-groundtruth-with-context-x8472-y2892-z9372/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "006477731ee857a4854fa996ff84344f8176fbc7eb29d4bb76ba8b12c0a93ae8",
+      "logical_bytes": 467288576
+    },
+    {
+      "asset_id": "asset_028f9f2ab9c0fc985f14",
+      "path": "data/assets/asset_028f9f2ab9c0fc985f14",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/18/0",
+      "shape": [
+        100,
+        438,
+        422
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "86cdfd1f39662a3785b75af50b6beb7386336902818764aff9136b23fdc57dc6",
+      "logical_bytes": 18483600
+    },
+    {
+      "asset_id": "asset_0290cdc041ff2a8e5447",
+      "path": "data/assets/asset_0290cdc041ff2a8e5447",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "wtad",
+      "prepared_source_locator": "wtad/raw.zarr/2/0",
+      "shape": [
+        50,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        10,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "00bd121427a9ce548cabfe09ce939a22e7c905d5db5d0f837baf904ad01af4d6",
+      "logical_bytes": 52428800
+    },
+    {
+      "asset_id": "asset_0328bb82bd5f8e8b07a4",
+      "path": "data/assets/asset_0328bb82bd5f8e8b07a4",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/train_sample3_vol3/0",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ed281249dabd2fbab6426016da992aab1349a78c4bb1cc023b74e5f188dcc538",
+      "logical_bytes": 71991296
+    },
+    {
+      "asset_id": "asset_03c4d1df8dd04c1bffd8",
+      "path": "data/assets/asset_03c4d1df8dd04c1bffd8",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/raw.zarr/pb-groundtruth-with-context-x8472-y2372-z9372/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "006477731ee857a4854fa996ff84344f8176fbc7eb29d4bb76ba8b12c0a93ae8",
+      "logical_bytes": 467288576
+    },
+    {
+      "asset_id": "asset_05321c4c771064a4efee",
+      "path": "data/assets/asset_05321c4c771064a4efee",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol028/0",
+      "shape": [
+        72,
+        1536,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "6a927b1ef00df748b6efd86ad949ec0549c876eaf481b5d561149c222aef6e09",
+      "logical_bytes": 113246208
+    },
+    {
+      "asset_id": "asset_055e91b3045af260b24e",
+      "path": "data/assets/asset_055e91b3045af260b24e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol020/0",
+      "shape": [
+        68,
+        1025,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "aba6f3bdffbff2a87a9260ce52dce9187505ef3bcd291bf13dbc2290c672490d",
+      "logical_bytes": 53529600
+    },
+    {
+      "asset_id": "asset_065efc886bdce37df109",
+      "path": "data/assets/asset_065efc886bdce37df109",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/labels.zarr/axons/human_z950_y0_y3584/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_0879ff1163334920a896",
+      "path": "data/assets/asset_0879ff1163334920a896",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0128_0640_0704/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_09164368a5fcbfe6d038",
+      "path": "data/assets/asset_09164368a5fcbfe6d038",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/19/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_09d15e1be52d6123dc98",
+      "path": "data/assets/asset_09d15e1be52d6123dc98",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train04/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_0a47568e33e6e6634f0f",
+      "path": "data/assets/asset_0a47568e33e6e6634f0f",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_pinky",
+      "prepared_source_locator": "microns_pinky/labels.zarr/neuron/pinky_vol104/0",
+      "shape": [
+        58,
+        1388,
+        1112
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "734b3808171df7583d9b1a3ddc181f53a498a8cf18d2ad2cc8515b8f2bf2c799",
+      "logical_bytes": 179040896
+    },
+    {
+      "asset_id": "asset_0a5bbf1ab6401aa23e76",
+      "path": "data/assets/asset_0a5bbf1ab6401aa23e76",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv1",
+      "prepared_source_locator": "mitoemv1/raw.zarr/R_val/0",
+      "shape": [
+        100,
+        4096,
+        4096
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        1024,
+        1024
+      ],
+      "array_metadata_sha256": "23495fb2c67a3b6697b8a9afc296733a50c6238f6192432484e9a535a18400e6",
+      "logical_bytes": 1677721600
+    },
+    {
+      "asset_id": "asset_0b3c2225979d4dd47ce3",
+      "path": "data/assets/asset_0b3c2225979d4dd47ce3",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/labels.zarr/annotation_valid/fb-outer-groundtruth-with-context-x13542-y2462-z14332/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "006477731ee857a4854fa996ff84344f8176fbc7eb29d4bb76ba8b12c0a93ae8",
+      "logical_bytes": 467288576
+    },
+    {
+      "asset_id": "asset_0b643b0dd074629138a0",
+      "path": "data/assets/asset_0b643b0dd074629138a0",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/5/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_0f4f7cf655cf0ea55dc5",
+      "path": "data/assets/asset_0f4f7cf655cf0ea55dc5",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol011/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "dd6d0e70231a56cec579a16a780dac5b1d672ed056c642dc46aa48757e742a6f",
+      "logical_bytes": 89653248
+    },
+    {
+      "asset_id": "asset_0f51f8c29301e1a93170",
+      "path": "data/assets/asset_0f51f8c29301e1a93170",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv1",
+      "prepared_source_locator": "mitoemv1/raw.zarr/R_train/0",
+      "shape": [
+        400,
+        4096,
+        4096
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        1024,
+        1024
+      ],
+      "array_metadata_sha256": "96e50a7352dbf9f5da50480031efe6c3ff5fa5fdc15fc4f84f1bb5282f18d382",
+      "logical_bytes": 6710886400
+    },
+    {
+      "asset_id": "asset_10012d2b7f31777dd202",
+      "path": "data/assets/asset_10012d2b7f31777dd202",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0064_0576_0640/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_11878f16e5eeb99f5436",
+      "path": "data/assets/asset_11878f16e5eeb99f5436",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/mouse_z700_y0_y0/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_11ae6f3d8465908feba2",
+      "path": "data/assets/asset_11ae6f3d8465908feba2",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/labels.zarr/neurons/fb-inner-groundtruth-with-context-x17342-y4052-z14332/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "<u8",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "929051d54cd55414b955c53955f2beb0ea6f65a39990bd59f5df852cecce7737",
+      "logical_bytes": 3738308608
+    },
+    {
+      "asset_id": "asset_11c5eafda4fada2257b3",
+      "path": "data/assets/asset_11c5eafda4fada2257b3",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/17/0",
+      "shape": [
+        270,
+        376,
+        376
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "835fccd2e6dae6edc2ae81869cd50e3b96aba9c5c2c29f83ea5646c7ebba20c7",
+      "logical_bytes": 38171520
+    },
+    {
+      "asset_id": "asset_11d62573c44c23cdd15a",
+      "path": "data/assets/asset_11d62573c44c23cdd15a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/labels.zarr/mitochondria/pyra_train08/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "0cf626c45d603c1efe3dc831f37f90c850f844751c1623412b003269f6bdf16d",
+      "logical_bytes": 262144000
+    },
+    {
+      "asset_id": "asset_126790a54487673b338d",
+      "path": "data/assets/asset_126790a54487673b338d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "lucchi_robustness",
+      "prepared_source_locator": "lucchi_robustness/raw.zarr/test_intensity_shift_v1/0",
+      "shape": [
+        165,
+        768,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c12eb24f329ad22ea50b4268a1f4b25f8d4128eabb7d12c4eba27e280de1d957",
+      "logical_bytes": 129761280
+    },
+    {
+      "asset_id": "asset_143ba937065bfd1530fe",
+      "path": "data/assets/asset_143ba937065bfd1530fe",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/11/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_155735b66938d45f7f93",
+      "path": "data/assets/asset_155735b66938d45f7f93",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0192_0960_0832/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_15cfafb8ffecba296f0e",
+      "path": "data/assets/asset_15cfafb8ffecba296f0e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/test_sample1_vol0/0",
+      "shape": [
+        600,
+        600,
+        600
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "72813f944aa4e2ad0099d077404fd831d0c6746d868e92eef65a9f6d8f079bd6",
+      "logical_bytes": 216000000
+    },
+    {
+      "asset_id": "asset_162fbb723edbd5385863",
+      "path": "data/assets/asset_162fbb723edbd5385863",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/test_sample2_vol0/0",
+      "shape": [
+        400,
+        400,
+        400
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "9fc31917db36e549c90672f318d048bc6747504d482941e8cd3584e428a3267f",
+      "logical_bytes": 64000000
+    },
+    {
+      "asset_id": "asset_16a3a8b4421b620ba1cf",
+      "path": "data/assets/asset_16a3a8b4421b620ba1cf",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/human_z0_y0_y0/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_174f41f5cc9f9440a828",
+      "path": "data/assets/asset_174f41f5cc9f9440a828",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "fib25",
+      "prepared_source_locator": "fib25/raw.zarr/train_1/0",
+      "shape": [
+        250,
+        250,
+        250
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "391f2ead523b05b8a9c5c5eef6547c0fb22d7a4948ce2836cebbaa10a2a9788c",
+      "logical_bytes": 15625000
+    },
+    {
+      "asset_id": "asset_17a5f60469f8b682f9b0",
+      "path": "data/assets/asset_17a5f60469f8b682f9b0",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0064_0576_0640/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_17bba888bed7e9ea3ef2",
+      "path": "data/assets/asset_17bba888bed7e9ea3ef2",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol004/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "96c693437efec36f01f1614b9c83342cc135055aaa10309048ecab3126b599e0",
+      "logical_bytes": 44826624
+    },
+    {
+      "asset_id": "asset_1844c004dad9a0f91544",
+      "path": "data/assets/asset_1844c004dad9a0f91544",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/labels.zarr/pre_point_mask/train_sample3_vol3/0",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ed281249dabd2fbab6426016da992aab1349a78c4bb1cc023b74e5f188dcc538",
+      "logical_bytes": 71991296
+    },
+    {
+      "asset_id": "asset_1a18b4d8364b6db96102",
+      "path": "data/assets/asset_1a18b4d8364b6db96102",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/26/0",
+      "shape": [
+        152,
+        318,
+        570
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "05db930719cc7ce768fc7a81dee13e0a49494848c2cfe032e5c50f247006132d",
+      "logical_bytes": 27551520
+    },
+    {
+      "asset_id": "asset_1a78ad05ca09f051585e",
+      "path": "data/assets/asset_1a78ad05ca09f051585e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/annotations.zarr/pre_points_zyx_global/train_sample3_vol4",
+      "shape": [
+        261,
+        3
+      ],
+      "dtype": "<i8",
+      "chunks": [
+        261,
+        3
+      ],
+      "array_metadata_sha256": "953b75d04214c580fedc289754d9d430983e21ee5a1838011db5a769df8a790c",
+      "logical_bytes": 6264
+    },
+    {
+      "asset_id": "asset_1a8c34c05640f29cb850",
+      "path": "data/assets/asset_1a8c34c05640f29cb850",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/mouse_z0_y0_y3584/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_1aac8d62c2faddbb5432",
+      "path": "data/assets/asset_1aac8d62c2faddbb5432",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_pinky",
+      "prepared_source_locator": "microns_pinky/labels.zarr/neuron/pinky_vol102/0",
+      "shape": [
+        53,
+        1002,
+        868
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "8385fffaf20a0200e548b8a0e3380bca4219a9f0c52be08471b75b037cc54970",
+      "logical_bytes": 92192016
+    },
+    {
+      "asset_id": "asset_1bd2620d944efe098654",
+      "path": "data/assets/asset_1bd2620d944efe098654",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "wtad",
+      "prepared_source_locator": "wtad/raw.zarr/4/0",
+      "shape": [
+        50,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        10,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "00bd121427a9ce548cabfe09ce939a22e7c905d5db5d0f837baf904ad01af4d6",
+      "logical_bytes": 52428800
+    },
+    {
+      "asset_id": "asset_1f3a8e00f58c29a459d4",
+      "path": "data/assets/asset_1f3a8e00f58c29a459d4",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/mouse_z700_y0_y3584/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_1f979c90b8ae259c0f62",
+      "path": "data/assets/asset_1f979c90b8ae259c0f62",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train08/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_21fffdc7592305eeded0",
+      "path": "data/assets/asset_21fffdc7592305eeded0",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/labels.zarr/mitochondria/pyra_train11/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "0cf626c45d603c1efe3dc831f37f90c850f844751c1623412b003269f6bdf16d",
+      "logical_bytes": 262144000
+    },
+    {
+      "asset_id": "asset_234d752851fc59ec7d87",
+      "path": "data/assets/asset_234d752851fc59ec7d87",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/3/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_250ea33443044c70241d",
+      "path": "data/assets/asset_250ea33443044c70241d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/7/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_254befdff90f90a92554",
+      "path": "data/assets/asset_254befdff90f90a92554",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol005/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "dd6d0e70231a56cec579a16a780dac5b1d672ed056c642dc46aa48757e742a6f",
+      "logical_bytes": 89653248
+    },
+    {
+      "asset_id": "asset_25d9e3f57fd5308bdc37",
+      "path": "data/assets/asset_25d9e3f57fd5308bdc37",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/25/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_2749f4ef3372d7a6bf8d",
+      "path": "data/assets/asset_2749f4ef3372d7a6bf8d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "wtad",
+      "prepared_source_locator": "wtad/labels.zarr/membrane/5/0",
+      "shape": [
+        50,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        10,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "00bd121427a9ce548cabfe09ce939a22e7c905d5db5d0f837baf904ad01af4d6",
+      "logical_bytes": 52428800
+    },
+    {
+      "asset_id": "asset_29479c0aeea324e0378c",
+      "path": "data/assets/asset_29479c0aeea324e0378c",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/labels.zarr/axons/human_z0_y3584_y0/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_2993d21d92a705ceced2",
+      "path": "data/assets/asset_2993d21d92a705ceced2",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol003/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "96c693437efec36f01f1614b9c83342cc135055aaa10309048ecab3126b599e0",
+      "logical_bytes": 44826624
+    },
+    {
+      "asset_id": "asset_2dbcfe20f09aca5223e9",
+      "path": "data/assets/asset_2dbcfe20f09aca5223e9",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/28/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_2e18c22c0a1b71898a1b",
+      "path": "data/assets/asset_2e18c22c0a1b71898a1b",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/27/0",
+      "shape": [
+        194,
+        386,
+        290
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "8f78572923e9e2ac128825798ece3d26aee0477173d3393d7c7010c16f62cb04",
+      "logical_bytes": 21716360
+    },
+    {
+      "asset_id": "asset_2e829ddcaf2b1294df41",
+      "path": "data/assets/asset_2e829ddcaf2b1294df41",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0320_0448_0832/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_2efac3d43c387a6f690f",
+      "path": "data/assets/asset_2efac3d43c387a6f690f",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/16/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_30d010ea441af160936d",
+      "path": "data/assets/asset_30d010ea441af160936d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol013/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "96c693437efec36f01f1614b9c83342cc135055aaa10309048ecab3126b599e0",
+      "logical_bytes": 44826624
+    },
+    {
+      "asset_id": "asset_341bc826dd6ad3f5087d",
+      "path": "data/assets/asset_341bc826dd6ad3f5087d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/6/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_34394cb4ed6e6a2f79c4",
+      "path": "data/assets/asset_34394cb4ed6e6a2f79c4",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/raw.zarr/basil_vol002/0",
+      "shape": [
+        115,
+        2560,
+        2560
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "a74883dd094566778e72194b7f784883376cbbd52392d97b0ba46884ba2097d9",
+      "logical_bytes": 753664000
+    },
+    {
+      "asset_id": "asset_349e8b5b9b1170148cdb",
+      "path": "data/assets/asset_349e8b5b9b1170148cdb",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train10/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_35064f5bc579e1638d1e",
+      "path": "data/assets/asset_35064f5bc579e1638d1e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/labels.zarr/annotation_valid/pb-groundtruth-with-context-x8472-y2372-z9372/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "006477731ee857a4854fa996ff84344f8176fbc7eb29d4bb76ba8b12c0a93ae8",
+      "logical_bytes": 467288576
+    },
+    {
+      "asset_id": "asset_35ade4ab7fb8d27da9f6",
+      "path": "data/assets/asset_35ade4ab7fb8d27da9f6",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0128_0448_0768/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_36070decbb20ccc1678e",
+      "path": "data/assets/asset_36070decbb20ccc1678e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/2/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_374b75d2ec922158fd09",
+      "path": "data/assets/asset_374b75d2ec922158fd09",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train11/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_397878456f67a8548961",
+      "path": "data/assets/asset_397878456f67a8548961",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "fib25",
+      "prepared_source_locator": "fib25/raw.zarr/train_2/0",
+      "shape": [
+        250,
+        250,
+        250
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "391f2ead523b05b8a9c5c5eef6547c0fb22d7a4948ce2836cebbaa10a2a9788c",
+      "logical_bytes": 15625000
+    },
+    {
+      "asset_id": "asset_3f7954dbe4df55b8f4c7",
+      "path": "data/assets/asset_3f7954dbe4df55b8f4c7",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_pinky",
+      "prepared_source_locator": "microns_pinky/raw.zarr/pinky_vol501/0",
+      "shape": [
+        144,
+        1536,
+        1536
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "7b9ea8e7bc1c40ece2e73a10174897c9dc5b2c42920578486583ef63f8943916",
+      "logical_bytes": 339738624
+    },
+    {
+      "asset_id": "asset_4052e4fb923c559e89c8",
+      "path": "data/assets/asset_4052e4fb923c559e89c8",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol005/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "96c693437efec36f01f1614b9c83342cc135055aaa10309048ecab3126b599e0",
+      "logical_bytes": 44826624
+    },
+    {
+      "asset_id": "asset_4086112dc6056fae08fa",
+      "path": "data/assets/asset_4086112dc6056fae08fa",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/labels.zarr/neuron/basil_vol004/0",
+      "shape": [
+        105,
+        1536,
+        1536
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "4c8fd51bcc05cc321457a7d59bdee689f8e1368a77d3c03aa5d6a75180e4c22d",
+      "logical_bytes": 495452160
+    },
+    {
+      "asset_id": "asset_4274914ccf88417baf14",
+      "path": "data/assets/asset_4274914ccf88417baf14",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_pinky",
+      "prepared_source_locator": "microns_pinky/labels.zarr/neuron/pinky_vol101/0",
+      "shape": [
+        48,
+        1462,
+        1170
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "a723a4e4cd30590412ffc7ae19744f3a58161220c0df004c813dae89f9e94d44",
+      "logical_bytes": 164211840
+    },
+    {
+      "asset_id": "asset_430308b479a752a84e16",
+      "path": "data/assets/asset_430308b479a752a84e16",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/mouse_z700_y3584_y3584/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_4358d75a4e3abab3aaed",
+      "path": "data/assets/asset_4358d75a4e3abab3aaed",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/labels.zarr/pre_point_mask/train_sample3_vol1/0",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ed281249dabd2fbab6426016da992aab1349a78c4bb1cc023b74e5f188dcc538",
+      "logical_bytes": 71991296
+    },
+    {
+      "asset_id": "asset_43c027d96b6c26b376f3",
+      "path": "data/assets/asset_43c027d96b6c26b376f3",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/annotations.zarr/pre_points_zyx_global/train_sample3_vol3",
+      "shape": [
+        47,
+        3
+      ],
+      "dtype": "<i8",
+      "chunks": [
+        47,
+        3
+      ],
+      "array_metadata_sha256": "eaa8c356108d2b5c3a95fdb9e627f1045a2287024e30b2235f70894610b4bd79",
+      "logical_bytes": 1128
+    },
+    {
+      "asset_id": "asset_44629c54ead14381e3a1",
+      "path": "data/assets/asset_44629c54ead14381e3a1",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "fib25",
+      "prepared_source_locator": "fib25/labels.zarr/neurons/train_2/0",
+      "shape": [
+        250,
+        250,
+        250
+      ],
+      "dtype": "<u4",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "04d9b5f59d76a5e0095cf39b988f664f8a942c05d8c68c5b0d4d14d8db5186c3",
+      "logical_bytes": 62500000
+    },
+    {
+      "asset_id": "asset_46015fcb006ee73de317",
+      "path": "data/assets/asset_46015fcb006ee73de317",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0000_0576_0768/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_4689f80616ba2e8a7d54",
+      "path": "data/assets/asset_4689f80616ba2e8a7d54",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/labels.zarr/neurons/fb-outer-groundtruth-with-context-x13542-y2462-z14332/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "<u8",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "929051d54cd55414b955c53955f2beb0ea6f65a39990bd59f5df852cecce7737",
+      "logical_bytes": 3738308608
+    },
+    {
+      "asset_id": "asset_476e1344f29943f69f75",
+      "path": "data/assets/asset_476e1344f29943f69f75",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol008/0",
+      "shape": [
+        38,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "a9cacb49b2919c3ba874e71cc5fae3201075fc0e4c3bd21f998bd3569204f69e",
+      "logical_bytes": 22413312
+    },
+    {
+      "asset_id": "asset_47abfd5dbad8022ac75d",
+      "path": "data/assets/asset_47abfd5dbad8022ac75d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/labels.zarr/neurons/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "<u8",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "929051d54cd55414b955c53955f2beb0ea6f65a39990bd59f5df852cecce7737",
+      "logical_bytes": 3738308608
+    },
+    {
+      "asset_id": "asset_487ed1fe31f22d05ee75",
+      "path": "data/assets/asset_487ed1fe31f22d05ee75",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol010/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "96c693437efec36f01f1614b9c83342cc135055aaa10309048ecab3126b599e0",
+      "logical_bytes": 44826624
+    },
+    {
+      "asset_id": "asset_4a805f77befe9158263b",
+      "path": "data/assets/asset_4a805f77befe9158263b",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/test_sample1_vol1/0",
+      "shape": [
+        600,
+        600,
+        600
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "72813f944aa4e2ad0099d077404fd831d0c6746d868e92eef65a9f6d8f079bd6",
+      "logical_bytes": 216000000
+    },
+    {
+      "asset_id": "asset_4ae7fd6463024f4c0139",
+      "path": "data/assets/asset_4ae7fd6463024f4c0139",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "wtad",
+      "prepared_source_locator": "wtad/labels.zarr/membrane/4/0",
+      "shape": [
+        50,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        10,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "00bd121427a9ce548cabfe09ce939a22e7c905d5db5d0f837baf904ad01af4d6",
+      "logical_bytes": 52428800
+    },
+    {
+      "asset_id": "asset_4b8055fc54b1189d5b88",
+      "path": "data/assets/asset_4b8055fc54b1189d5b88",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/labels.zarr/pre_point_mask/train_sample3_vol2/0",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ed281249dabd2fbab6426016da992aab1349a78c4bb1cc023b74e5f188dcc538",
+      "logical_bytes": 71991296
+    },
+    {
+      "asset_id": "asset_4ba80ea439e783e641b4",
+      "path": "data/assets/asset_4ba80ea439e783e641b4",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/labels.zarr/axons/human_z0_y0_y0/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_4bf576561f6187286845",
+      "path": "data/assets/asset_4bf576561f6187286845",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/29/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_4cc0804e36827035552b",
+      "path": "data/assets/asset_4cc0804e36827035552b",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "wtad",
+      "prepared_source_locator": "wtad/raw.zarr/1/0",
+      "shape": [
+        50,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        10,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "00bd121427a9ce548cabfe09ce939a22e7c905d5db5d0f837baf904ad01af4d6",
+      "logical_bytes": 52428800
+    },
+    {
+      "asset_id": "asset_4cf39c1f53f47beb56bd",
+      "path": "data/assets/asset_4cf39c1f53f47beb56bd",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/mouse_z0_y3584_y3584/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_4d7c3401f9d06fbae757",
+      "path": "data/assets/asset_4d7c3401f9d06fbae757",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/labels.zarr/pre_point_mask/train_sample3_vol0/0",
+      "shape": [
+        400,
+        410,
+        400
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "e8ff3eded9d015b6f5d118cf98efadf20b9e05f7045a7a70baf67cabeda7f6ab",
+      "logical_bytes": 65600000
+    },
+    {
+      "asset_id": "asset_4e20fbf909c3c45911aa",
+      "path": "data/assets/asset_4e20fbf909c3c45911aa",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/4/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_4ebcfd2a06a4408a127b",
+      "path": "data/assets/asset_4ebcfd2a06a4408a127b",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/mouse_z350_y1792_y1792/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_4f59bd80edadb6d88b8a",
+      "path": "data/assets/asset_4f59bd80edadb6d88b8a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/raw.zarr/fb-inner-groundtruth-with-context-x17342-y4052-z14332/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "006477731ee857a4854fa996ff84344f8176fbc7eb29d4bb76ba8b12c0a93ae8",
+      "logical_bytes": 467288576
+    },
+    {
+      "asset_id": "asset_4f76739c40ec7eea07f5",
+      "path": "data/assets/asset_4f76739c40ec7eea07f5",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0000_0640_0832/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_5071295688ab6547f0ba",
+      "path": "data/assets/asset_5071295688ab6547f0ba",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train12/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_51a593b74e9fbfcf1540",
+      "path": "data/assets/asset_51a593b74e9fbfcf1540",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol018/0",
+      "shape": [
+        96,
+        769,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "67ec968ca8d7ff69d515da081e208d2ff12c3ab94d10dc96ce70c2a46674681d",
+      "logical_bytes": 56696832
+    },
+    {
+      "asset_id": "asset_51fb7fcbee070ab15f3b",
+      "path": "data/assets/asset_51fb7fcbee070ab15f3b",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/labels.zarr/mitochondria/pyra_train01/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "0cf626c45d603c1efe3dc831f37f90c850f844751c1623412b003269f6bdf16d",
+      "logical_bytes": 262144000
+    },
+    {
+      "asset_id": "asset_52d059ab12d0b14ca390",
+      "path": "data/assets/asset_52d059ab12d0b14ca390",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/29/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_53a16708872ab7f2e807",
+      "path": "data/assets/asset_53a16708872ab7f2e807",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/labels.zarr/mitochondria/pyra_train13/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "0cf626c45d603c1efe3dc831f37f90c850f844751c1623412b003269f6bdf16d",
+      "logical_bytes": 262144000
+    },
+    {
+      "asset_id": "asset_5529c69cf98a6e872552",
+      "path": "data/assets/asset_5529c69cf98a6e872552",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/25/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_579964d1d5b1e9e7cafa",
+      "path": "data/assets/asset_579964d1d5b1e9e7cafa",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/labels.zarr/neuron/basil_vol002/0",
+      "shape": [
+        115,
+        2560,
+        2560
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "0aa9a32c9aaf28afa052a2e7f6c23a50985ca8119e3768e7614d48b1ac390689",
+      "logical_bytes": 1507328000
+    },
+    {
+      "asset_id": "asset_586f3c01cf4211eebd82",
+      "path": "data/assets/asset_586f3c01cf4211eebd82",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/labels.zarr/annotation_valid/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "006477731ee857a4854fa996ff84344f8176fbc7eb29d4bb76ba8b12c0a93ae8",
+      "logical_bytes": 467288576
+    },
+    {
+      "asset_id": "asset_59cfe9c5accdf049ad08",
+      "path": "data/assets/asset_59cfe9c5accdf049ad08",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0064_0960_0896/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_5a1087e03446e9738a26",
+      "path": "data/assets/asset_5a1087e03446e9738a26",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0320_0640_0896/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_5b79309ae32cef1e71a5",
+      "path": "data/assets/asset_5b79309ae32cef1e71a5",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "ac3ac4_kasthuri",
+      "prepared_source_locator": "ac3ac4_kasthuri/raw.zarr/ac3_full/0",
+      "shape": [
+        256,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "f698cdff5be4de53111c7e53201e2ccc57c787d65bc04da29b679425b53ce8aa",
+      "logical_bytes": 268435456
+    },
+    {
+      "asset_id": "asset_5ba19b20ce1a3e688190",
+      "path": "data/assets/asset_5ba19b20ce1a3e688190",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol014/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "dd6d0e70231a56cec579a16a780dac5b1d672ed056c642dc46aa48757e742a6f",
+      "logical_bytes": 89653248
+    },
+    {
+      "asset_id": "asset_5be0fd066370573ad85a",
+      "path": "data/assets/asset_5be0fd066370573ad85a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/raw.zarr/basil_vol008/0",
+      "shape": [
+        48,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "6621bcbeb475e33c594673add01f06695127c51c0265284f33a7c224d9a6ddfa",
+      "logical_bytes": 50331648
+    },
+    {
+      "asset_id": "asset_5d2e5fd157513ac14b26",
+      "path": "data/assets/asset_5d2e5fd157513ac14b26",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/labels.zarr/annotation_valid/fb-inner-groundtruth-with-context-x17342-y4052-z14332/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "006477731ee857a4854fa996ff84344f8176fbc7eb29d4bb76ba8b12c0a93ae8",
+      "logical_bytes": 467288576
+    },
+    {
+      "asset_id": "asset_5dff16e5b83f15926c1a",
+      "path": "data/assets/asset_5dff16e5b83f15926c1a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol018/0",
+      "shape": [
+        96,
+        769,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "c17a00f569bd296d908839b86c143413d269cd1aa28a9aa1e0bbf1c6b108c76d",
+      "logical_bytes": 113393664
+    },
+    {
+      "asset_id": "asset_5e168c316487fdc36158",
+      "path": "data/assets/asset_5e168c316487fdc36158",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol015/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "dd6d0e70231a56cec579a16a780dac5b1d672ed056c642dc46aa48757e742a6f",
+      "logical_bytes": 89653248
+    },
+    {
+      "asset_id": "asset_5e978ba8cb02c38cb60d",
+      "path": "data/assets/asset_5e978ba8cb02c38cb60d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0256_0640_1088/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_5f029d3545de6eed388a",
+      "path": "data/assets/asset_5f029d3545de6eed388a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "wtad",
+      "prepared_source_locator": "wtad/raw.zarr/5/0",
+      "shape": [
+        50,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        10,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "00bd121427a9ce548cabfe09ce939a22e7c905d5db5d0f837baf904ad01af4d6",
+      "logical_bytes": 52428800
+    },
+    {
+      "asset_id": "asset_5fbba601cc5e5f4ed851",
+      "path": "data/assets/asset_5fbba601cc5e5f4ed851",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/labels.zarr/axons/human_z950_y0_y0/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_6360ac3132b78a06f32f",
+      "path": "data/assets/asset_6360ac3132b78a06f32f",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/12/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_6383af1909a6961a98d5",
+      "path": "data/assets/asset_6383af1909a6961a98d5",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol001/0",
+      "shape": [
+        76,
+        768,
+        769
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "dc0cd7c6e96c5685a658ea41bfdcf3b8ea03473a275963961afac67e0cd1e8aa",
+      "logical_bytes": 89769984
+    },
+    {
+      "asset_id": "asset_63e4e3abccc2d30d4c6a",
+      "path": "data/assets/asset_63e4e3abccc2d30d4c6a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/train_sample3_vol0/0",
+      "shape": [
+        400,
+        410,
+        400
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "e8ff3eded9d015b6f5d118cf98efadf20b9e05f7045a7a70baf67cabeda7f6ab",
+      "logical_bytes": 65600000
+    },
+    {
+      "asset_id": "asset_646145cb2b45a81c143b",
+      "path": "data/assets/asset_646145cb2b45a81c143b",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0000_0640_0832/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_6480832c0c4e6d518d70",
+      "path": "data/assets/asset_6480832c0c4e6d518d70",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/raw.zarr/basil_vol011/0",
+      "shape": [
+        56,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "0b2800f28a446f5e28815ff8d8c0c11b6a33241d9608428fcf848d4384b09b04",
+      "logical_bytes": 33030144
+    },
+    {
+      "asset_id": "asset_64e53f432250444e0f32",
+      "path": "data/assets/asset_64e53f432250444e0f32",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/labels.zarr/mitochondria/pyra_train04/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "0cf626c45d603c1efe3dc831f37f90c850f844751c1623412b003269f6bdf16d",
+      "logical_bytes": 262144000
+    },
+    {
+      "asset_id": "asset_661a10e983c9760620a3",
+      "path": "data/assets/asset_661a10e983c9760620a3",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "wtad",
+      "prepared_source_locator": "wtad/raw.zarr/3/0",
+      "shape": [
+        50,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        10,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "00bd121427a9ce548cabfe09ce939a22e7c905d5db5d0f837baf904ad01af4d6",
+      "logical_bytes": 52428800
+    },
+    {
+      "asset_id": "asset_6d4797070e14d5db9433",
+      "path": "data/assets/asset_6d4797070e14d5db9433",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol010/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "dd6d0e70231a56cec579a16a780dac5b1d672ed056c642dc46aa48757e742a6f",
+      "logical_bytes": 89653248
+    },
+    {
+      "asset_id": "asset_6e4f6822b29b2b00256b",
+      "path": "data/assets/asset_6e4f6822b29b2b00256b",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "ac3ac4_kasthuri",
+      "prepared_source_locator": "ac3ac4_kasthuri/labels.zarr/synapses_rgb_packed/ac4/0",
+      "shape": [
+        100,
+        1024,
+        1024
+      ],
+      "dtype": "<u4",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c3faf9e8e017d73bda3f948d85ff527bd8125294c92cde87fc7dc60fa71992a7",
+      "logical_bytes": 419430400
+    },
+    {
+      "asset_id": "asset_6e8571691b151fab1608",
+      "path": "data/assets/asset_6e8571691b151fab1608",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train14/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_6ec76cc9fac4dbd8a77e",
+      "path": "data/assets/asset_6ec76cc9fac4dbd8a77e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/test_sample2_vol2/0",
+      "shape": [
+        600,
+        600,
+        600
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "72813f944aa4e2ad0099d077404fd831d0c6746d868e92eef65a9f6d8f079bd6",
+      "logical_bytes": 216000000
+    },
+    {
+      "asset_id": "asset_709353d7ca5870880179",
+      "path": "data/assets/asset_709353d7ca5870880179",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/raw.zarr/fb-outer-groundtruth-with-context-x13542-y2462-z14332/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "006477731ee857a4854fa996ff84344f8176fbc7eb29d4bb76ba8b12c0a93ae8",
+      "logical_bytes": 467288576
+    },
+    {
+      "asset_id": "asset_711fbf04be2cef6797b4",
+      "path": "data/assets/asset_711fbf04be2cef6797b4",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0064_0704_0832/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_713b471dbf3f387e5bc6",
+      "path": "data/assets/asset_713b471dbf3f387e5bc6",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0064_0960_0896/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_72fbd8f9a551a73c5a93",
+      "path": "data/assets/asset_72fbd8f9a551a73c5a93",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/19/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_741d141224f336f17060",
+      "path": "data/assets/asset_741d141224f336f17060",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/raw.zarr/basil_vol003/0",
+      "shape": [
+        96,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "7d5436b5ded95e61a670b68540752aa2feced5a517dd8881c5abf8194a2834c4",
+      "logical_bytes": 100663296
+    },
+    {
+      "asset_id": "asset_760e32df334eafd2c52a",
+      "path": "data/assets/asset_760e32df334eafd2c52a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/raw.zarr/basil_vol005/0",
+      "shape": [
+        67,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "88eab2ed3c734cff3a4f2cf9bdb2f1c0f3a70dfa9bab92b8d4e2c9ff54b523c6",
+      "logical_bytes": 70254592
+    },
+    {
+      "asset_id": "asset_773983300b18d21a24f4",
+      "path": "data/assets/asset_773983300b18d21a24f4",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "lucchi",
+      "prepared_source_locator": "lucchi/raw.zarr/test/0",
+      "shape": [
+        165,
+        768,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c12eb24f329ad22ea50b4268a1f4b25f8d4128eabb7d12c4eba27e280de1d957",
+      "logical_bytes": 129761280
+    },
+    {
+      "asset_id": "asset_77ed9946e7c70096b201",
+      "path": "data/assets/asset_77ed9946e7c70096b201",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_pinky",
+      "prepared_source_locator": "microns_pinky/raw.zarr/pinky_vol201/0",
+      "shape": [
+        256,
+        2048,
+        2048
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "2a0c2de58da155932413d445ce864c5c18ea3f755b26521ed686a9c8a10448bb",
+      "logical_bytes": 1073741824
+    },
+    {
+      "asset_id": "asset_79405873381c124058c7",
+      "path": "data/assets/asset_79405873381c124058c7",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/human_z950_y3584_y3584/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_7b0bb76b1ff5993982d2",
+      "path": "data/assets/asset_7b0bb76b1ff5993982d2",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train02/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_7b5bbc1a6a0a398fd82a",
+      "path": "data/assets/asset_7b5bbc1a6a0a398fd82a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/train_sample3_vol4/0",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ed281249dabd2fbab6426016da992aab1349a78c4bb1cc023b74e5f188dcc538",
+      "logical_bytes": 71991296
+    },
+    {
+      "asset_id": "asset_7cbe1d85a8647d2e90bb",
+      "path": "data/assets/asset_7cbe1d85a8647d2e90bb",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/2/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_7dfa886a8331d29d7fe0",
+      "path": "data/assets/asset_7dfa886a8331d29d7fe0",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0128_0384_0768/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_7e427ef7e80eac64c677",
+      "path": "data/assets/asset_7e427ef7e80eac64c677",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/labels.zarr/annotation_valid/eb-outer-groundtruth-with-context-x20532-y3512-z14332/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "006477731ee857a4854fa996ff84344f8176fbc7eb29d4bb76ba8b12c0a93ae8",
+      "logical_bytes": 467288576
+    },
+    {
+      "asset_id": "asset_7ea9684cd894269396d8",
+      "path": "data/assets/asset_7ea9684cd894269396d8",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/test_sample1_vol2/0",
+      "shape": [
+        600,
+        600,
+        600
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "72813f944aa4e2ad0099d077404fd831d0c6746d868e92eef65a9f6d8f079bd6",
+      "logical_bytes": 216000000
+    },
+    {
+      "asset_id": "asset_802fce5f80310467ffdb",
+      "path": "data/assets/asset_802fce5f80310467ffdb",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_pinky",
+      "prepared_source_locator": "microns_pinky/labels.zarr/neuron/pinky_vol201/0",
+      "shape": [
+        256,
+        2048,
+        2048
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "941015c844af8e8334cd9e89e384a4c4dccb45209fcf4263574bb861063f71e0",
+      "logical_bytes": 2147483648
+    },
+    {
+      "asset_id": "asset_815f8d938c74d28a4487",
+      "path": "data/assets/asset_815f8d938c74d28a4487",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol026/0",
+      "shape": [
+        72,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "7b64278dadef073b9a668272e390ffd252dd95416e56629428bc80d5ae87c3e0",
+      "logical_bytes": 75497472
+    },
+    {
+      "asset_id": "asset_81bfaf17bbc6dece5a1a",
+      "path": "data/assets/asset_81bfaf17bbc6dece5a1a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0128_0448_0768/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_82e8585926802cca1990",
+      "path": "data/assets/asset_82e8585926802cca1990",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "lucchi",
+      "prepared_source_locator": "lucchi/labels.zarr/mitochondria/train/0",
+      "shape": [
+        165,
+        768,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c12eb24f329ad22ea50b4268a1f4b25f8d4128eabb7d12c4eba27e280de1d957",
+      "logical_bytes": 129761280
+    },
+    {
+      "asset_id": "asset_837dacf2c4328727ca9d",
+      "path": "data/assets/asset_837dacf2c4328727ca9d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_pinky",
+      "prepared_source_locator": "microns_pinky/raw.zarr/pinky_vol103/0",
+      "shape": [
+        48,
+        912,
+        862
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "70d7b62aebb4840d4c83c7efc0a3cd2ad7c93bf84e95fd95028cad3c2821bb05",
+      "logical_bytes": 37734912
+    },
+    {
+      "asset_id": "asset_838541152624e30cde81",
+      "path": "data/assets/asset_838541152624e30cde81",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0256_0384_0832/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_83a56b6141048b48647f",
+      "path": "data/assets/asset_83a56b6141048b48647f",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "wtad",
+      "prepared_source_locator": "wtad/raw.zarr/6/0",
+      "shape": [
+        50,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        10,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "00bd121427a9ce548cabfe09ce939a22e7c905d5db5d0f837baf904ad01af4d6",
+      "logical_bytes": 52428800
+    },
+    {
+      "asset_id": "asset_83fe2130ca3f6e8a61b0",
+      "path": "data/assets/asset_83fe2130ca3f6e8a61b0",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol004/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "dd6d0e70231a56cec579a16a780dac5b1d672ed056c642dc46aa48757e742a6f",
+      "logical_bytes": 89653248
+    },
+    {
+      "asset_id": "asset_84d9a73c0dd502f29bad",
+      "path": "data/assets/asset_84d9a73c0dd502f29bad",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/raw.zarr/eb-outer-groundtruth-with-context-x20532-y3512-z14332/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "006477731ee857a4854fa996ff84344f8176fbc7eb29d4bb76ba8b12c0a93ae8",
+      "logical_bytes": 467288576
+    },
+    {
+      "asset_id": "asset_85f9ff4ebe6712311529",
+      "path": "data/assets/asset_85f9ff4ebe6712311529",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/raw.zarr/lh-groundtruth-with-context-x7737-y20781-z12444/0",
+      "shape": [
+        512,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "240877ae5d533cc922754f98108079914cde8dc24bb9f80d82c1e3ae18b6c1e9",
+      "logical_bytes": 134217728
+    },
+    {
+      "asset_id": "asset_86af67190c7045f9d417",
+      "path": "data/assets/asset_86af67190c7045f9d417",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0064_0448_0960/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_86c7ae99a4639c4e73fa",
+      "path": "data/assets/asset_86c7ae99a4639c4e73fa",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol001/0",
+      "shape": [
+        76,
+        768,
+        769
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "3f9c86f3344230705f02d4f61854285a1a84e3d7ed3ffaba29bd4975e1cfd7b4",
+      "logical_bytes": 44884992
+    },
+    {
+      "asset_id": "asset_87695877341b5ae2223f",
+      "path": "data/assets/asset_87695877341b5ae2223f",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol019/0",
+      "shape": [
+        68,
+        1024,
+        1025
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "30a31b099226932688c5f6b18212c5a053c65f8076666e23b081eeb9b1f7b8c6",
+      "logical_bytes": 71372800
+    },
+    {
+      "asset_id": "asset_882814dec3c07bb5fab8",
+      "path": "data/assets/asset_882814dec3c07bb5fab8",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/13/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_899c53e811b124d97e74",
+      "path": "data/assets/asset_899c53e811b124d97e74",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/test_sample3_vol0/0",
+      "shape": [
+        400,
+        400,
+        400
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "9fc31917db36e549c90672f318d048bc6747504d482941e8cd3584e428a3267f",
+      "logical_bytes": 64000000
+    },
+    {
+      "asset_id": "asset_8e9ce305c3b1c453d2c5",
+      "path": "data/assets/asset_8e9ce305c3b1c453d2c5",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/28/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_8f817af1aa1a6d7ffa00",
+      "path": "data/assets/asset_8f817af1aa1a6d7ffa00",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0064_0384_0832/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_8feb61cb81d3563a1f37",
+      "path": "data/assets/asset_8feb61cb81d3563a1f37",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/labels.zarr/axons/human_z0_y3584_y3584/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_915608ee3191995194de",
+      "path": "data/assets/asset_915608ee3191995194de",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/22/0",
+      "shape": [
+        228,
+        276,
+        282
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "6d96b438090ca12c05be0e15e90f1da1602b5c011a61c8d631727ff59a875da3",
+      "logical_bytes": 17745696
+    },
+    {
+      "asset_id": "asset_91968b588ab80d8454d5",
+      "path": "data/assets/asset_91968b588ab80d8454d5",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0256_0896_0768/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_92c0e8f4895cf2f9e28d",
+      "path": "data/assets/asset_92c0e8f4895cf2f9e28d",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/human_z950_y0_y0/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_95614e5a1fd69bb02fc7",
+      "path": "data/assets/asset_95614e5a1fd69bb02fc7",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol020/0",
+      "shape": [
+        68,
+        1025,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "019eb50a86948c6a809e24a14ccdc6a79748f46122f48a9ea3dc4f2bcdfa3415",
+      "logical_bytes": 107059200
+    },
+    {
+      "asset_id": "asset_9656175855596a89f08a",
+      "path": "data/assets/asset_9656175855596a89f08a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv1",
+      "prepared_source_locator": "mitoemv1/raw.zarr/H_val/0",
+      "shape": [
+        100,
+        4096,
+        4096
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        1024,
+        1024
+      ],
+      "array_metadata_sha256": "23495fb2c67a3b6697b8a9afc296733a50c6238f6192432484e9a535a18400e6",
+      "logical_bytes": 1677721600
+    },
+    {
+      "asset_id": "asset_9bb8d623343acdf67e17",
+      "path": "data/assets/asset_9bb8d623343acdf67e17",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0064_0384_0832/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_9c0422a9606179f3131c",
+      "path": "data/assets/asset_9c0422a9606179f3131c",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/24/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_9c1670cbcbac9e29c94b",
+      "path": "data/assets/asset_9c1670cbcbac9e29c94b",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train03/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_9c22aec31db1f569527e",
+      "path": "data/assets/asset_9c22aec31db1f569527e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "ac3ac4_kasthuri",
+      "prepared_source_locator": "ac3ac4_kasthuri/labels.zarr/synapses_rgb_packed/ac3_full/0",
+      "shape": [
+        256,
+        1024,
+        1024
+      ],
+      "dtype": "<u4",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "f34c2e1bbba009d4706f0d2372c3aaaf8650608c0bef5756f063b4d186b0c5b2",
+      "logical_bytes": 1073741824
+    },
+    {
+      "asset_id": "asset_9fe5a12ad724210f18d2",
+      "path": "data/assets/asset_9fe5a12ad724210f18d2",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0192_0960_0832/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_9ff9a89da03c90c22ae4",
+      "path": "data/assets/asset_9ff9a89da03c90c22ae4",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol009/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "96c693437efec36f01f1614b9c83342cc135055aaa10309048ecab3126b599e0",
+      "logical_bytes": 44826624
+    },
+    {
+      "asset_id": "asset_a19b52f03367256a682a",
+      "path": "data/assets/asset_a19b52f03367256a682a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/18/0",
+      "shape": [
+        100,
+        438,
+        422
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "86cdfd1f39662a3785b75af50b6beb7386336902818764aff9136b23fdc57dc6",
+      "logical_bytes": 18483600
+    },
+    {
+      "asset_id": "asset_a363113553de04b14f2e",
+      "path": "data/assets/asset_a363113553de04b14f2e",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/mouse_z0_y0_y0/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_a3d0c8cb6f91e5196388",
+      "path": "data/assets/asset_a3d0c8cb6f91e5196388",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol027/0",
+      "shape": [
+        72,
+        769,
+        769
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "4d7dda407a1c4f14448c79b7450b46a1a6003fd712b63c1545141637a47d3ec9",
+      "logical_bytes": 42577992
+    },
+    {
+      "asset_id": "asset_a56c5e0bf9b513dc2ccd",
+      "path": "data/assets/asset_a56c5e0bf9b513dc2ccd",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol014/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "96c693437efec36f01f1614b9c83342cc135055aaa10309048ecab3126b599e0",
+      "logical_bytes": 44826624
+    },
+    {
+      "asset_id": "asset_a6217ef14940aef7c25c",
+      "path": "data/assets/asset_a6217ef14940aef7c25c",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/labels.zarr/axons/human_z950_y3584_y0/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_a75427f0152adbbf2d05",
+      "path": "data/assets/asset_a75427f0152adbbf2d05",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/human_z950_y0_y3584/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_a82346227b7237a49ba2",
+      "path": "data/assets/asset_a82346227b7237a49ba2",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train13/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_a86b1f04ae0ab4af6a7f",
+      "path": "data/assets/asset_a86b1f04ae0ab4af6a7f",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/labels.zarr/neuron/basil_vol005/0",
+      "shape": [
+        67,
+        1024,
+        1024
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "6450e6077be16b0336586cff7b6c04bee83b54b0b6f280b272481b8e79007735",
+      "logical_bytes": 140509184
+    },
+    {
+      "asset_id": "asset_a8b18d70e5e7180c610f",
+      "path": "data/assets/asset_a8b18d70e5e7180c610f",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/14/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_a9a5fdc93b3f81fa1110",
+      "path": "data/assets/asset_a9a5fdc93b3f81fa1110",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/9/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_ab8918565b1b380e64ec",
+      "path": "data/assets/asset_ab8918565b1b380e64ec",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0000_0768_1024/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_abf57d402f08c9e866cd",
+      "path": "data/assets/asset_abf57d402f08c9e866cd",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/annotations.zarr/pre_points_zyx_global/train_sample3_vol0",
+      "shape": [
+        295,
+        3
+      ],
+      "dtype": "<i8",
+      "chunks": [
+        295,
+        3
+      ],
+      "array_metadata_sha256": "1ed929ec6f24a1a1d6b59b7835efaa2232d7a84bdcb0dd5312ca3d8742dcef96",
+      "logical_bytes": 7080
+    },
+    {
+      "asset_id": "asset_acf0f3580e0ddeb5c260",
+      "path": "data/assets/asset_acf0f3580e0ddeb5c260",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/human_z475_y1792_y1792/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_ae54334f0a7132d796c9",
+      "path": "data/assets/asset_ae54334f0a7132d796c9",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/human_z0_y3584_y3584/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_aeb85e87ef3ec98dc577",
+      "path": "data/assets/asset_aeb85e87ef3ec98dc577",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/raw.zarr/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "006477731ee857a4854fa996ff84344f8176fbc7eb29d4bb76ba8b12c0a93ae8",
+      "logical_bytes": 467288576
+    },
+    {
+      "asset_id": "asset_af580e6fcef1917c630e",
+      "path": "data/assets/asset_af580e6fcef1917c630e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/labels.zarr/neurons/pb-groundtruth-with-context-x8472-y2372-z9372/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "<u8",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "929051d54cd55414b955c53955f2beb0ea6f65a39990bd59f5df852cecce7737",
+      "logical_bytes": 3738308608
+    },
+    {
+      "asset_id": "asset_af7669b2b7373a124bf6",
+      "path": "data/assets/asset_af7669b2b7373a124bf6",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/labels.zarr/mitochondria/pyra_train02/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "0cf626c45d603c1efe3dc831f37f90c850f844751c1623412b003269f6bdf16d",
+      "logical_bytes": 262144000
+    },
+    {
+      "asset_id": "asset_afb0260dabce778748f8",
+      "path": "data/assets/asset_afb0260dabce778748f8",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol003/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "dd6d0e70231a56cec579a16a780dac5b1d672ed056c642dc46aa48757e742a6f",
+      "logical_bytes": 89653248
+    },
+    {
+      "asset_id": "asset_b134883188c7079e76dc",
+      "path": "data/assets/asset_b134883188c7079e76dc",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train07/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_b17c3edeb1c67b46f423",
+      "path": "data/assets/asset_b17c3edeb1c67b46f423",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_pinky",
+      "prepared_source_locator": "microns_pinky/raw.zarr/pinky_vol102/0",
+      "shape": [
+        53,
+        1002,
+        868
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "7cc6fd25d4b493aea422ccfbdae71a86f00f019ecd5796637f0d5762fd9f0243",
+      "logical_bytes": 46096008
+    },
+    {
+      "asset_id": "asset_b2147a60f36a632f57dc",
+      "path": "data/assets/asset_b2147a60f36a632f57dc",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/20/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_b394210a829998d4972a",
+      "path": "data/assets/asset_b394210a829998d4972a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/labels.zarr/neurons/eb-outer-groundtruth-with-context-x20532-y3512-z14332/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "<u8",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "929051d54cd55414b955c53955f2beb0ea6f65a39990bd59f5df852cecce7737",
+      "logical_bytes": 3738308608
+    },
+    {
+      "asset_id": "asset_b5574efabd10a2acb552",
+      "path": "data/assets/asset_b5574efabd10a2acb552",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_pinky",
+      "prepared_source_locator": "microns_pinky/raw.zarr/pinky_vol101/0",
+      "shape": [
+        48,
+        1462,
+        1170
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "7ff05b2209d93b953bd33542b2cbd32809ea0857b0da1057bd515ca7dfcb68cd",
+      "logical_bytes": 82105920
+    },
+    {
+      "asset_id": "asset_b5910fc2bace7c7db991",
+      "path": "data/assets/asset_b5910fc2bace7c7db991",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "wtad",
+      "prepared_source_locator": "wtad/labels.zarr/membrane/6/0",
+      "shape": [
+        50,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        10,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "00bd121427a9ce548cabfe09ce939a22e7c905d5db5d0f837baf904ad01af4d6",
+      "logical_bytes": 52428800
+    },
+    {
+      "asset_id": "asset_b78cbfd4df1f9b84cdf4",
+      "path": "data/assets/asset_b78cbfd4df1f9b84cdf4",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/6/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_b7ddb3d20abd3eb45a9f",
+      "path": "data/assets/asset_b7ddb3d20abd3eb45a9f",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_pinky",
+      "prepared_source_locator": "microns_pinky/raw.zarr/pinky_vol104/0",
+      "shape": [
+        58,
+        1388,
+        1112
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "b2a56668b475720190b6de40663533845a6a2eb928f3413a74ba3564a9b981a7",
+      "logical_bytes": 89520448
+    },
+    {
+      "asset_id": "asset_b81e8dd9a45e1f56e763",
+      "path": "data/assets/asset_b81e8dd9a45e1f56e763",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0000_0576_0768/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_b8f5f4867357878642e0",
+      "path": "data/assets/asset_b8f5f4867357878642e0",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/labels.zarr/annotation_valid/pb-groundtruth-with-context-x8472-y2892-z9372/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "006477731ee857a4854fa996ff84344f8176fbc7eb29d4bb76ba8b12c0a93ae8",
+      "logical_bytes": 467288576
+    },
+    {
+      "asset_id": "asset_b957ce163b92b55d618c",
+      "path": "data/assets/asset_b957ce163b92b55d618c",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/labels.zarr/mitochondria/pyra_train10/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "0cf626c45d603c1efe3dc831f37f90c850f844751c1623412b003269f6bdf16d",
+      "logical_bytes": 262144000
+    },
+    {
+      "asset_id": "asset_ba41cea9ed7c7e7c6c17",
+      "path": "data/assets/asset_ba41cea9ed7c7e7c6c17",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/21/0",
+      "shape": [
+        80,
+        220,
+        454
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        220,
+        256
+      ],
+      "array_metadata_sha256": "dcabccbf9ca21385f11c871be65ba237248facdeeb64b112468d6d62e74928f2",
+      "logical_bytes": 7990400
+    },
+    {
+      "asset_id": "asset_bad17b0c1a782df768d6",
+      "path": "data/assets/asset_bad17b0c1a782df768d6",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/22/0",
+      "shape": [
+        228,
+        276,
+        282
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "6d96b438090ca12c05be0e15e90f1da1602b5c011a61c8d631727ff59a875da3",
+      "logical_bytes": 17745696
+    },
+    {
+      "asset_id": "asset_bb3dbb315cf9e6de57a9",
+      "path": "data/assets/asset_bb3dbb315cf9e6de57a9",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/8/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_be3e5a8e8d32d26069b1",
+      "path": "data/assets/asset_be3e5a8e8d32d26069b1",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/21/0",
+      "shape": [
+        80,
+        220,
+        454
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        220,
+        256
+      ],
+      "array_metadata_sha256": "dcabccbf9ca21385f11c871be65ba237248facdeeb64b112468d6d62e74928f2",
+      "logical_bytes": 7990400
+    },
+    {
+      "asset_id": "asset_c05ad1ec151e8cc9033c",
+      "path": "data/assets/asset_c05ad1ec151e8cc9033c",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol008/0",
+      "shape": [
+        38,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "91704e735573d2ade5348a031b510dee5885a0508a79c39f8eea185463630ade",
+      "logical_bytes": 44826624
+    },
+    {
+      "asset_id": "asset_c1d4fc99abe18df4b9e6",
+      "path": "data/assets/asset_c1d4fc99abe18df4b9e6",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "hemibrain",
+      "prepared_source_locator": "hemibrain/labels.zarr/neurons/pb-groundtruth-with-context-x8472-y2892-z9372/0",
+      "shape": [
+        776,
+        776,
+        776
+      ],
+      "dtype": "<u8",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "929051d54cd55414b955c53955f2beb0ea6f65a39990bd59f5df852cecce7737",
+      "logical_bytes": 3738308608
+    },
+    {
+      "asset_id": "asset_c2126acd9bf582c3c29e",
+      "path": "data/assets/asset_c2126acd9bf582c3c29e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/labels.zarr/mitochondria/pyra_train09/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "0cf626c45d603c1efe3dc831f37f90c850f844751c1623412b003269f6bdf16d",
+      "logical_bytes": 262144000
+    },
+    {
+      "asset_id": "asset_c23356088c53203c7728",
+      "path": "data/assets/asset_c23356088c53203c7728",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "cremi",
+      "prepared_source_locator": "cremi/raw.zarr/B/0",
+      "shape": [
+        125,
+        1250,
+        1250
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "f09dfa308d2c0990ab957d93d45fbc64cf75a2d343cf042ac6e9b463ad6ddc09",
+      "logical_bytes": 195312500
+    },
+    {
+      "asset_id": "asset_c26b865edb38132bff1a",
+      "path": "data/assets/asset_c26b865edb38132bff1a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0000_0704_0832/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_c485cd263c829a012f0d",
+      "path": "data/assets/asset_c485cd263c829a012f0d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0064_0768_0512/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_c743a1b48f479586d784",
+      "path": "data/assets/asset_c743a1b48f479586d784",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "lucchi",
+      "prepared_source_locator": "lucchi/raw.zarr/train/0",
+      "shape": [
+        165,
+        768,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c12eb24f329ad22ea50b4268a1f4b25f8d4128eabb7d12c4eba27e280de1d957",
+      "logical_bytes": 129761280
+    },
+    {
+      "asset_id": "asset_c82be01fbb34e99bada7",
+      "path": "data/assets/asset_c82be01fbb34e99bada7",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0192_0448_0832/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_c861c5555736280310a2",
+      "path": "data/assets/asset_c861c5555736280310a2",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/1/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_c8a35bd9d7e18104dae9",
+      "path": "data/assets/asset_c8a35bd9d7e18104dae9",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/mouse_z0_y3584_y0/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_c8cc31359020b08372a6",
+      "path": "data/assets/asset_c8cc31359020b08372a6",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0320_0704_1088/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_c91097a4a9fce9b75797",
+      "path": "data/assets/asset_c91097a4a9fce9b75797",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/raw.zarr/basil_vol006/0",
+      "shape": [
+        68,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "8bad65b8c91fc8431e9ca292e1ebacee5afe251dbd383326ec35a7dde882fc4d",
+      "logical_bytes": 71303168
+    },
+    {
+      "asset_id": "asset_ca05a5effcedad92742a",
+      "path": "data/assets/asset_ca05a5effcedad92742a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/annotations.zarr/pre_points_zyx_global/train_sample3_vol2",
+      "shape": [
+        225,
+        3
+      ],
+      "dtype": "<i8",
+      "chunks": [
+        225,
+        3
+      ],
+      "array_metadata_sha256": "ee1128d3f71e3d659b709e5f05766382aa7767b65f17b59ef85d432221492986",
+      "logical_bytes": 5400
+    },
+    {
+      "asset_id": "asset_caad1212bfb3682273a6",
+      "path": "data/assets/asset_caad1212bfb3682273a6",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol019/0",
+      "shape": [
+        68,
+        1024,
+        1025
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "1ca0d114fa52116c4594d3916ffc4f2870877a477db6e52dade06b56cfea51a8",
+      "logical_bytes": 142745600
+    },
+    {
+      "asset_id": "asset_cb4bf18126db01edca73",
+      "path": "data/assets/asset_cb4bf18126db01edca73",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/15/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_cc28bba1384589977609",
+      "path": "data/assets/asset_cc28bba1384589977609",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol016/0",
+      "shape": [
+        68,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "2f531aa79f9f262a00eb4d05d4be5aef7a13882f5fae3f783f9d7032200db636",
+      "logical_bytes": 40108032
+    },
+    {
+      "asset_id": "asset_ccb30de255963f730fdf",
+      "path": "data/assets/asset_ccb30de255963f730fdf",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/labels.zarr/neuron/basil_vol006/0",
+      "shape": [
+        68,
+        1024,
+        1024
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "bee2cf39033e90268bcac240faee3cec6dc05300224abdbc121add183e7c9556",
+      "logical_bytes": 142606336
+    },
+    {
+      "asset_id": "asset_cccf8325ffbbeb26d480",
+      "path": "data/assets/asset_cccf8325ffbbeb26d480",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "fib25",
+      "prepared_source_locator": "fib25/raw.zarr/test_2/0",
+      "shape": [
+        520,
+        520,
+        520
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "48dd50c5a2c32c24b9e5571a38d6a4d60ef75e29dd3d1d2128c5c7a86720d9d2",
+      "logical_bytes": 140608000
+    },
+    {
+      "asset_id": "asset_cd098d511d45f688ac71",
+      "path": "data/assets/asset_cd098d511d45f688ac71",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0000_0704_0832/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_cda3919132cf576ad54f",
+      "path": "data/assets/asset_cda3919132cf576ad54f",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0000_0640_0896/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_ce01ea667afcfa2e142d",
+      "path": "data/assets/asset_ce01ea667afcfa2e142d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "fib25",
+      "prepared_source_locator": "fib25/raw.zarr/test_1/0",
+      "shape": [
+        520,
+        520,
+        520
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "48dd50c5a2c32c24b9e5571a38d6a4d60ef75e29dd3d1d2128c5c7a86720d9d2",
+      "logical_bytes": 140608000
+    },
+    {
+      "asset_id": "asset_ce2912fa0ad3cfd362ce",
+      "path": "data/assets/asset_ce2912fa0ad3cfd362ce",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train16/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_cf5e74126db0015a1b35",
+      "path": "data/assets/asset_cf5e74126db0015a1b35",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/5/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_d1f5b8c5a1dfea9ac8b7",
+      "path": "data/assets/asset_d1f5b8c5a1dfea9ac8b7",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train17/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_d302f94eeac14c9e5bd6",
+      "path": "data/assets/asset_d302f94eeac14c9e5bd6",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/train_sample3_vol2/0",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ed281249dabd2fbab6426016da992aab1349a78c4bb1cc023b74e5f188dcc538",
+      "logical_bytes": 71991296
+    },
+    {
+      "asset_id": "asset_d3052c40dc6adff3b7d3",
+      "path": "data/assets/asset_d3052c40dc6adff3b7d3",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "cremi",
+      "prepared_source_locator": "cremi/raw.zarr/A/0",
+      "shape": [
+        125,
+        1250,
+        1250
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "f09dfa308d2c0990ab957d93d45fbc64cf75a2d343cf042ac6e9b463ad6ddc09",
+      "logical_bytes": 195312500
+    },
+    {
+      "asset_id": "asset_d4a74b399dec832a4fe1",
+      "path": "data/assets/asset_d4a74b399dec832a4fe1",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/0/0",
+      "shape": [
+        476,
+        1106,
+        1106
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c0f3c0b11b90b9ddd63ae8de5d040664d27b0528b3f24bf2d45e0ee0dfe4a549",
+      "logical_bytes": 582260336
+    },
+    {
+      "asset_id": "asset_d5187102075c1b81f18e",
+      "path": "data/assets/asset_d5187102075c1b81f18e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0000_0640_0896/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_d64b95e06f76817e5f98",
+      "path": "data/assets/asset_d64b95e06f76817e5f98",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0128_0640_0704/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_d7b2118d4f75c8f4971e",
+      "path": "data/assets/asset_d7b2118d4f75c8f4971e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/17/0",
+      "shape": [
+        270,
+        376,
+        376
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "835fccd2e6dae6edc2ae81869cd50e3b96aba9c5c2c29f83ea5646c7ebba20c7",
+      "logical_bytes": 38171520
+    },
+    {
+      "asset_id": "asset_d81ba044ec572a6892df",
+      "path": "data/assets/asset_d81ba044ec572a6892df",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train01/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_d9e10fa0955c65340d8f",
+      "path": "data/assets/asset_d9e10fa0955c65340d8f",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv1",
+      "prepared_source_locator": "mitoemv1/raw.zarr/H_train/0",
+      "shape": [
+        400,
+        4096,
+        4096
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        1024,
+        1024
+      ],
+      "array_metadata_sha256": "96e50a7352dbf9f5da50480031efe6c3ff5fa5fdc15fc4f84f1bb5282f18d382",
+      "logical_bytes": 6710886400
+    },
+    {
+      "asset_id": "asset_d9ee9c04e968918024c5",
+      "path": "data/assets/asset_d9ee9c04e968918024c5",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/labels.zarr/axons/human_z950_y3584_y3584/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_dbfedf46fe223e9956a7",
+      "path": "data/assets/asset_dbfedf46fe223e9956a7",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/test_sample3_vol1/0",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ed281249dabd2fbab6426016da992aab1349a78c4bb1cc023b74e5f188dcc538",
+      "logical_bytes": 71991296
+    },
+    {
+      "asset_id": "asset_dc2c4d41e2094509abf6",
+      "path": "data/assets/asset_dc2c4d41e2094509abf6",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/4/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_df7b26178ac713f51223",
+      "path": "data/assets/asset_df7b26178ac713f51223",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/train_sample3_vol1/0",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ed281249dabd2fbab6426016da992aab1349a78c4bb1cc023b74e5f188dcc538",
+      "logical_bytes": 71991296
+    },
+    {
+      "asset_id": "asset_dfdcc90dab50f6215d4c",
+      "path": "data/assets/asset_dfdcc90dab50f6215d4c",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0064_0768_0512/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_e03b4e509c78d8ad31bc",
+      "path": "data/assets/asset_e03b4e509c78d8ad31bc",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "cremi",
+      "prepared_source_locator": "cremi/raw.zarr/C/0",
+      "shape": [
+        125,
+        1250,
+        1250
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "f09dfa308d2c0990ab957d93d45fbc64cf75a2d343cf042ac6e9b463ad6ddc09",
+      "logical_bytes": 195312500
+    },
+    {
+      "asset_id": "asset_e0763f9973db481271ff",
+      "path": "data/assets/asset_e0763f9973db481271ff",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/labels.zarr/neuron/basil_vol008/0",
+      "shape": [
+        48,
+        1024,
+        1024
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "e8814b33692e2c6592b9b448bae1829df6c93e50a6892bf16388546915761ab5",
+      "logical_bytes": 100663296
+    },
+    {
+      "asset_id": "asset_e0921cc1d316c0b57c32",
+      "path": "data/assets/asset_e0921cc1d316c0b57c32",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/labels.zarr/mitochondria/pyra_train12/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "0cf626c45d603c1efe3dc831f37f90c850f844751c1623412b003269f6bdf16d",
+      "logical_bytes": 262144000
+    },
+    {
+      "asset_id": "asset_e0bf9e383e754703209a",
+      "path": "data/assets/asset_e0bf9e383e754703209a",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_pinky",
+      "prepared_source_locator": "microns_pinky/raw.zarr/pinky_vol401/0",
+      "shape": [
+        132,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "63d9b20ac0c38cd76c0581efb8d70b3e87e618d356d1fade9fb1b8799fca9c11",
+      "logical_bytes": 138412032
+    },
+    {
+      "asset_id": "asset_e0f91abb8d5d25d9f3b3",
+      "path": "data/assets/asset_e0f91abb8d5d25d9f3b3",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol002/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "dd6d0e70231a56cec579a16a780dac5b1d672ed056c642dc46aa48757e742a6f",
+      "logical_bytes": 89653248
+    },
+    {
+      "asset_id": "asset_e10139a8d3f5dbfc98c9",
+      "path": "data/assets/asset_e10139a8d3f5dbfc98c9",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/raw.zarr/basil_vol001/0",
+      "shape": [
+        72,
+        2560,
+        2560
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "ba8c5008fa680bc59acb3c4cfd5a7ebc1db94637e046e6ef9159b06a69e0b1a8",
+      "logical_bytes": 471859200
+    },
+    {
+      "asset_id": "asset_e17e2adcff2e49c4e48d",
+      "path": "data/assets/asset_e17e2adcff2e49c4e48d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/test_sample2_vol1/0",
+      "shape": [
+        400,
+        400,
+        400
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "9fc31917db36e549c90672f318d048bc6747504d482941e8cd3584e428a3267f",
+      "logical_bytes": 64000000
+    },
+    {
+      "asset_id": "asset_e3ea55b5b3281395eb6d",
+      "path": "data/assets/asset_e3ea55b5b3281395eb6d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol006/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "dd6d0e70231a56cec579a16a780dac5b1d672ed056c642dc46aa48757e742a6f",
+      "logical_bytes": 89653248
+    },
+    {
+      "asset_id": "asset_e4d295a086c88a7748e5",
+      "path": "data/assets/asset_e4d295a086c88a7748e5",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/labels.zarr/neuron/basil_vol001/0",
+      "shape": [
+        72,
+        2560,
+        2560
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "d6a35d4a79025b535c932ac959f823c42b149179ed6884d155f147f7484b9f24",
+      "logical_bytes": 943718400
+    },
+    {
+      "asset_id": "asset_e4fe8d62cf1ea11b85d0",
+      "path": "data/assets/asset_e4fe8d62cf1ea11b85d0",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_pinky",
+      "prepared_source_locator": "microns_pinky/labels.zarr/neuron/pinky_vol103/0",
+      "shape": [
+        48,
+        912,
+        862
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "aee7a66f51d64a7fa1dbed42389b85884d15c7895aefd89b2fa58092b27e5622",
+      "logical_bytes": 75469824
+    },
+    {
+      "asset_id": "asset_e7581cc78fa1a657f6bf",
+      "path": "data/assets/asset_e7581cc78fa1a657f6bf",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/labels.zarr/mitochondria/pyra_train03/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "0cf626c45d603c1efe3dc831f37f90c850f844751c1623412b003269f6bdf16d",
+      "logical_bytes": 262144000
+    },
+    {
+      "asset_id": "asset_eafb5e39c3831c39ac23",
+      "path": "data/assets/asset_eafb5e39c3831c39ac23",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/labels.zarr/mitochondria/pyra_train14/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "0cf626c45d603c1efe3dc831f37f90c850f844751c1623412b003269f6bdf16d",
+      "logical_bytes": 262144000
+    },
+    {
+      "asset_id": "asset_ec69b52b88d4d9fb089e",
+      "path": "data/assets/asset_ec69b52b88d4d9fb089e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/labels.zarr/pre_point_mask/train_sample3_vol4/0",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ed281249dabd2fbab6426016da992aab1349a78c4bb1cc023b74e5f188dcc538",
+      "logical_bytes": 71991296
+    },
+    {
+      "asset_id": "asset_ecc72c0a3d669469db5e",
+      "path": "data/assets/asset_ecc72c0a3d669469db5e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol002/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "96c693437efec36f01f1614b9c83342cc135055aaa10309048ecab3126b599e0",
+      "logical_bytes": 44826624
+    },
+    {
+      "asset_id": "asset_ecd0c1f27c14e9d620f6",
+      "path": "data/assets/asset_ecd0c1f27c14e9d620f6",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/3/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_ecff70050e646221874c",
+      "path": "data/assets/asset_ecff70050e646221874c",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "ac3ac4_kasthuri",
+      "prepared_source_locator": "ac3ac4_kasthuri/raw.zarr/ac4/0",
+      "shape": [
+        100,
+        1024,
+        1024
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "7bfc1c41e8d2bc764ac60dcf05822d36037f73a30eb512738c5e44e2f9b065af",
+      "logical_bytes": 104857600
+    },
+    {
+      "asset_id": "asset_ee6d99e2e73fb9c8ce3d",
+      "path": "data/assets/asset_ee6d99e2e73fb9c8ce3d",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/labels.zarr/nuclei/z_0000_0768_1024/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "4b0533ef35aaf7debc23270a72e3a81aae87594548b9298cafffee8f7a57cded",
+      "logical_bytes": 524288
+    },
+    {
+      "asset_id": "asset_eed9acd9f1a3116bea8f",
+      "path": "data/assets/asset_eed9acd9f1a3116bea8f",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/labels.zarr/axons/human_z0_y0_y3584/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_ef057842f917e8e2c332",
+      "path": "data/assets/asset_ef057842f917e8e2c332",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol016/0",
+      "shape": [
+        68,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "89c1385a63169d8f1fa017508b12a121407865b137fd653f1b1e0db7da53320e",
+      "logical_bytes": 80216064
+    },
+    {
+      "asset_id": "asset_ef172b00a0749d41b3d4",
+      "path": "data/assets/asset_ef172b00a0749d41b3d4",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol011/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "96c693437efec36f01f1614b9c83342cc135055aaa10309048ecab3126b599e0",
+      "logical_bytes": 44826624
+    },
+    {
+      "asset_id": "asset_f2352ce5665f90013f01",
+      "path": "data/assets/asset_f2352ce5665f90013f01",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/labels.zarr/neuron/minnie_vol009/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "dd6d0e70231a56cec579a16a780dac5b1d672ed056c642dc46aa48757e742a6f",
+      "logical_bytes": 89653248
+    },
+    {
+      "asset_id": "asset_f29e709b4001604456c0",
+      "path": "data/assets/asset_f29e709b4001604456c0",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/labels.zarr/ultrastructure/1/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_f2cf36ba659c2e6c5e49",
+      "path": "data/assets/asset_f2cf36ba659c2e6c5e49",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/mouse_z700_y3584_y0/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_f2ee27a8d82fa8a76815",
+      "path": "data/assets/asset_f2ee27a8d82fa8a76815",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/10/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_f3d908a3516a5be709df",
+      "path": "data/assets/asset_f3d908a3516a5be709df",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/raw.zarr/basil_vol004/0",
+      "shape": [
+        105,
+        1536,
+        1536
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "74fa03d48e4e3043951a668f80709115dbb5858c1bc80383a978ce4a47996044",
+      "logical_bytes": 247726080
+    },
+    {
+      "asset_id": "asset_f40fcd1a8081429d0751",
+      "path": "data/assets/asset_f40fcd1a8081429d0751",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/23/0",
+      "shape": [
+        100,
+        300,
+        300
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "c30c56b54568a6f73c1fc04cbc3c82fc115013d802705806e2ee0ac4524d4d40",
+      "logical_bytes": 9000000
+    },
+    {
+      "asset_id": "asset_f48bf3a934c125d29908",
+      "path": "data/assets/asset_f48bf3a934c125d29908",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/human_z0_y3584_y0/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_f4c78630fd0a21862c5f",
+      "path": "data/assets/asset_f4c78630fd0a21862c5f",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_basil",
+      "prepared_source_locator": "microns_basil/labels.zarr/neuron/basil_vol003/0",
+      "shape": [
+        96,
+        1024,
+        1024
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "42acf91f82e35b602d5336bb6cf769144b2e04704efd7a4d8e71a58c836f0db2",
+      "logical_bytes": 201326592
+    },
+    {
+      "asset_id": "asset_f6028f68e4fa897a12ce",
+      "path": "data/assets/asset_f6028f68e4fa897a12ce",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train09/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_f66189c14af7a7021e10",
+      "path": "data/assets/asset_f66189c14af7a7021e10",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol006/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "96c693437efec36f01f1614b9c83342cc135055aaa10309048ecab3126b599e0",
+      "logical_bytes": 44826624
+    },
+    {
+      "asset_id": "asset_f69adcc3a2e3a8a743db",
+      "path": "data/assets/asset_f69adcc3a2e3a8a743db",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0128_0384_0768/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_f7c480a514a82d57c9fd",
+      "path": "data/assets/asset_f7c480a514a82d57c9fd",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "syconn",
+      "prepared_source_locator": "syconn/raw.zarr/20/0",
+      "shape": [
+        50,
+        200,
+        200
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        200,
+        200
+      ],
+      "array_metadata_sha256": "ce51776ed86e3bb89e00783c4c72e0f2207e28ab86ad9c45129b09e354301187",
+      "logical_bytes": 2000000
+    },
+    {
+      "asset_id": "asset_f8ed1e12892a1ce238cd",
+      "path": "data/assets/asset_f8ed1e12892a1ce238cd",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/raw.zarr/test_sample3_vol2/0",
+      "shape": [
+        416,
+        416,
+        416
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ed281249dabd2fbab6426016da992aab1349a78c4bb1cc023b74e5f188dcc538",
+      "logical_bytes": 71991296
+    },
+    {
+      "asset_id": "asset_fb3b89d281a93189910c",
+      "path": "data/assets/asset_fb3b89d281a93189910c",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "fib25",
+      "prepared_source_locator": "fib25/labels.zarr/neurons/train_1/0",
+      "shape": [
+        250,
+        250,
+        250
+      ],
+      "dtype": "<u4",
+      "chunks": [
+        16,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "04d9b5f59d76a5e0095cf39b988f664f8a942c05d8c68c5b0d4d14d8db5186c3",
+      "logical_bytes": 62500000
+    },
+    {
+      "asset_id": "asset_fb6a534b6ecb9547ba9e",
+      "path": "data/assets/asset_fb6a534b6ecb9547ba9e",
+      "kind": "zarr_array",
+      "redistribution": "verified_official_dataset_license",
+      "included_in_archive": false,
+      "dataset": "axonem",
+      "prepared_source_locator": "axonem/raw.zarr/human_z950_y3584_y0/0",
+      "shape": [
+        50,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        16,
+        128,
+        128
+      ],
+      "array_metadata_sha256": "c956668645657506ababb7bdeba7eb2cbe396394d494131a65b5e02509cb4a06",
+      "logical_bytes": 13107200
+    },
+    {
+      "asset_id": "asset_fb6fc8e47533a398bdf5",
+      "path": "data/assets/asset_fb6fc8e47533a398bdf5",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "microns_minnie",
+      "prepared_source_locator": "microns_minnie/raw.zarr/minnie_vol015/0",
+      "shape": [
+        76,
+        768,
+        768
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        1,
+        512,
+        512
+      ],
+      "array_metadata_sha256": "96c693437efec36f01f1614b9c83342cc135055aaa10309048ecab3126b599e0",
+      "logical_bytes": 44826624
+    },
+    {
+      "asset_id": "asset_fc45a1344a7e25279534",
+      "path": "data/assets/asset_fc45a1344a7e25279534",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0192_0448_0832/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_fc82c1217c137cb11226",
+      "path": "data/assets/asset_fc82c1217c137cb11226",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0256_0384_0896/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_fc934f6f12b90a657ff4",
+      "path": "data/assets/asset_fc934f6f12b90a657ff4",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "nucmm_z",
+      "prepared_source_locator": "nucmm_z/raw.zarr/z_0064_0512_1024/0",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        32,
+        64,
+        64
+      ],
+      "array_metadata_sha256": "6a36d34c8073b10a226a78f56fbbf9aab10a2fab6a36590ba267a1eb9bad9fbc",
+      "logical_bytes": 262144
+    },
+    {
+      "asset_id": "asset_fd62f611c7a5f0212e1e",
+      "path": "data/assets/asset_fd62f611c7a5f0212e1e",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/raw.zarr/pyra_train15/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "|u1",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "ac6f96cab720133bce29ba17bd4e93832f281408a154da27a02f8f00abd50717",
+      "logical_bytes": 131072000
+    },
+    {
+      "asset_id": "asset_fed24703f18d2e99b3b7",
+      "path": "data/assets/asset_fed24703f18d2e99b3b7",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "waspsyn",
+      "prepared_source_locator": "waspsyn/annotations.zarr/pre_points_zyx_global/train_sample3_vol1",
+      "shape": [
+        155,
+        3
+      ],
+      "dtype": "<i8",
+      "chunks": [
+        155,
+        3
+      ],
+      "array_metadata_sha256": "3481155f4c464f710892fc1880d01c7f540f513993bf9ff604b336bf68317842",
+      "logical_bytes": 3720
+    },
+    {
+      "asset_id": "asset_fee3afde3c6ccaf68b47",
+      "path": "data/assets/asset_fee3afde3c6ccaf68b47",
+      "kind": "zarr_array",
+      "redistribution": "not_cleared",
+      "included_in_archive": false,
+      "dataset": "mitoemv2",
+      "prepared_source_locator": "mitoemv2/labels.zarr/mitochondria/pyra_train07/0",
+      "shape": [
+        500,
+        512,
+        512
+      ],
+      "dtype": "<u2",
+      "chunks": [
+        64,
+        256,
+        256
+      ],
+      "array_metadata_sha256": "0cf626c45d603c1efe3dc831f37f90c850f844751c1623412b003269f6bdf16d",
+      "logical_bytes": 262144000
+    }
+  ]
+}

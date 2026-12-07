@@ -1,0 +1,52 @@
+tasks:
+- task_id: mitoemv1_h_mitochondria_instance_segmentation_001
+  category: segmentation
+  input:
+    query: Without using any manual annotations, perform 3D instance segmentation
+      of mitochondria in the MitoEMv1 H_val volume and count the reconstructed mitochondria.
+    volume: H_val
+    raw_path: data/mitoemv1/raw.zarr/H_val/0
+    voxel_size_nm_zyx:
+    - 30
+    - 8
+    - 8
+    metadata:
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+  submission:
+    format: zarr_instance_volume_with_scalar_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 100
+    - 4096
+    - 4096
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; positive integer values identify mitochondria
+      instances.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    required_answer_fields:
+    - instance_count
+    answer_field_schema:
+      instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

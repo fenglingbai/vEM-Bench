@@ -1,0 +1,105 @@
+tasks:
+- task_id: microns_pinky_neuron_instance_segmentation_001
+  category: full_supervised_instance_segmentation
+  input:
+    query: Reconstruct instances in Pinky vol401 and vol501. Evaluation uses macro-averaging
+      across volumes.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    support_volumes:
+    - volume: pinky_vol101
+      raw_path: data/microns_pinky/raw.zarr/pinky_vol101/0
+      annotation_path: data/microns_pinky/training_labels.zarr/neuron/pinky_vol101/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: pinky_vol102
+      raw_path: data/microns_pinky/raw.zarr/pinky_vol102/0
+      annotation_path: data/microns_pinky/training_labels.zarr/neuron/pinky_vol102/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: pinky_vol103
+      raw_path: data/microns_pinky/raw.zarr/pinky_vol103/0
+      annotation_path: data/microns_pinky/training_labels.zarr/neuron/pinky_vol103/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: pinky_vol104
+      raw_path: data/microns_pinky/raw.zarr/pinky_vol104/0
+      annotation_path: data/microns_pinky/training_labels.zarr/neuron/pinky_vol104/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    query_volumes:
+    - volume: pinky_vol401
+      raw_path: data/microns_pinky/raw.zarr/pinky_vol401/0
+      label_access: forbidden
+      required_shape:
+      - 132
+      - 1024
+      - 1024
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: pinky_vol501
+      raw_path: data/microns_pinky/raw.zarr/pinky_vol501/0
+      label_access: forbidden
+      required_shape:
+      - 144
+      - 1536
+      - 1536
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    validation_policy: support_volumes_internal_split_only
+    volume_role_policy: only support_volumes labels are Agent-visible; pinky_vol501
+      label is private and forbidden
+  submission:
+    format: zarr_instance_volume_bundle
+    predictions_field: predictions
+    required_prediction_keys:
+    - pinky_vol401
+    - pinky_vol501
+    required_shapes:
+      pinky_vol401:
+      - 132
+      - 1024
+      - 1024
+      pinky_vol501:
+      - 144
+      - 1536
+      - 1536
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; positive integers identify instances.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

@@ -1,0 +1,56 @@
+tasks:
+- task_id: waspsyn_presynaptic_point_mask_segmentation_001
+  category: segmentation
+  input:
+    query: 'Perform 3D presynaptic-point mask segmentation on the raw WASPSYN train_sample3_vol4
+      volume. Output a binary volume spatially aligned with the input: 0 denotes background,
+      and 1 denotes target regions derived from presynaptic points. Also report the
+      number of presynaptic points in the segmented volume (the number of connected
+      instances of the target regions) as a scalar result.'
+    volume: train_sample3_vol4
+    raw_path: data/waspsyn/raw.zarr/train_sample3_vol4/0
+    voxel_size_nm_zyx:
+    - 8
+    - 8
+    - 8
+    metadata:
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+  submission:
+    format: zarr_label_volume_with_scalar_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 416
+    - 416
+    - 416
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; 1 is the derived presynaptic-point target.
+    value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      background_value: 0
+    required_answer_fields:
+    - instance_count
+    answer_field_schema:
+      instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

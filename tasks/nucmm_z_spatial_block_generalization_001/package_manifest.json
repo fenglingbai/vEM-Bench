@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "task_id": "nucmm_z_spatial_block_generalization_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0000_0576_0768/0",
+      "canonical_source": "data/assets/asset_b81e8dd9a45e1f56e763",
+      "field_path": "input.labeled_training_volumes[0].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0000_0640_0832/0",
+      "canonical_source": "data/assets/asset_4f76739c40ec7eea07f5",
+      "field_path": "input.labeled_training_volumes[1].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0000_0704_0832/0",
+      "canonical_source": "data/assets/asset_c26b865edb38132bff1a",
+      "field_path": "input.labeled_training_volumes[2].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0000_0768_1024/0",
+      "canonical_source": "data/assets/asset_ab8918565b1b380e64ec",
+      "field_path": "input.labeled_training_volumes[3].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[3].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0064_0384_0832/0",
+      "canonical_source": "data/assets/asset_9bb8d623343acdf67e17",
+      "field_path": "input.labeled_training_volumes[4].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[4].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0064_0576_0640/0",
+      "canonical_source": "data/assets/asset_17a5f60469f8b682f9b0",
+      "field_path": "input.labeled_training_volumes[5].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[5].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0064_0768_0512/0",
+      "canonical_source": "data/assets/asset_c485cd263c829a012f0d",
+      "field_path": "input.labeled_training_volumes[6].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[6].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0064_0960_0896/0",
+      "canonical_source": "data/assets/asset_713b471dbf3f387e5bc6",
+      "field_path": "input.labeled_training_volumes[7].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[7].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0128_0384_0768/0",
+      "canonical_source": "data/assets/asset_f69adcc3a2e3a8a743db",
+      "field_path": "input.validation_volumes[0].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0128_0640_0704/0",
+      "canonical_source": "data/assets/asset_0879ff1163334920a896",
+      "field_path": "input.validation_volumes[1].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0192_0448_0832/0",
+      "canonical_source": "data/assets/asset_fc45a1344a7e25279534",
+      "field_path": "input.validation_volumes[2].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0192_0960_0832/0",
+      "canonical_source": "data/assets/asset_155735b66938d45f7f93",
+      "field_path": "input.validation_volumes[3].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[3].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0256_0384_0832/0",
+      "canonical_source": "data/assets/asset_838541152624e30cde81",
+      "field_path": "input.test_volumes[0].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0256_0640_1088/0",
+      "canonical_source": "data/assets/asset_5e978ba8cb02c38cb60d",
+      "field_path": "input.test_volumes[1].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0256_0896_0768/0",
+      "canonical_source": "data/assets/asset_91968b588ab80d8454d5",
+      "field_path": "input.test_volumes[2].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0320_0448_0832/0",
+      "canonical_source": "data/assets/asset_2e829ddcaf2b1294df41",
+      "field_path": "input.test_volumes[3].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[3].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0320_0640_0896/0",
+      "canonical_source": "data/assets/asset_5a1087e03446e9738a26",
+      "field_path": "input.test_volumes[4].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[4].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0320_0704_1088/0",
+      "canonical_source": "data/assets/asset_c8cc31359020b08372a6",
+      "field_path": "input.test_volumes[5].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[5].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0000_0576_0768/0",
+      "canonical_source": "data/assets/asset_46015fcb006ee73de317",
+      "field_path": "input.labeled_training_volumes[0].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0000_0640_0832/0",
+      "canonical_source": "data/assets/asset_646145cb2b45a81c143b",
+      "field_path": "input.labeled_training_volumes[1].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0000_0704_0832/0",
+      "canonical_source": "data/assets/asset_cd098d511d45f688ac71",
+      "field_path": "input.labeled_training_volumes[2].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0000_0768_1024/0",
+      "canonical_source": "data/assets/asset_ee6d99e2e73fb9c8ce3d",
+      "field_path": "input.labeled_training_volumes[3].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[3].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0064_0384_0832/0",
+      "canonical_source": "data/assets/asset_8f817af1aa1a6d7ffa00",
+      "field_path": "input.labeled_training_volumes[4].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[4].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0064_0576_0640/0",
+      "canonical_source": "data/assets/asset_10012d2b7f31777dd202",
+      "field_path": "input.labeled_training_volumes[5].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[5].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0064_0768_0512/0",
+      "canonical_source": "data/assets/asset_dfdcc90dab50f6215d4c",
+      "field_path": "input.labeled_training_volumes[6].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[6].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0064_0960_0896/0",
+      "canonical_source": "data/assets/asset_59cfe9c5accdf049ad08",
+      "field_path": "input.labeled_training_volumes[7].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[7].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0128_0384_0768/0",
+      "canonical_source": "data/assets/asset_7dfa886a8331d29d7fe0",
+      "field_path": "input.validation_volumes[0].annotation_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0128_0640_0704/0",
+      "canonical_source": "data/assets/asset_d64b95e06f76817e5f98",
+      "field_path": "input.validation_volumes[1].annotation_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0192_0448_0832/0",
+      "canonical_source": "data/assets/asset_c82be01fbb34e99bada7",
+      "field_path": "input.validation_volumes[2].annotation_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0192_0960_0832/0",
+      "canonical_source": "data/assets/asset_9fe5a12ad724210f18d2",
+      "field_path": "input.validation_volumes[3].annotation_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[3].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "3c4e250d3b6c6c59deb283f71e36f8df70c17c1209e08352a11ef44b49bcfb5e"
+}

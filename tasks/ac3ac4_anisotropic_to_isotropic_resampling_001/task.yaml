@@ -1,0 +1,68 @@
+tasks:
+- task_id: ac3ac4_anisotropic_to_isotropic_resampling_001
+  category: classical_preprocessing
+  input:
+    query: Upsample the AC3 ac3_full raw image by a factor of 5 along z using nearest-neighbor
+      interpolation, from [30,6,6] nm (zyx) to a 6 nm isotropic volume, and submit
+      the result.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 30
+      - 6
+      - 6
+    volume: ac3_full
+    raw_path: data/ac3ac4_kasthuri/raw.zarr/ac3_full/0
+    voxel_size_nm_zyx:
+    - 30
+    - 6
+    - 6
+  submission:
+    format: zarr_volume
+    prediction_path_field: prediction_path
+    array_axes:
+    - z
+    - y
+    - x
+    required_shape:
+    - 1280
+    - 1024
+    - 1024
+    value_semantics: Resampled isotropic volume.
+    voxel_size_nm_zyx:
+    - 6.0
+    - 6.0
+    - 6.0
+    resampling_protocol:
+      source_voxel_size_nm_zyx:
+      - 30
+      - 6
+      - 6
+      output_voxel_size_nm_zyx:
+      - 6.0
+      - 6.0
+      - 6.0
+      scale_zyx:
+      - 5.0
+      - 1.0
+      - 1.0
+      interpolation: nearest_neighbor
+      coordinate_mapping: source_z=floor(output_z/scale_z)
+    value_schema:
+      dtype_family: integer
+      minimum: 0
+      maximum: 255
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

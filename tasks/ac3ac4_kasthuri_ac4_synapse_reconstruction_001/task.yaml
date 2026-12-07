@@ -1,0 +1,82 @@
+tasks:
+- task_id: ac3ac4_kasthuri_ac4_synapse_reconstruction_001
+  category: transfer_learning_synapse_instance_segmentation
+  input:
+    query: Train a synapse reconstruction model from scratch using the raw image and
+      synapse instance annotations of the AC3 full volume; training/validation patches
+      may be split within AC3 full. Then reconstruct 3D synapse instances across the
+      entire AC4 volume using only its raw image. Do not access the AC4 synapse labels.
+      Also report the number of reconstructed synapses (the number of distinct instance
+      labels) and their mean volume (μm³, using the physical calibration in the task
+      card) as scalar results.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 30
+      - 6
+      - 6
+    source_training_volumes:
+    - volume: ac3_full
+      raw_path: data/ac3ac4_kasthuri/raw.zarr/ac3_full/0
+      annotation_path: data/ac3ac4_kasthuri/training_labels.zarr/synapses_rgb_packed/ac3_full/0
+      voxel_size_nm_zyx:
+      - 30
+      - 6
+      - 6
+    test_volumes:
+    - volume: ac4
+      raw_path: data/ac3ac4_kasthuri/raw.zarr/ac4/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 30
+      - 6
+      - 6
+  submission:
+    format: zarr_instance_volume_with_scalar_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 100
+    - 1024
+    - 1024
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; positive integer values identify predicted synapse
+      instances.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    required_answer_fields:
+    - instance_count
+    - mean_volume_um3
+    answer_field_schema:
+      instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+      mean_volume_um3:
+        type: number
+        minimum: 0
+        unit: cubic_micrometer
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  release_isolation:
+    group: ac3ac4_bidirectional_synapse_transfer
+    access_policy: mount_only_this_task_package
+    participant_policy: assign_only_one_task_from_group
+    private_gt_overlap_task_ids:
+    - ac3ac4_kasthuri_ac3_synapse_reconstruction_001
+  version: 1.0.0
+  language: en

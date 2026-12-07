@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "task_id": "axonem_human_axon_morphology_distribution_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/axonem/raw.zarr/human_z0_y0_y0/0",
+      "canonical_source": "data/assets/asset_16a3a8b4421b620ba1cf",
+      "field_path": "input.support_volumes[0].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/human_z0_y0_y3584/0",
+      "canonical_source": "data/assets/asset_004132bc27b2b5820324",
+      "field_path": "input.support_volumes[1].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/human_z0_y3584_y0/0",
+      "canonical_source": "data/assets/asset_f48bf3a934c125d29908",
+      "field_path": "input.support_volumes[2].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/human_z0_y3584_y3584/0",
+      "canonical_source": "data/assets/asset_ae54334f0a7132d796c9",
+      "field_path": "input.support_volumes[3].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[3].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/human_z475_y1792_y1792/0",
+      "canonical_source": "data/assets/asset_acf0f3580e0ddeb5c260",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/human_z950_y0_y0/0",
+      "canonical_source": "data/assets/asset_92c0e8f4895cf2f9e28d",
+      "field_path": "input.support_volumes[4].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[4].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/human_z950_y0_y3584/0",
+      "canonical_source": "data/assets/asset_a75427f0152adbbf2d05",
+      "field_path": "input.support_volumes[5].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[5].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/human_z950_y3584_y0/0",
+      "canonical_source": "data/assets/asset_fb6a534b6ecb9547ba9e",
+      "field_path": "input.support_volumes[6].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[6].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/human_z950_y3584_y3584/0",
+      "canonical_source": "data/assets/asset_79405873381c124058c7",
+      "field_path": "input.support_volumes[7].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[7].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/training_labels.zarr/axons/human_z0_y0_y0/0",
+      "canonical_source": "data/assets/asset_4ba80ea439e783e641b4",
+      "field_path": "input.support_volumes[0].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/training_labels.zarr/axons/human_z0_y0_y3584/0",
+      "canonical_source": "data/assets/asset_eed9acd9f1a3116bea8f",
+      "field_path": "input.support_volumes[1].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/training_labels.zarr/axons/human_z0_y3584_y0/0",
+      "canonical_source": "data/assets/asset_29479c0aeea324e0378c",
+      "field_path": "input.support_volumes[2].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/training_labels.zarr/axons/human_z0_y3584_y3584/0",
+      "canonical_source": "data/assets/asset_8feb61cb81d3563a1f37",
+      "field_path": "input.support_volumes[3].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[3].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/training_labels.zarr/axons/human_z950_y0_y0/0",
+      "canonical_source": "data/assets/asset_5fbba601cc5e5f4ed851",
+      "field_path": "input.support_volumes[4].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[4].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/training_labels.zarr/axons/human_z950_y0_y3584/0",
+      "canonical_source": "data/assets/asset_065efc886bdce37df109",
+      "field_path": "input.support_volumes[5].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[5].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/training_labels.zarr/axons/human_z950_y3584_y0/0",
+      "canonical_source": "data/assets/asset_a6217ef14940aef7c25c",
+      "field_path": "input.support_volumes[6].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[6].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/training_labels.zarr/axons/human_z950_y3584_y3584/0",
+      "canonical_source": "data/assets/asset_d9ee9c04e968918024c5",
+      "field_path": "input.support_volumes[7].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[7].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "ddd87cf961bdfe48eff605e407f3973dd8c821dfc44765c95d4f96b9c10d186e"
+}

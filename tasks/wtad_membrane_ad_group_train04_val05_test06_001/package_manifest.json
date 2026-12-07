@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "task_id": "wtad_membrane_ad_group_train04_val05_test06_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/wtad/labels.zarr/membrane/4/0",
+      "canonical_source": "data/assets/asset_4ae7fd6463024f4c0139",
+      "field_path": "input.labeled_training_volumes[0].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "annotation",
+      "field_paths": [
+        "input.labeled_training_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/wtad/labels.zarr/membrane/5/0",
+      "canonical_source": "data/assets/asset_2749f4ef3372d7a6bf8d",
+      "field_path": "input.validation_volumes[0].annotation_path",
+      "access_role": "validation",
+      "data_kind": "annotation",
+      "field_paths": [
+        "input.validation_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/wtad/raw.zarr/4/0",
+      "canonical_source": "data/assets/asset_1bd2620d944efe098654",
+      "field_path": "input.labeled_training_volumes[0].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/wtad/raw.zarr/5/0",
+      "canonical_source": "data/assets/asset_5f029d3545de6eed388a",
+      "field_path": "input.validation_volumes[0].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/wtad/raw.zarr/6/0",
+      "canonical_source": "data/assets/asset_83a56b6141048b48647f",
+      "field_path": "input.test_volumes[0].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[0].raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "81cc8388006d0bf9782bf2e4bdc0819def5efad63534977639c13bd5d01ddf46"
+}

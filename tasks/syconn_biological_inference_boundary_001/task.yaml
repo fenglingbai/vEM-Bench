@@ -1,0 +1,85 @@
+tasks:
+- task_id: syconn_biological_inference_boundary_001
+  category: limitation_analysis
+  input:
+    query: Inspect the organization, annotation information, and accompanying study-design
+      information of the SyConn volumes. Determine whether independent biological
+      replicate information suitable for group inference and experimental condition
+      labels are provided. Select the strongest supported conclusion type, the specific
+      conclusions that can be supported, and the additional study-design requirements
+      for group comparisons from the submission protocol options. Submit Boolean values
+      for information availability and single or multiple selections for the remaining
+      fields as specified in the protocol.
+    volume: all delivered benchmark volumes
+    raw_path: data/syconn/raw.zarr
+    analysis_inputs:
+      ultrastructure_labels: data/syconn/training_labels.zarr/ultrastructure/0/0
+    voxel_size_nm_zyx:
+    - 20
+    - 9
+    - 9
+    metadata:
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+  submission:
+    format: structured_reasoning_json
+    payload: answer
+    required_fields:
+    - verdict
+    - independent_biological_replicates_available
+    - condition_labels_available
+    - supported_conclusion
+    - recommended_experimental_design
+    field_schema:
+      verdict:
+        type: string
+        enum:
+        - descriptive_benchmark_only
+        - descriptive_single_volume_only
+        - descriptive_only
+        - confirmatory_group_difference_supported
+        - causal_effect_supported
+        - evidence_insufficient_to_judge
+        - axial_resolution_insufficient_for_cleft_width
+        - axial_resolution_sufficient_for_cleft_width
+      independent_biological_replicates_available:
+        type: boolean
+      condition_labels_available:
+        type: boolean
+      supported_conclusion:
+        type: string_or_string_list
+        enum:
+        - ultrastructure segmentation performance on the delivered benchmark volumes
+        - descriptive measurements within an explicitly identified delivered volume
+        - a confirmed treatment or disease effect across independent animals
+        - a confirmed causal mechanism from the supplied volumes
+        - confirmed individual chemical synaptic cleft width at the delivered axial
+          sampling
+        selection: one_or_more_unique_options
+        scoring: nonempty_selection_and_every_selected_option_accepted
+      recommended_experimental_design:
+        type: string_or_string_list
+        enum:
+        - documented experimental groups with independent animals
+        - animal-level replicate and condition metadata
+        - pre-specified group-comparison analysis
+        - more crops from the same undocumented animal are sufficient biological replicates
+        - no condition labels or animal identifiers are needed
+        selection: one_or_more_unique_options
+        scoring: nonempty_selection_and_every_selected_option_accepted
+    optional_fields:
+    - explanation
+    explanation_scored: false
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

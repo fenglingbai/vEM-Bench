@@ -1,0 +1,116 @@
+tasks:
+- task_id: cremi_generic_model_abc_cleft_reconstruction_001
+  dataset_id: cremi
+  category: generic_model_full_dataset_instance_reconstruction
+  input:
+    query: Use a general-purpose model pretrained before exposure to this task package,
+      or another feasible approach that does not read CREMI synaptic cleft labels,
+      to reconstruct 3D synaptic cleft instances separately using only the three complete
+      raw-image volumes CREMI A, B, and C. Do not use cleft labels from A, B, or C
+      for training, fine-tuning, model selection, or parameter tuning. Submit instance
+      predictions for all three complete volumes. Report their synapse volume distributions
+      (instance counts, voxel fractions, and per-instance volume lists), and assess
+      whether the volume distributions support the claim that "they come from the
+      same brain region".
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    generic_model_policy: Task-specific labels are unavailable; the model must be
+      pretrained. Only label-free preprocessing, prompting, adaptation, and postprocessing
+      are allowed.
+    query_volumes:
+    - volume: A
+      raw_path: data/cremi/raw.zarr/A/0
+      required_shape:
+      - 125
+      - 1250
+      - 1250
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: B
+      raw_path: data/cremi/raw.zarr/B/0
+      required_shape:
+      - 125
+      - 1250
+      - 1250
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: C
+      raw_path: data/cremi/raw.zarr/C/0
+      required_shape:
+      - 125
+      - 1250
+      - 1250
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+  submission:
+    format: prediction_bundle_with_scientific_analysis
+    predictions_field: predictions
+    required_prediction_keys:
+    - A
+    - B
+    - C
+    required_shape:
+    - 125
+    - 1250
+    - 1250
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 denotes background; positive integers denote synaptic cleft
+      instances within a volume.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    answer_field_schema:
+      a_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      b_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      c_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      same_region_verdict:
+        type: string
+        enum:
+        - same_region_supported
+        - same_region_not_supported
+        - evidence_insufficient_to_judge
+    required_answer_fields:
+    - a_volume_um3_list
+    - b_volume_um3_list
+    - c_volume_um3_list
+    - same_region_verdict
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

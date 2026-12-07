@@ -1,0 +1,1677 @@
+{
+  "version": "1.0.0",
+  "repository": null,
+  "revision": null,
+  "assets": [
+    {
+      "asset_id": "asset_004132bc27b2b5820324",
+      "archive_path": "assets/axonem/asset_004132bc27b2b5820324.zip",
+      "sha256": "0f03869abd2c2d45d389e403391ec101a7a3c9e0a49ef7734ad3f5354291da45",
+      "status": "pending_publication",
+      "archive_bytes": 12941046
+    },
+    {
+      "asset_id": "asset_010da937825d4b75061c",
+      "archive_path": "assets/microns_minnie/asset_010da937825d4b75061c.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_01890785f24e5d69cc0d",
+      "archive_path": "assets/syconn/asset_01890785f24e5d69cc0d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_0193807c13a2324e905b",
+      "archive_path": "assets/hemibrain/asset_0193807c13a2324e905b.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_028f9f2ab9c0fc985f14",
+      "archive_path": "assets/syconn/asset_028f9f2ab9c0fc985f14.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_0290cdc041ff2a8e5447",
+      "archive_path": "assets/wtad/asset_0290cdc041ff2a8e5447.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_0328bb82bd5f8e8b07a4",
+      "archive_path": "assets/waspsyn/asset_0328bb82bd5f8e8b07a4.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_03c4d1df8dd04c1bffd8",
+      "archive_path": "assets/hemibrain/asset_03c4d1df8dd04c1bffd8.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_05321c4c771064a4efee",
+      "archive_path": "assets/microns_minnie/asset_05321c4c771064a4efee.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_055e91b3045af260b24e",
+      "archive_path": "assets/microns_minnie/asset_055e91b3045af260b24e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_065efc886bdce37df109",
+      "archive_path": "assets/axonem/asset_065efc886bdce37df109.zip",
+      "sha256": "6e39b3b4fb4a6b72f910ab1fc81dded44c3925053eeb85f6f9f3a100dd1f7ec1",
+      "status": "pending_publication",
+      "archive_bytes": 591490
+    },
+    {
+      "asset_id": "asset_0879ff1163334920a896",
+      "archive_path": "assets/nucmm_z/asset_0879ff1163334920a896.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_09164368a5fcbfe6d038",
+      "archive_path": "assets/syconn/asset_09164368a5fcbfe6d038.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_09d15e1be52d6123dc98",
+      "archive_path": "assets/mitoemv2/asset_09d15e1be52d6123dc98.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_0a47568e33e6e6634f0f",
+      "archive_path": "assets/microns_pinky/asset_0a47568e33e6e6634f0f.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_0a5bbf1ab6401aa23e76",
+      "archive_path": "assets/mitoemv1/asset_0a5bbf1ab6401aa23e76.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_0b3c2225979d4dd47ce3",
+      "archive_path": "assets/hemibrain/asset_0b3c2225979d4dd47ce3.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_0b643b0dd074629138a0",
+      "archive_path": "assets/syconn/asset_0b643b0dd074629138a0.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_0f4f7cf655cf0ea55dc5",
+      "archive_path": "assets/microns_minnie/asset_0f4f7cf655cf0ea55dc5.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_0f51f8c29301e1a93170",
+      "archive_path": "assets/mitoemv1/asset_0f51f8c29301e1a93170.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_10012d2b7f31777dd202",
+      "archive_path": "assets/nucmm_z/asset_10012d2b7f31777dd202.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_11878f16e5eeb99f5436",
+      "archive_path": "assets/axonem/asset_11878f16e5eeb99f5436.zip",
+      "sha256": "5df58fec9a0f2d8bb24108b90043c019dbf3fd60cd6451d50176bd1527df5a0d",
+      "status": "pending_publication",
+      "archive_bytes": 12367745
+    },
+    {
+      "asset_id": "asset_11ae6f3d8465908feba2",
+      "archive_path": "assets/hemibrain/asset_11ae6f3d8465908feba2.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_11c5eafda4fada2257b3",
+      "archive_path": "assets/syconn/asset_11c5eafda4fada2257b3.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_11d62573c44c23cdd15a",
+      "archive_path": "assets/mitoemv2/asset_11d62573c44c23cdd15a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_126790a54487673b338d",
+      "archive_path": "assets/lucchi_robustness/asset_126790a54487673b338d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_143ba937065bfd1530fe",
+      "archive_path": "assets/syconn/asset_143ba937065bfd1530fe.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_155735b66938d45f7f93",
+      "archive_path": "assets/nucmm_z/asset_155735b66938d45f7f93.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_15cfafb8ffecba296f0e",
+      "archive_path": "assets/waspsyn/asset_15cfafb8ffecba296f0e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_162fbb723edbd5385863",
+      "archive_path": "assets/waspsyn/asset_162fbb723edbd5385863.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_16a3a8b4421b620ba1cf",
+      "archive_path": "assets/axonem/asset_16a3a8b4421b620ba1cf.zip",
+      "sha256": "ea574aed69861dc788233a54cf039b57e49ef0bf22697ed7ad8181f925d36490",
+      "status": "pending_publication",
+      "archive_bytes": 12938110
+    },
+    {
+      "asset_id": "asset_174f41f5cc9f9440a828",
+      "archive_path": "assets/fib25/asset_174f41f5cc9f9440a828.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_17a5f60469f8b682f9b0",
+      "archive_path": "assets/nucmm_z/asset_17a5f60469f8b682f9b0.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_17bba888bed7e9ea3ef2",
+      "archive_path": "assets/microns_minnie/asset_17bba888bed7e9ea3ef2.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_1844c004dad9a0f91544",
+      "archive_path": "assets/waspsyn/asset_1844c004dad9a0f91544.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_1a18b4d8364b6db96102",
+      "archive_path": "assets/syconn/asset_1a18b4d8364b6db96102.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_1a78ad05ca09f051585e",
+      "archive_path": "assets/waspsyn/asset_1a78ad05ca09f051585e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_1a8c34c05640f29cb850",
+      "archive_path": "assets/axonem/asset_1a8c34c05640f29cb850.zip",
+      "sha256": "83f4ffc7372fe23a37d2375397faee9c4b63b9d79fb4bb385155208014491030",
+      "status": "pending_publication",
+      "archive_bytes": 11707734
+    },
+    {
+      "asset_id": "asset_1aac8d62c2faddbb5432",
+      "archive_path": "assets/microns_pinky/asset_1aac8d62c2faddbb5432.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_1bd2620d944efe098654",
+      "archive_path": "assets/wtad/asset_1bd2620d944efe098654.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_1f3a8e00f58c29a459d4",
+      "archive_path": "assets/axonem/asset_1f3a8e00f58c29a459d4.zip",
+      "sha256": "266492fd652f5c8849121a12eccb87945474c546259356d2f7e2065ab8379a95",
+      "status": "pending_publication",
+      "archive_bytes": 12078404
+    },
+    {
+      "asset_id": "asset_1f979c90b8ae259c0f62",
+      "archive_path": "assets/mitoemv2/asset_1f979c90b8ae259c0f62.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_21fffdc7592305eeded0",
+      "archive_path": "assets/mitoemv2/asset_21fffdc7592305eeded0.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_234d752851fc59ec7d87",
+      "archive_path": "assets/syconn/asset_234d752851fc59ec7d87.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_250ea33443044c70241d",
+      "archive_path": "assets/syconn/asset_250ea33443044c70241d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_254befdff90f90a92554",
+      "archive_path": "assets/microns_minnie/asset_254befdff90f90a92554.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_25d9e3f57fd5308bdc37",
+      "archive_path": "assets/syconn/asset_25d9e3f57fd5308bdc37.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_2749f4ef3372d7a6bf8d",
+      "archive_path": "assets/wtad/asset_2749f4ef3372d7a6bf8d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_29479c0aeea324e0378c",
+      "archive_path": "assets/axonem/asset_29479c0aeea324e0378c.zip",
+      "sha256": "cd19db5ac2faba5b00169e5ba88017fad11ddf9ca9d007aadffb97b3e2348a60",
+      "status": "pending_publication",
+      "archive_bytes": 583142
+    },
+    {
+      "asset_id": "asset_2993d21d92a705ceced2",
+      "archive_path": "assets/microns_minnie/asset_2993d21d92a705ceced2.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_2dbcfe20f09aca5223e9",
+      "archive_path": "assets/syconn/asset_2dbcfe20f09aca5223e9.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_2e18c22c0a1b71898a1b",
+      "archive_path": "assets/syconn/asset_2e18c22c0a1b71898a1b.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_2e829ddcaf2b1294df41",
+      "archive_path": "assets/nucmm_z/asset_2e829ddcaf2b1294df41.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_2efac3d43c387a6f690f",
+      "archive_path": "assets/syconn/asset_2efac3d43c387a6f690f.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_30d010ea441af160936d",
+      "archive_path": "assets/microns_minnie/asset_30d010ea441af160936d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_341bc826dd6ad3f5087d",
+      "archive_path": "assets/syconn/asset_341bc826dd6ad3f5087d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_34394cb4ed6e6a2f79c4",
+      "archive_path": "assets/microns_basil/asset_34394cb4ed6e6a2f79c4.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_349e8b5b9b1170148cdb",
+      "archive_path": "assets/mitoemv2/asset_349e8b5b9b1170148cdb.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_35064f5bc579e1638d1e",
+      "archive_path": "assets/hemibrain/asset_35064f5bc579e1638d1e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_35ade4ab7fb8d27da9f6",
+      "archive_path": "assets/nucmm_z/asset_35ade4ab7fb8d27da9f6.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_36070decbb20ccc1678e",
+      "archive_path": "assets/syconn/asset_36070decbb20ccc1678e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_374b75d2ec922158fd09",
+      "archive_path": "assets/mitoemv2/asset_374b75d2ec922158fd09.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_397878456f67a8548961",
+      "archive_path": "assets/fib25/asset_397878456f67a8548961.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_3f7954dbe4df55b8f4c7",
+      "archive_path": "assets/microns_pinky/asset_3f7954dbe4df55b8f4c7.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_4052e4fb923c559e89c8",
+      "archive_path": "assets/microns_minnie/asset_4052e4fb923c559e89c8.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_4086112dc6056fae08fa",
+      "archive_path": "assets/microns_basil/asset_4086112dc6056fae08fa.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_4274914ccf88417baf14",
+      "archive_path": "assets/microns_pinky/asset_4274914ccf88417baf14.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_430308b479a752a84e16",
+      "archive_path": "assets/axonem/asset_430308b479a752a84e16.zip",
+      "sha256": "de422c540472fc202c38f1b8e05e54d37b79db6d20106f80b997d48d1b4f0b5c",
+      "status": "pending_publication",
+      "archive_bytes": 11833989
+    },
+    {
+      "asset_id": "asset_4358d75a4e3abab3aaed",
+      "archive_path": "assets/waspsyn/asset_4358d75a4e3abab3aaed.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_43c027d96b6c26b376f3",
+      "archive_path": "assets/waspsyn/asset_43c027d96b6c26b376f3.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_44629c54ead14381e3a1",
+      "archive_path": "assets/fib25/asset_44629c54ead14381e3a1.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_46015fcb006ee73de317",
+      "archive_path": "assets/nucmm_z/asset_46015fcb006ee73de317.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_4689f80616ba2e8a7d54",
+      "archive_path": "assets/hemibrain/asset_4689f80616ba2e8a7d54.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_476e1344f29943f69f75",
+      "archive_path": "assets/microns_minnie/asset_476e1344f29943f69f75.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_47abfd5dbad8022ac75d",
+      "archive_path": "assets/hemibrain/asset_47abfd5dbad8022ac75d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_487ed1fe31f22d05ee75",
+      "archive_path": "assets/microns_minnie/asset_487ed1fe31f22d05ee75.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_4a805f77befe9158263b",
+      "archive_path": "assets/waspsyn/asset_4a805f77befe9158263b.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_4ae7fd6463024f4c0139",
+      "archive_path": "assets/wtad/asset_4ae7fd6463024f4c0139.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_4b8055fc54b1189d5b88",
+      "archive_path": "assets/waspsyn/asset_4b8055fc54b1189d5b88.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_4ba80ea439e783e641b4",
+      "archive_path": "assets/axonem/asset_4ba80ea439e783e641b4.zip",
+      "sha256": "f9fa2ada8bc6cf8b2b60007394414fb517b5e7518f2a31ba0b0f407af740da06",
+      "status": "pending_publication",
+      "archive_bytes": 621494
+    },
+    {
+      "asset_id": "asset_4bf576561f6187286845",
+      "archive_path": "assets/syconn/asset_4bf576561f6187286845.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_4cc0804e36827035552b",
+      "archive_path": "assets/wtad/asset_4cc0804e36827035552b.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_4cf39c1f53f47beb56bd",
+      "archive_path": "assets/axonem/asset_4cf39c1f53f47beb56bd.zip",
+      "sha256": "635cbfa9730756f8b86da9bb3cc0809f8fb7d6c7837d71519a23153226396382",
+      "status": "pending_publication",
+      "archive_bytes": 11624245
+    },
+    {
+      "asset_id": "asset_4d7c3401f9d06fbae757",
+      "archive_path": "assets/waspsyn/asset_4d7c3401f9d06fbae757.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_4e20fbf909c3c45911aa",
+      "archive_path": "assets/syconn/asset_4e20fbf909c3c45911aa.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_4ebcfd2a06a4408a127b",
+      "archive_path": "assets/axonem/asset_4ebcfd2a06a4408a127b.zip",
+      "sha256": "065f64b9b845efdca86075e956a6eb52c8c71e18f35d917e90ac928eae9c440b",
+      "status": "pending_publication",
+      "archive_bytes": 11620504
+    },
+    {
+      "asset_id": "asset_4f59bd80edadb6d88b8a",
+      "archive_path": "assets/hemibrain/asset_4f59bd80edadb6d88b8a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_4f76739c40ec7eea07f5",
+      "archive_path": "assets/nucmm_z/asset_4f76739c40ec7eea07f5.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_5071295688ab6547f0ba",
+      "archive_path": "assets/mitoemv2/asset_5071295688ab6547f0ba.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_51a593b74e9fbfcf1540",
+      "archive_path": "assets/microns_minnie/asset_51a593b74e9fbfcf1540.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_51fb7fcbee070ab15f3b",
+      "archive_path": "assets/mitoemv2/asset_51fb7fcbee070ab15f3b.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_52d059ab12d0b14ca390",
+      "archive_path": "assets/syconn/asset_52d059ab12d0b14ca390.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_53a16708872ab7f2e807",
+      "archive_path": "assets/mitoemv2/asset_53a16708872ab7f2e807.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_5529c69cf98a6e872552",
+      "archive_path": "assets/syconn/asset_5529c69cf98a6e872552.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_579964d1d5b1e9e7cafa",
+      "archive_path": "assets/microns_basil/asset_579964d1d5b1e9e7cafa.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_586f3c01cf4211eebd82",
+      "archive_path": "assets/hemibrain/asset_586f3c01cf4211eebd82.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_59cfe9c5accdf049ad08",
+      "archive_path": "assets/nucmm_z/asset_59cfe9c5accdf049ad08.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_5a1087e03446e9738a26",
+      "archive_path": "assets/nucmm_z/asset_5a1087e03446e9738a26.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_5b79309ae32cef1e71a5",
+      "archive_path": "assets/ac3ac4_kasthuri/asset_5b79309ae32cef1e71a5.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_5ba19b20ce1a3e688190",
+      "archive_path": "assets/microns_minnie/asset_5ba19b20ce1a3e688190.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_5be0fd066370573ad85a",
+      "archive_path": "assets/microns_basil/asset_5be0fd066370573ad85a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_5d2e5fd157513ac14b26",
+      "archive_path": "assets/hemibrain/asset_5d2e5fd157513ac14b26.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_5dff16e5b83f15926c1a",
+      "archive_path": "assets/microns_minnie/asset_5dff16e5b83f15926c1a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_5e168c316487fdc36158",
+      "archive_path": "assets/microns_minnie/asset_5e168c316487fdc36158.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_5e978ba8cb02c38cb60d",
+      "archive_path": "assets/nucmm_z/asset_5e978ba8cb02c38cb60d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_5f029d3545de6eed388a",
+      "archive_path": "assets/wtad/asset_5f029d3545de6eed388a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_5fbba601cc5e5f4ed851",
+      "archive_path": "assets/axonem/asset_5fbba601cc5e5f4ed851.zip",
+      "sha256": "568e297ad2bc8355a1c6d7dcdbd2ed9b238132f212f1d79b8a9700e2e77ca3af",
+      "status": "pending_publication",
+      "archive_bytes": 839294
+    },
+    {
+      "asset_id": "asset_6360ac3132b78a06f32f",
+      "archive_path": "assets/syconn/asset_6360ac3132b78a06f32f.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_6383af1909a6961a98d5",
+      "archive_path": "assets/microns_minnie/asset_6383af1909a6961a98d5.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_63e4e3abccc2d30d4c6a",
+      "archive_path": "assets/waspsyn/asset_63e4e3abccc2d30d4c6a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_646145cb2b45a81c143b",
+      "archive_path": "assets/nucmm_z/asset_646145cb2b45a81c143b.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_6480832c0c4e6d518d70",
+      "archive_path": "assets/microns_basil/asset_6480832c0c4e6d518d70.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_64e53f432250444e0f32",
+      "archive_path": "assets/mitoemv2/asset_64e53f432250444e0f32.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_661a10e983c9760620a3",
+      "archive_path": "assets/wtad/asset_661a10e983c9760620a3.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_6d4797070e14d5db9433",
+      "archive_path": "assets/microns_minnie/asset_6d4797070e14d5db9433.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_6e4f6822b29b2b00256b",
+      "archive_path": "assets/ac3ac4_kasthuri/asset_6e4f6822b29b2b00256b.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_6e8571691b151fab1608",
+      "archive_path": "assets/mitoemv2/asset_6e8571691b151fab1608.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_6ec76cc9fac4dbd8a77e",
+      "archive_path": "assets/waspsyn/asset_6ec76cc9fac4dbd8a77e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_709353d7ca5870880179",
+      "archive_path": "assets/hemibrain/asset_709353d7ca5870880179.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_711fbf04be2cef6797b4",
+      "archive_path": "assets/nucmm_z/asset_711fbf04be2cef6797b4.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_713b471dbf3f387e5bc6",
+      "archive_path": "assets/nucmm_z/asset_713b471dbf3f387e5bc6.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_72fbd8f9a551a73c5a93",
+      "archive_path": "assets/syconn/asset_72fbd8f9a551a73c5a93.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_741d141224f336f17060",
+      "archive_path": "assets/microns_basil/asset_741d141224f336f17060.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_760e32df334eafd2c52a",
+      "archive_path": "assets/microns_basil/asset_760e32df334eafd2c52a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_773983300b18d21a24f4",
+      "archive_path": "assets/lucchi/asset_773983300b18d21a24f4.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_77ed9946e7c70096b201",
+      "archive_path": "assets/microns_pinky/asset_77ed9946e7c70096b201.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_79405873381c124058c7",
+      "archive_path": "assets/axonem/asset_79405873381c124058c7.zip",
+      "sha256": "4bc18d06278d50bcc93fb99bcd6d1050974134e56fdff0dca35eeb81e3e4b93a",
+      "status": "pending_publication",
+      "archive_bytes": 12989699
+    },
+    {
+      "asset_id": "asset_7b0bb76b1ff5993982d2",
+      "archive_path": "assets/mitoemv2/asset_7b0bb76b1ff5993982d2.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_7b5bbc1a6a0a398fd82a",
+      "archive_path": "assets/waspsyn/asset_7b5bbc1a6a0a398fd82a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_7cbe1d85a8647d2e90bb",
+      "archive_path": "assets/syconn/asset_7cbe1d85a8647d2e90bb.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_7dfa886a8331d29d7fe0",
+      "archive_path": "assets/nucmm_z/asset_7dfa886a8331d29d7fe0.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_7e427ef7e80eac64c677",
+      "archive_path": "assets/hemibrain/asset_7e427ef7e80eac64c677.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_7ea9684cd894269396d8",
+      "archive_path": "assets/waspsyn/asset_7ea9684cd894269396d8.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_802fce5f80310467ffdb",
+      "archive_path": "assets/microns_pinky/asset_802fce5f80310467ffdb.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_815f8d938c74d28a4487",
+      "archive_path": "assets/microns_minnie/asset_815f8d938c74d28a4487.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_81bfaf17bbc6dece5a1a",
+      "archive_path": "assets/nucmm_z/asset_81bfaf17bbc6dece5a1a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_82e8585926802cca1990",
+      "archive_path": "assets/lucchi/asset_82e8585926802cca1990.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_837dacf2c4328727ca9d",
+      "archive_path": "assets/microns_pinky/asset_837dacf2c4328727ca9d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_838541152624e30cde81",
+      "archive_path": "assets/nucmm_z/asset_838541152624e30cde81.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_83a56b6141048b48647f",
+      "archive_path": "assets/wtad/asset_83a56b6141048b48647f.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_83fe2130ca3f6e8a61b0",
+      "archive_path": "assets/microns_minnie/asset_83fe2130ca3f6e8a61b0.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_84d9a73c0dd502f29bad",
+      "archive_path": "assets/hemibrain/asset_84d9a73c0dd502f29bad.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_85f9ff4ebe6712311529",
+      "archive_path": "assets/hemibrain/asset_85f9ff4ebe6712311529.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_86af67190c7045f9d417",
+      "archive_path": "assets/nucmm_z/asset_86af67190c7045f9d417.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_86c7ae99a4639c4e73fa",
+      "archive_path": "assets/microns_minnie/asset_86c7ae99a4639c4e73fa.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_87695877341b5ae2223f",
+      "archive_path": "assets/microns_minnie/asset_87695877341b5ae2223f.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_882814dec3c07bb5fab8",
+      "archive_path": "assets/syconn/asset_882814dec3c07bb5fab8.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_899c53e811b124d97e74",
+      "archive_path": "assets/waspsyn/asset_899c53e811b124d97e74.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_8e9ce305c3b1c453d2c5",
+      "archive_path": "assets/syconn/asset_8e9ce305c3b1c453d2c5.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_8f817af1aa1a6d7ffa00",
+      "archive_path": "assets/nucmm_z/asset_8f817af1aa1a6d7ffa00.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_8feb61cb81d3563a1f37",
+      "archive_path": "assets/axonem/asset_8feb61cb81d3563a1f37.zip",
+      "sha256": "d7fd60bd6659355e249454bd8bc40bfb9848f47cf24e50d929732eda6b3aa059",
+      "status": "pending_publication",
+      "archive_bytes": 869178
+    },
+    {
+      "asset_id": "asset_915608ee3191995194de",
+      "archive_path": "assets/syconn/asset_915608ee3191995194de.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_91968b588ab80d8454d5",
+      "archive_path": "assets/nucmm_z/asset_91968b588ab80d8454d5.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_92c0e8f4895cf2f9e28d",
+      "archive_path": "assets/axonem/asset_92c0e8f4895cf2f9e28d.zip",
+      "sha256": "7c0c978f60a70bf9960a7585e3709171c83dd556e0d9587dd8055abd6e99b595",
+      "status": "pending_publication",
+      "archive_bytes": 12966860
+    },
+    {
+      "asset_id": "asset_95614e5a1fd69bb02fc7",
+      "archive_path": "assets/microns_minnie/asset_95614e5a1fd69bb02fc7.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_9656175855596a89f08a",
+      "archive_path": "assets/mitoemv1/asset_9656175855596a89f08a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_9bb8d623343acdf67e17",
+      "archive_path": "assets/nucmm_z/asset_9bb8d623343acdf67e17.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_9c0422a9606179f3131c",
+      "archive_path": "assets/syconn/asset_9c0422a9606179f3131c.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_9c1670cbcbac9e29c94b",
+      "archive_path": "assets/mitoemv2/asset_9c1670cbcbac9e29c94b.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_9c22aec31db1f569527e",
+      "archive_path": "assets/ac3ac4_kasthuri/asset_9c22aec31db1f569527e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_9fe5a12ad724210f18d2",
+      "archive_path": "assets/nucmm_z/asset_9fe5a12ad724210f18d2.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_9ff9a89da03c90c22ae4",
+      "archive_path": "assets/microns_minnie/asset_9ff9a89da03c90c22ae4.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_a19b52f03367256a682a",
+      "archive_path": "assets/syconn/asset_a19b52f03367256a682a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_a363113553de04b14f2e",
+      "archive_path": "assets/axonem/asset_a363113553de04b14f2e.zip",
+      "sha256": "b85854ca50c6c25e5f8b498e996a4fae7917bb84dffbe931faf9219004ddd067",
+      "status": "pending_publication",
+      "archive_bytes": 11169591
+    },
+    {
+      "asset_id": "asset_a3d0c8cb6f91e5196388",
+      "archive_path": "assets/microns_minnie/asset_a3d0c8cb6f91e5196388.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_a56c5e0bf9b513dc2ccd",
+      "archive_path": "assets/microns_minnie/asset_a56c5e0bf9b513dc2ccd.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_a6217ef14940aef7c25c",
+      "archive_path": "assets/axonem/asset_a6217ef14940aef7c25c.zip",
+      "sha256": "839e52f94524f563cf7d88f0e60b4ec6177e292fcea106b302f35ee6ba13bfd6",
+      "status": "pending_publication",
+      "archive_bytes": 842068
+    },
+    {
+      "asset_id": "asset_a75427f0152adbbf2d05",
+      "archive_path": "assets/axonem/asset_a75427f0152adbbf2d05.zip",
+      "sha256": "c2bcba84dee4468077084b8356284466706ca59e44d9dab51b1eac4c01e4c4fa",
+      "status": "pending_publication",
+      "archive_bytes": 12904235
+    },
+    {
+      "asset_id": "asset_a82346227b7237a49ba2",
+      "archive_path": "assets/mitoemv2/asset_a82346227b7237a49ba2.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_a86b1f04ae0ab4af6a7f",
+      "archive_path": "assets/microns_basil/asset_a86b1f04ae0ab4af6a7f.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_a8b18d70e5e7180c610f",
+      "archive_path": "assets/syconn/asset_a8b18d70e5e7180c610f.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_a9a5fdc93b3f81fa1110",
+      "archive_path": "assets/syconn/asset_a9a5fdc93b3f81fa1110.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_ab8918565b1b380e64ec",
+      "archive_path": "assets/nucmm_z/asset_ab8918565b1b380e64ec.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_abf57d402f08c9e866cd",
+      "archive_path": "assets/waspsyn/asset_abf57d402f08c9e866cd.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_acf0f3580e0ddeb5c260",
+      "archive_path": "assets/axonem/asset_acf0f3580e0ddeb5c260.zip",
+      "sha256": "a47381ef7cb1615cb26b7150440a80b9cf4e81fad1a1acd8151e0129efbfd8f4",
+      "status": "pending_publication",
+      "archive_bytes": 13070540
+    },
+    {
+      "asset_id": "asset_ae54334f0a7132d796c9",
+      "archive_path": "assets/axonem/asset_ae54334f0a7132d796c9.zip",
+      "sha256": "8d323671ec78bd9d48b017d393f01164c4ddc8a4dca14bd1bcc9b0462a16a0fb",
+      "status": "pending_publication",
+      "archive_bytes": 12937160
+    },
+    {
+      "asset_id": "asset_aeb85e87ef3ec98dc577",
+      "archive_path": "assets/hemibrain/asset_aeb85e87ef3ec98dc577.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_af580e6fcef1917c630e",
+      "archive_path": "assets/hemibrain/asset_af580e6fcef1917c630e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_af7669b2b7373a124bf6",
+      "archive_path": "assets/mitoemv2/asset_af7669b2b7373a124bf6.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_afb0260dabce778748f8",
+      "archive_path": "assets/microns_minnie/asset_afb0260dabce778748f8.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_b134883188c7079e76dc",
+      "archive_path": "assets/mitoemv2/asset_b134883188c7079e76dc.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_b17c3edeb1c67b46f423",
+      "archive_path": "assets/microns_pinky/asset_b17c3edeb1c67b46f423.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_b2147a60f36a632f57dc",
+      "archive_path": "assets/syconn/asset_b2147a60f36a632f57dc.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_b394210a829998d4972a",
+      "archive_path": "assets/hemibrain/asset_b394210a829998d4972a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_b5574efabd10a2acb552",
+      "archive_path": "assets/microns_pinky/asset_b5574efabd10a2acb552.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_b5910fc2bace7c7db991",
+      "archive_path": "assets/wtad/asset_b5910fc2bace7c7db991.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_b78cbfd4df1f9b84cdf4",
+      "archive_path": "assets/syconn/asset_b78cbfd4df1f9b84cdf4.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_b7ddb3d20abd3eb45a9f",
+      "archive_path": "assets/microns_pinky/asset_b7ddb3d20abd3eb45a9f.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_b81e8dd9a45e1f56e763",
+      "archive_path": "assets/nucmm_z/asset_b81e8dd9a45e1f56e763.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_b8f5f4867357878642e0",
+      "archive_path": "assets/hemibrain/asset_b8f5f4867357878642e0.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_b957ce163b92b55d618c",
+      "archive_path": "assets/mitoemv2/asset_b957ce163b92b55d618c.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_ba41cea9ed7c7e7c6c17",
+      "archive_path": "assets/syconn/asset_ba41cea9ed7c7e7c6c17.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_bad17b0c1a782df768d6",
+      "archive_path": "assets/syconn/asset_bad17b0c1a782df768d6.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_bb3dbb315cf9e6de57a9",
+      "archive_path": "assets/syconn/asset_bb3dbb315cf9e6de57a9.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_be3e5a8e8d32d26069b1",
+      "archive_path": "assets/syconn/asset_be3e5a8e8d32d26069b1.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_c05ad1ec151e8cc9033c",
+      "archive_path": "assets/microns_minnie/asset_c05ad1ec151e8cc9033c.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_c1d4fc99abe18df4b9e6",
+      "archive_path": "assets/hemibrain/asset_c1d4fc99abe18df4b9e6.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_c2126acd9bf582c3c29e",
+      "archive_path": "assets/mitoemv2/asset_c2126acd9bf582c3c29e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_c23356088c53203c7728",
+      "archive_path": "assets/cremi/asset_c23356088c53203c7728.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_c26b865edb38132bff1a",
+      "archive_path": "assets/nucmm_z/asset_c26b865edb38132bff1a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_c485cd263c829a012f0d",
+      "archive_path": "assets/nucmm_z/asset_c485cd263c829a012f0d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_c743a1b48f479586d784",
+      "archive_path": "assets/lucchi/asset_c743a1b48f479586d784.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_c82be01fbb34e99bada7",
+      "archive_path": "assets/nucmm_z/asset_c82be01fbb34e99bada7.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_c861c5555736280310a2",
+      "archive_path": "assets/syconn/asset_c861c5555736280310a2.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_c8a35bd9d7e18104dae9",
+      "archive_path": "assets/axonem/asset_c8a35bd9d7e18104dae9.zip",
+      "sha256": "22e367fbb522bb193695cf81251c1cf614dd8f9be2da11039258a90438c8a5d4",
+      "status": "pending_publication",
+      "archive_bytes": 11541533
+    },
+    {
+      "asset_id": "asset_c8cc31359020b08372a6",
+      "archive_path": "assets/nucmm_z/asset_c8cc31359020b08372a6.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_c91097a4a9fce9b75797",
+      "archive_path": "assets/microns_basil/asset_c91097a4a9fce9b75797.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_ca05a5effcedad92742a",
+      "archive_path": "assets/waspsyn/asset_ca05a5effcedad92742a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_caad1212bfb3682273a6",
+      "archive_path": "assets/microns_minnie/asset_caad1212bfb3682273a6.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_cb4bf18126db01edca73",
+      "archive_path": "assets/syconn/asset_cb4bf18126db01edca73.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_cc28bba1384589977609",
+      "archive_path": "assets/microns_minnie/asset_cc28bba1384589977609.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_ccb30de255963f730fdf",
+      "archive_path": "assets/microns_basil/asset_ccb30de255963f730fdf.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_cccf8325ffbbeb26d480",
+      "archive_path": "assets/fib25/asset_cccf8325ffbbeb26d480.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_cd098d511d45f688ac71",
+      "archive_path": "assets/nucmm_z/asset_cd098d511d45f688ac71.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_cda3919132cf576ad54f",
+      "archive_path": "assets/nucmm_z/asset_cda3919132cf576ad54f.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_ce01ea667afcfa2e142d",
+      "archive_path": "assets/fib25/asset_ce01ea667afcfa2e142d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_ce2912fa0ad3cfd362ce",
+      "archive_path": "assets/mitoemv2/asset_ce2912fa0ad3cfd362ce.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_cf5e74126db0015a1b35",
+      "archive_path": "assets/syconn/asset_cf5e74126db0015a1b35.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_d1f5b8c5a1dfea9ac8b7",
+      "archive_path": "assets/mitoemv2/asset_d1f5b8c5a1dfea9ac8b7.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_d302f94eeac14c9e5bd6",
+      "archive_path": "assets/waspsyn/asset_d302f94eeac14c9e5bd6.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_d3052c40dc6adff3b7d3",
+      "archive_path": "assets/cremi/asset_d3052c40dc6adff3b7d3.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_d4a74b399dec832a4fe1",
+      "archive_path": "assets/syconn/asset_d4a74b399dec832a4fe1.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_d5187102075c1b81f18e",
+      "archive_path": "assets/nucmm_z/asset_d5187102075c1b81f18e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_d64b95e06f76817e5f98",
+      "archive_path": "assets/nucmm_z/asset_d64b95e06f76817e5f98.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_d7b2118d4f75c8f4971e",
+      "archive_path": "assets/syconn/asset_d7b2118d4f75c8f4971e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_d81ba044ec572a6892df",
+      "archive_path": "assets/mitoemv2/asset_d81ba044ec572a6892df.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_d9e10fa0955c65340d8f",
+      "archive_path": "assets/mitoemv1/asset_d9e10fa0955c65340d8f.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_d9ee9c04e968918024c5",
+      "archive_path": "assets/axonem/asset_d9ee9c04e968918024c5.zip",
+      "sha256": "3114579c5455b2385c8fca2e2ed57280d1ea03e1cfce1e2b5c6809e1bd254dab",
+      "status": "pending_publication",
+      "archive_bytes": 905676
+    },
+    {
+      "asset_id": "asset_dbfedf46fe223e9956a7",
+      "archive_path": "assets/waspsyn/asset_dbfedf46fe223e9956a7.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_dc2c4d41e2094509abf6",
+      "archive_path": "assets/syconn/asset_dc2c4d41e2094509abf6.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_df7b26178ac713f51223",
+      "archive_path": "assets/waspsyn/asset_df7b26178ac713f51223.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_dfdcc90dab50f6215d4c",
+      "archive_path": "assets/nucmm_z/asset_dfdcc90dab50f6215d4c.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_e03b4e509c78d8ad31bc",
+      "archive_path": "assets/cremi/asset_e03b4e509c78d8ad31bc.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_e0763f9973db481271ff",
+      "archive_path": "assets/microns_basil/asset_e0763f9973db481271ff.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_e0921cc1d316c0b57c32",
+      "archive_path": "assets/mitoemv2/asset_e0921cc1d316c0b57c32.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_e0bf9e383e754703209a",
+      "archive_path": "assets/microns_pinky/asset_e0bf9e383e754703209a.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_e0f91abb8d5d25d9f3b3",
+      "archive_path": "assets/microns_minnie/asset_e0f91abb8d5d25d9f3b3.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_e10139a8d3f5dbfc98c9",
+      "archive_path": "assets/microns_basil/asset_e10139a8d3f5dbfc98c9.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_e17e2adcff2e49c4e48d",
+      "archive_path": "assets/waspsyn/asset_e17e2adcff2e49c4e48d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_e3ea55b5b3281395eb6d",
+      "archive_path": "assets/microns_minnie/asset_e3ea55b5b3281395eb6d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_e4d295a086c88a7748e5",
+      "archive_path": "assets/microns_basil/asset_e4d295a086c88a7748e5.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_e4fe8d62cf1ea11b85d0",
+      "archive_path": "assets/microns_pinky/asset_e4fe8d62cf1ea11b85d0.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_e7581cc78fa1a657f6bf",
+      "archive_path": "assets/mitoemv2/asset_e7581cc78fa1a657f6bf.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_eafb5e39c3831c39ac23",
+      "archive_path": "assets/mitoemv2/asset_eafb5e39c3831c39ac23.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_ec69b52b88d4d9fb089e",
+      "archive_path": "assets/waspsyn/asset_ec69b52b88d4d9fb089e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_ecc72c0a3d669469db5e",
+      "archive_path": "assets/microns_minnie/asset_ecc72c0a3d669469db5e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_ecd0c1f27c14e9d620f6",
+      "archive_path": "assets/syconn/asset_ecd0c1f27c14e9d620f6.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_ecff70050e646221874c",
+      "archive_path": "assets/ac3ac4_kasthuri/asset_ecff70050e646221874c.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_ee6d99e2e73fb9c8ce3d",
+      "archive_path": "assets/nucmm_z/asset_ee6d99e2e73fb9c8ce3d.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_eed9acd9f1a3116bea8f",
+      "archive_path": "assets/axonem/asset_eed9acd9f1a3116bea8f.zip",
+      "sha256": "5f1342ba23b7b234eedcf516055d90c75ef6540f9e1fd8c4097c2cb01b1d21c5",
+      "status": "pending_publication",
+      "archive_bytes": 811595
+    },
+    {
+      "asset_id": "asset_ef057842f917e8e2c332",
+      "archive_path": "assets/microns_minnie/asset_ef057842f917e8e2c332.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_ef172b00a0749d41b3d4",
+      "archive_path": "assets/microns_minnie/asset_ef172b00a0749d41b3d4.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_f2352ce5665f90013f01",
+      "archive_path": "assets/microns_minnie/asset_f2352ce5665f90013f01.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_f29e709b4001604456c0",
+      "archive_path": "assets/syconn/asset_f29e709b4001604456c0.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_f2cf36ba659c2e6c5e49",
+      "archive_path": "assets/axonem/asset_f2cf36ba659c2e6c5e49.zip",
+      "sha256": "4aa2d20efe29d9535e25cb546a7756ad1eb169541250c3854205761d265a9689",
+      "status": "pending_publication",
+      "archive_bytes": 11825403
+    },
+    {
+      "asset_id": "asset_f2ee27a8d82fa8a76815",
+      "archive_path": "assets/syconn/asset_f2ee27a8d82fa8a76815.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_f3d908a3516a5be709df",
+      "archive_path": "assets/microns_basil/asset_f3d908a3516a5be709df.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_f40fcd1a8081429d0751",
+      "archive_path": "assets/syconn/asset_f40fcd1a8081429d0751.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_f48bf3a934c125d29908",
+      "archive_path": "assets/axonem/asset_f48bf3a934c125d29908.zip",
+      "sha256": "d67d190e4ff46f8dfc63fce1e822b17db207857f41c4ac2d628ceca482b08551",
+      "status": "pending_publication",
+      "archive_bytes": 12804331
+    },
+    {
+      "asset_id": "asset_f4c78630fd0a21862c5f",
+      "archive_path": "assets/microns_basil/asset_f4c78630fd0a21862c5f.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_f6028f68e4fa897a12ce",
+      "archive_path": "assets/mitoemv2/asset_f6028f68e4fa897a12ce.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_f66189c14af7a7021e10",
+      "archive_path": "assets/microns_minnie/asset_f66189c14af7a7021e10.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_f69adcc3a2e3a8a743db",
+      "archive_path": "assets/nucmm_z/asset_f69adcc3a2e3a8a743db.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_f7c480a514a82d57c9fd",
+      "archive_path": "assets/syconn/asset_f7c480a514a82d57c9fd.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_f8ed1e12892a1ce238cd",
+      "archive_path": "assets/waspsyn/asset_f8ed1e12892a1ce238cd.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_fb3b89d281a93189910c",
+      "archive_path": "assets/fib25/asset_fb3b89d281a93189910c.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_fb6a534b6ecb9547ba9e",
+      "archive_path": "assets/axonem/asset_fb6a534b6ecb9547ba9e.zip",
+      "sha256": "fdeff659752ec048797343f80ddf409361e577085cf560060744f3fbe997df4e",
+      "status": "pending_publication",
+      "archive_bytes": 13028768
+    },
+    {
+      "asset_id": "asset_fb6fc8e47533a398bdf5",
+      "archive_path": "assets/microns_minnie/asset_fb6fc8e47533a398bdf5.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_fc45a1344a7e25279534",
+      "archive_path": "assets/nucmm_z/asset_fc45a1344a7e25279534.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_fc82c1217c137cb11226",
+      "archive_path": "assets/nucmm_z/asset_fc82c1217c137cb11226.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_fc934f6f12b90a657ff4",
+      "archive_path": "assets/nucmm_z/asset_fc934f6f12b90a657ff4.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_fd62f611c7a5f0212e1e",
+      "archive_path": "assets/mitoemv2/asset_fd62f611c7a5f0212e1e.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_fed24703f18d2e99b3b7",
+      "archive_path": "assets/waspsyn/asset_fed24703f18d2e99b3b7.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    },
+    {
+      "asset_id": "asset_fee3afde3c6ccaf68b47",
+      "archive_path": "assets/mitoemv2/asset_fee3afde3c6ccaf68b47.zip",
+      "sha256": null,
+      "status": "pending_publication"
+    }
+  ]
+}

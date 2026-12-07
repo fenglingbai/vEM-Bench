@@ -1,0 +1,101 @@
+tasks:
+- task_id: nucmm_z_nuclei_instance_segmentation_001
+  category: full_supervised_instance_segmentation
+  input:
+    query: Train a model using the raw images and nucleus instance annotations of
+      the NucMM-Z training volumes; training/validation patches may be split within
+      the training volumes. Then perform 3D nucleus instance segmentation using only
+      the test-volume raw images. Also report the number of reconstructed nuclei (the
+      number of distinct instance labels) as a scalar result. Do not access or use
+      nucleus labels from the test volumes.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+      voxel_size_provenance: ZYX calibration in nanometers; the arrays are not resampled.
+    support_volumes:
+    - volume: z_0000_0576_0768
+      raw_path: data/nucmm_z/raw.zarr/z_0000_0576_0768/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0000_0576_0768/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0000_0640_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0000_0640_0832/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0000_0640_0832/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0000_0640_0896
+      raw_path: data/nucmm_z/raw.zarr/z_0000_0640_0896/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0000_0640_0896/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0000_0704_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0000_0704_0832/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0000_0704_0832/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0064_0384_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0064_0384_0832/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0064_0384_0832/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    query_volumes:
+    - volume: z_0256_0384_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0256_0384_0832/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    validation_policy: support_volumes_internal_split_only
+    volume_role_policy: only support_volumes labels are Agent-visible; query-volume
+      label is private and forbidden
+  submission:
+    format: zarr_instance_volume_with_scalar_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 64
+    - 64
+    - 64
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; positive integer values identify nuclei instances.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    required_answer_fields:
+    - instance_count
+    answer_field_schema:
+      instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

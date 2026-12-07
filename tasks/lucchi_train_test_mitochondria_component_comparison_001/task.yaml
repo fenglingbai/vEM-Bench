@@ -1,0 +1,113 @@
+tasks:
+- task_id: lucchi_train_test_mitochondria_component_comparison_001
+  category: end_to_end_binary_component_morphometry
+  input:
+    query: Train a model using the Lucchi++ train raw image and mitochondrial semantic
+      annotations. Use the same fixed model to reconstruct binary mitochondrial masks
+      for train and test separately. Convert both predicted masks into components
+      using 26-connectivity. Report volume, surface-area, and axis-length distributions
+      and a KS test, and explain that train/test are not biological treatment groups.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+    support_volumes:
+    - volume: train
+      raw_path: data/lucchi/raw.zarr/train/0
+      annotation_path: data/lucchi/training_labels.zarr/mitochondria/train/0
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+    query_volumes:
+    - volume: test
+      raw_path: data/lucchi/raw.zarr/test/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+  submission:
+    format: binary_prediction_bundle_with_scientific_analysis
+    required_prediction_keys:
+    - train
+    - test
+    required_shape:
+    - 165
+    - 768
+    - 1024
+    required_answer_fields:
+    - train_volume_um3_list
+    - test_volume_um3_list
+    - train_surface_area_um2_list
+    - test_surface_area_um2_list
+    - ks_statistic
+    - ks_pvalue
+    - biological_inference_verdict
+    prediction_value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      background_value: 0
+    answer_field_schema:
+      train_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      test_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      train_surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      test_surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      ks_statistic:
+        type: nullable_number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+      ks_pvalue:
+        type: nullable_number
+        minimum: 0
+        maximum: 1
+        unit: probability
+      biological_inference_verdict:
+        type: string
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+    reported_statistic_protocol:
+      bindings:
+      - answer_path: ks_statistic
+        first_list: train_volume_um3_list
+        second_list: test_volume_um3_list
+        statistic: ks_statistic
+      - answer_path: ks_pvalue
+        first_list: train_volume_um3_list
+        second_list: test_volume_um3_list
+        statistic: ks_pvalue
+      KS: two_sided_method_auto
+      Mann_Whitney_U: two_sided_method_auto_use_continuity_true
+      Welch: two_sided_equal_var_false
+      undefined: null_for_empty_or_insufficient_or_nonfinite_test_result
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+  version: 1.0.0
+  language: en

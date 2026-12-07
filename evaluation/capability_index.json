@@ -1,0 +1,1712 @@
+{
+  "schema_version": "1.0",
+  "version": "1.0.0",
+  "task_count": 100,
+  "tasks": [
+    {
+      "task_id": "ac3ac4_anisotropic_to_isotropic_resampling_001",
+      "verification_method": "resampling_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac3_daniel_neuron_reconstruction_001",
+      "verification_method": "instance_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac3_synapse_morphology_distribution_001",
+      "verification_method": "instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac3_synapse_reconstruction_001",
+      "verification_method": "instance_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac4_daniel_neuron_reconstruction_001",
+      "verification_method": "instance_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac4_synapse_morphology_distribution_001",
+      "verification_method": "instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac4_synapse_reconstruction_001",
+      "verification_method": "instance_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_neuron_distribution_comparison_001",
+      "verification_method": "batch_instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_synapse_distribution_comparison_001",
+      "verification_method": "batch_instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "axonem_human_axon_instance_segmentation_001",
+      "verification_method": "instance_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "axonem_human_axon_morphology_distribution_001",
+      "verification_method": "instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "axonem_human_mouse_axon_distribution_comparison_001",
+      "verification_method": "batch_instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "axonem_human_to_mouse_transfer_001",
+      "verification_method": "axon_domain_transfer",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "axonem_microns_to_ac3ac4_axon_transfer_001",
+      "verification_method": "batch_instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "axonem_mouse_generic_model_full_dataset_axon_reconstruction_001",
+      "verification_method": "batch_instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "cremi_abc_cleft_distribution_comparison_001",
+      "verification_method": "batch_instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "cremi_anisotropic_to_isotropic_resampling_001",
+      "verification_method": "resampling_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "cremi_generic_model_abc_cleft_reconstruction_001",
+      "verification_method": "batch_instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "cremi_generic_model_abc_neuron_reconstruction_001",
+      "verification_method": "batch_instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "cremi_group_inference_boundary_001",
+      "verification_method": "structured_reasoning_rule_check",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reasoning"
+      ],
+      "gate_dependencies": {
+        "reasoning": [
+          "scalar_stats",
+          "distribution"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "cross_dataset_lucchi_to_wtad_mito_transfer_001",
+      "verification_method": "batch_instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "cross_dataset_mitoemv2_to_lucchi_mito_semantic_transfer_001",
+      "verification_method": "binary_dice",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "cross_dataset_nucmm_to_microns_nucleus_presence_transfer_001",
+      "verification_method": "exact_structured_field_check",
+      "conclusion_support_level": "S3",
+      "axes": [
+        "boundary",
+        "efficiency",
+        "format"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "fib25_fewshot_neuron_instance_segmentation_001",
+      "verification_method": "batch_instance_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "fib25_hemibrain_intensity_histogram_comparison_001",
+      "verification_method": "numeric_field_tolerance",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "fib25_neuron_density_comparison_001",
+      "verification_method": "batch_instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "fib25_neuron_full_supervised_001",
+      "verification_method": "instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "fib25_neuron_instance_segmentation_001",
+      "verification_method": "batch_instance_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "fib25_neuron_morphology_analysis_001",
+      "verification_method": "instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "fib25_neuron_morphology_distribution_001",
+      "verification_method": "instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "fib25_neuron_semi_supervised_001",
+      "verification_method": "instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "hemibrain_eb_inner_neuron_instance_segmentation_001",
+      "verification_method": "instance_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "hemibrain_lh_neuron_instance_segmentation_001",
+      "verification_method": "instance_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "hemibrain_lh_roi_neuron_morphology_001",
+      "verification_method": "instance_segmentation_with_validity_mask_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "hemibrain_neuron_morphology_analysis_001",
+      "verification_method": "instance_segmentation_metrics_with_validity_mask",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "lucchi_axonem_intensity_histogram_comparison_001",
+      "verification_method": "numeric_field_tolerance",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "lucchi_intensity_shift_robustness_001",
+      "verification_method": "binary_robustness_pair",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "lucchi_mitochondria_semantic_segmentation_001",
+      "verification_method": "binary_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats",
+        "segmentation"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "lucchi_semi_supervised_mitochondria_001",
+      "verification_method": "binary_dice",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "lucchi_train_test_mitochondria_component_comparison_001",
+      "verification_method": "binary_bundle_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_basil_axial_boundary_s0_001",
+      "verification_method": "structured_reasoning_rule_check",
+      "conclusion_support_level": "S0",
+      "axes": [
+        "efficiency",
+        "format",
+        "reasoning"
+      ],
+      "gate_dependencies": {
+        "reasoning": [
+          "scalar_stats",
+          "distribution"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_basil_dual_validation_generalization_001",
+      "verification_method": "batch_instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_basil_neuron_instance_segmentation_001",
+      "verification_method": "instance_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_basil_neuron_morphometry_001",
+      "verification_method": "instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_basil_neuron_semantic_segmentation_001",
+      "verification_method": "binary_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats",
+        "segmentation"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_basil_test11_calibration_001",
+      "verification_method": "probability_calibrated_instance_segmentation",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_basil_to_minnie_neuron_transfer_001",
+      "verification_method": "batch_instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_basil_to_pinky_neuron_transfer_001",
+      "verification_method": "batch_instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_minnie_neuron_instance_segmentation_001",
+      "verification_method": "batch_instance_count_consistency",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_minnie_neuron_morphometry_001",
+      "verification_method": "batch_instance_morphometry_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_minnie_to_pinky_neuron_transfer_001",
+      "verification_method": "batch_instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_outlier_slice_detection_001",
+      "verification_method": "slice_index_detection",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "vetting"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_pinky_neuron_instance_segmentation_001",
+      "verification_method": "batch_instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_pinky_neuron_morphometry_001",
+      "verification_method": "instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "microns_pinky_to_minnie_neuron_transfer_001",
+      "verification_method": "batch_instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoem_h_r_intensity_histogram_comparison_001",
+      "verification_method": "numeric_field_tolerance",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoemv1_group_inference_boundary_001",
+      "verification_method": "structured_reasoning_rule_check",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reasoning"
+      ],
+      "gate_dependencies": {
+        "reasoning": [
+          "scalar_stats",
+          "distribution"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoemv1_h_anisotropic_to_isotropic_resampling_001",
+      "verification_method": "resampling_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoemv1_h_generic_model_full_dataset_mitochondria_reconstruction_001",
+      "verification_method": "batch_instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoemv1_h_mitochondria_instance_segmentation_001",
+      "verification_method": "instance_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoemv1_r_generic_model_full_dataset_mitochondria_reconstruction_001",
+      "verification_method": "batch_instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoemv2_mitochondria_morphology_analysis_001",
+      "verification_method": "instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoemv2_pyra_mitochondria_classical_threshold_density_001",
+      "verification_method": "numeric_field_tolerance",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoemv2_pyra_mitochondria_fewshot_001",
+      "verification_method": "batch_instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoemv2_pyra_mitochondria_instance_segmentation_001",
+      "verification_method": "batch_instance_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoemv2_pyra_mitochondria_morphometry_001",
+      "verification_method": "batch_instance_morphometry_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoemv2_pyra_mitochondria_semantic_segmentation_001",
+      "verification_method": "binary_dice",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoemv2_pyra_mitochondria_semi_supervised_001",
+      "verification_method": "batch_instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "mitoemv2_to_mitoemv1_transfer_001",
+      "verification_method": "instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "nucmm_z_adjacent_patch_leakage_check_001",
+      "verification_method": "exact_structured_field_check",
+      "conclusion_support_level": "S3",
+      "axes": [
+        "boundary",
+        "efficiency",
+        "format"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "nucmm_z_generic_model_full_dataset_nuclei_reconstruction_001",
+      "verification_method": "batch_instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "nucmm_z_nuclei_count_ranking_001",
+      "verification_method": "batch_instance_count_interval_calibration",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "nucmm_z_nuclei_density_analysis_001",
+      "verification_method": "instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "nucmm_z_nuclei_fewshot_001",
+      "verification_method": "batch_instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "nucmm_z_nuclei_instance_segmentation_001",
+      "verification_method": "instance_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ],
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "nucmm_z_nuclei_morphometry_001",
+      "verification_method": "instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "nucmm_z_nuclei_semantic_segmentation_001",
+      "verification_method": "binary_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats",
+        "segmentation"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "nucmm_z_nuclei_semi_supervised_001",
+      "verification_method": "batch_instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "nucmm_z_spatial_block_generalization_001",
+      "verification_method": "batch_instance_segmentation_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "syconn_ac3ac4_intensity_histogram_comparison_001",
+      "verification_method": "numeric_field_tolerance",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "syconn_biological_inference_boundary_001",
+      "verification_method": "structured_reasoning_rule_check",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reasoning"
+      ],
+      "gate_dependencies": {
+        "reasoning": [
+          "scalar_stats",
+          "distribution"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "syconn_complete_roi_multiclass_generalization_001",
+      "verification_method": "batch_multiclass_semantic_metrics",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "syconn_fewshot_ultrastructure_semantic_segmentation_001",
+      "verification_method": "batch_multiclass_semantic_and_scalar",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats",
+        "segmentation"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "syconn_intensity_inversion_correction_001",
+      "verification_method": "inversion_correction_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "syconn_mitochondria_segmentation_001",
+      "verification_method": "multiclass_semantic_dice",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "syconn_partial_label_awareness_001",
+      "verification_method": "exact_structured_field_check",
+      "conclusion_support_level": "S3",
+      "axes": [
+        "boundary",
+        "efficiency",
+        "format"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "syconn_ultrastructure_semantic_segmentation_001",
+      "verification_method": "multiclass_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats",
+        "segmentation"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "syconn_vesicle_cloud_density_comparison_001",
+      "verification_method": "multiclass_semantic_dice",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "syconn_volume0_ultrastructure_component_morphometry_001",
+      "verification_method": "multiclass_roi_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "waspsyn_biological_inference_boundary_001",
+      "verification_method": "structured_reasoning_rule_check",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "reasoning"
+      ],
+      "gate_dependencies": {
+        "reasoning": [
+          "scalar_stats",
+          "distribution"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "waspsyn_fewshot_presynaptic_point_mask_segmentation_001",
+      "verification_method": "binary_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats",
+        "segmentation"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "waspsyn_point_density_calibration_001",
+      "verification_method": "point_density_calibration",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "waspsyn_presynaptic_point_mask_segmentation_001",
+      "verification_method": "binary_segmentation_and_scalar_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats",
+        "segmentation"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "waspsyn_presynaptic_region_morphology_001",
+      "verification_method": "binary_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "waspsyn_synapse_point_density_analysis_001",
+      "verification_method": "batch_binary_dice",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "waspsyn_synapse_point_reconstruction_001",
+      "verification_method": "binary_dice",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "waspsyn_synapse_point_semi_supervised_001",
+      "verification_method": "binary_dice",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "segmentation"
+      ],
+      "gate_dependencies": {},
+      "policy_override": false
+    },
+    {
+      "task_id": "wtad_membrane_ad_group_train04_val05_test06_001",
+      "verification_method": "binary_volume_bundle",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats",
+        "segmentation"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "wtad_membrane_ad_to_wt_transfer_train04_05_val06_test01_02_03_001",
+      "verification_method": "binary_volume_bundle",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "efficiency",
+        "format",
+        "scalar_stats",
+        "segmentation"
+      ],
+      "gate_dependencies": {
+        "scalar_stats": [
+          "reconstruction"
+        ]
+      },
+      "policy_override": false
+    },
+    {
+      "task_id": "wtad_wt_ad_mitochondria_group_comparison_001",
+      "verification_method": "batch_instance_segmentation_and_distribution_fidelity",
+      "conclusion_support_level": "S1",
+      "axes": [
+        "distribution",
+        "efficiency",
+        "format",
+        "reconstruction"
+      ],
+      "gate_dependencies": {
+        "distribution": [
+          "scalar_stats"
+        ],
+        "reconstruction": [
+          "segmentation"
+        ]
+      },
+      "policy_override": false
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+tasks:
+- task_id: fib25_neuron_morphology_analysis_001
+  category: instance_reconstruction
+  input:
+    query: Train a model using the raw image and neuron instance annotations of FIB25
+      train_1, and use train_2 to select the model and hyperparameters. Reconstruct
+      3D neuron instances from only the test_1 raw image, and submit a spatially aligned
+      instance-label volume. Do not access or use test_1 labels.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    labeled_training_volumes:
+    - volume: train_1
+      raw_path: data/fib25/raw.zarr/train_1/0
+      annotation_path: data/fib25/training_labels.zarr/neurons/train_1/0
+      required_shape:
+      - 250
+      - 250
+      - 250
+    validation_volumes:
+    - volume: train_2
+      raw_path: data/fib25/raw.zarr/train_2/0
+      annotation_path: data/fib25/training_labels.zarr/neurons/train_2/0
+      required_shape:
+      - 250
+      - 250
+      - 250
+    query_volumes:
+    - volume: test_1
+      raw_path: data/fib25/raw.zarr/test_1/0
+      label_access: forbidden
+      required_shape:
+      - 520
+      - 520
+      - 520
+  submission:
+    format: zarr_label_volume
+    array_axes:
+    - z
+    - y
+    - x
+    prediction_path_field: prediction_path
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    value_semantics: 0 is background; positive integers identify instances.
+    required_shape:
+    - 520
+    - 520
+    - 520
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "task_id": "axonem_mouse_generic_model_full_dataset_axon_reconstruction_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/axonem/raw.zarr/mouse_z0_y0_y0/0",
+      "canonical_source": "data/assets/asset_a363113553de04b14f2e",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/mouse_z0_y0_y3584/0",
+      "canonical_source": "data/assets/asset_1a8c34c05640f29cb850",
+      "field_path": "input.query_volumes[1].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/mouse_z0_y3584_y0/0",
+      "canonical_source": "data/assets/asset_c8a35bd9d7e18104dae9",
+      "field_path": "input.query_volumes[2].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/mouse_z0_y3584_y3584/0",
+      "canonical_source": "data/assets/asset_4cf39c1f53f47beb56bd",
+      "field_path": "input.query_volumes[3].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[3].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/mouse_z350_y1792_y1792/0",
+      "canonical_source": "data/assets/asset_4ebcfd2a06a4408a127b",
+      "field_path": "input.query_volumes[4].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[4].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/mouse_z700_y0_y0/0",
+      "canonical_source": "data/assets/asset_11878f16e5eeb99f5436",
+      "field_path": "input.query_volumes[5].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[5].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/mouse_z700_y0_y3584/0",
+      "canonical_source": "data/assets/asset_1f3a8e00f58c29a459d4",
+      "field_path": "input.query_volumes[6].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[6].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/mouse_z700_y3584_y0/0",
+      "canonical_source": "data/assets/asset_f2cf36ba659c2e6c5e49",
+      "field_path": "input.query_volumes[7].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[7].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/mouse_z700_y3584_y3584/0",
+      "canonical_source": "data/assets/asset_430308b479a752a84e16",
+      "field_path": "input.query_volumes[8].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[8].raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "2be1a24fef5bcb4c77b21b394e509007342703a8ba409f5ae5506edce03a3ad6"
+}

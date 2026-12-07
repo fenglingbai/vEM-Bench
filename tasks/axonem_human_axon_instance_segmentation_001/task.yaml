@@ -1,0 +1,113 @@
+tasks:
+- task_id: axonem_human_axon_instance_segmentation_001
+  category: full_supervised_instance_segmentation
+  input:
+    query: Train a model from scratch using the six declared crops with axon instance
+      annotations in the AxonEM human domain. Use only the independent validation
+      crop to select the model and hyperparameters. Reconstruct 3D axon instances
+      using only the human_z0_y0_y0 raw image; do not access the target crop labels.
+      Also report the number of reconstructed axons in this crop (the number of distinct
+      instance labels) as a scalar result.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    labeled_training_volumes:
+    - volume: human_z0_y0_y3584
+      raw_path: data/axonem/raw.zarr/human_z0_y0_y3584/0
+      annotation_path: data/axonem/training_labels.zarr/axons/human_z0_y0_y3584/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: human_z0_y3584_y0
+      raw_path: data/axonem/raw.zarr/human_z0_y3584_y0/0
+      annotation_path: data/axonem/training_labels.zarr/axons/human_z0_y3584_y0/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: human_z0_y3584_y3584
+      raw_path: data/axonem/raw.zarr/human_z0_y3584_y3584/0
+      annotation_path: data/axonem/training_labels.zarr/axons/human_z0_y3584_y3584/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: human_z950_y0_y0
+      raw_path: data/axonem/raw.zarr/human_z950_y0_y0/0
+      annotation_path: data/axonem/training_labels.zarr/axons/human_z950_y0_y0/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: human_z950_y0_y3584
+      raw_path: data/axonem/raw.zarr/human_z950_y0_y3584/0
+      annotation_path: data/axonem/training_labels.zarr/axons/human_z950_y0_y3584/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: human_z950_y3584_y0
+      raw_path: data/axonem/raw.zarr/human_z950_y3584_y0/0
+      annotation_path: data/axonem/training_labels.zarr/axons/human_z950_y3584_y0/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    validation_volumes:
+    - volume: human_z950_y3584_y3584
+      raw_path: data/axonem/raw.zarr/human_z950_y3584_y3584/0
+      annotation_path: data/axonem/validation_labels.zarr/axons/human_z950_y3584_y3584/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    test_volumes:
+    - volume: human_z0_y0_y0
+      raw_path: data/axonem/raw.zarr/human_z0_y0_y0/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+  submission:
+    format: zarr_instance_volume_with_scalar_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 50
+    - 512
+    - 512
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; positive integers identify axon instances within
+      this crop.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    required_answer_fields:
+    - instance_count
+    answer_field_schema:
+      instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

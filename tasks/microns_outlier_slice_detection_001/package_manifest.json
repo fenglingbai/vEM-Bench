@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "task_id": "microns_outlier_slice_detection_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/microns_basil/raw.zarr/basil_vol001/0",
+      "canonical_source": "data/assets/asset_e10139a8d3f5dbfc98c9",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "55ebb19bb3c294b5187a10734fdb4bae0495a986073a16aff2060b70571d5906"
+}

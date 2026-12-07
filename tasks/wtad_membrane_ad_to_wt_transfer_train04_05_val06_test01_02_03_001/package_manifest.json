@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "task_id": "wtad_membrane_ad_to_wt_transfer_train04_05_val06_test01_02_03_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/wtad/labels.zarr/membrane/4/0",
+      "canonical_source": "data/assets/asset_4ae7fd6463024f4c0139",
+      "field_path": "input.labeled_training_volumes[0].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "annotation",
+      "field_paths": [
+        "input.labeled_training_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/wtad/labels.zarr/membrane/5/0",
+      "canonical_source": "data/assets/asset_2749f4ef3372d7a6bf8d",
+      "field_path": "input.labeled_training_volumes[1].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "annotation",
+      "field_paths": [
+        "input.labeled_training_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/wtad/labels.zarr/membrane/6/0",
+      "canonical_source": "data/assets/asset_b5910fc2bace7c7db991",
+      "field_path": "input.validation_volumes[0].annotation_path",
+      "access_role": "validation",
+      "data_kind": "annotation",
+      "field_paths": [
+        "input.validation_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/wtad/raw.zarr/1/0",
+      "canonical_source": "data/assets/asset_4cc0804e36827035552b",
+      "field_path": "input.test_volumes[0].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/wtad/raw.zarr/2/0",
+      "canonical_source": "data/assets/asset_0290cdc041ff2a8e5447",
+      "field_path": "input.test_volumes[1].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/wtad/raw.zarr/3/0",
+      "canonical_source": "data/assets/asset_661a10e983c9760620a3",
+      "field_path": "input.test_volumes[2].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/wtad/raw.zarr/4/0",
+      "canonical_source": "data/assets/asset_1bd2620d944efe098654",
+      "field_path": "input.labeled_training_volumes[0].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/wtad/raw.zarr/5/0",
+      "canonical_source": "data/assets/asset_5f029d3545de6eed388a",
+      "field_path": "input.labeled_training_volumes[1].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/wtad/raw.zarr/6/0",
+      "canonical_source": "data/assets/asset_83a56b6141048b48647f",
+      "field_path": "input.validation_volumes[0].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[0].raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "a1e5e0a1e53458c250f2a3ee3008b78ec636d2f9664fa918e223578e432dabb0"
+}

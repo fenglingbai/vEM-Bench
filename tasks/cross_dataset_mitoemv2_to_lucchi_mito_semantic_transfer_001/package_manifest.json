@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0",
+  "task_id": "cross_dataset_mitoemv2_to_lucchi_mito_semantic_transfer_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/lucchi/raw.zarr/test/0",
+      "canonical_source": "data/assets/asset_773983300b18d21a24f4",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train01/0",
+      "canonical_source": "data/assets/asset_d81ba044ec572a6892df",
+      "field_path": "input.source_training_volumes[0].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train02/0",
+      "canonical_source": "data/assets/asset_7b0bb76b1ff5993982d2",
+      "field_path": "input.source_training_volumes[1].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train03/0",
+      "canonical_source": "data/assets/asset_9c1670cbcbac9e29c94b",
+      "field_path": "input.source_training_volumes[2].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train04/0",
+      "canonical_source": "data/assets/asset_09d15e1be52d6123dc98",
+      "field_path": "input.source_training_volumes[3].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[3].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train07/0",
+      "canonical_source": "data/assets/asset_b134883188c7079e76dc",
+      "field_path": "input.source_training_volumes[4].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[4].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train08/0",
+      "canonical_source": "data/assets/asset_1f979c90b8ae259c0f62",
+      "field_path": "input.source_training_volumes[5].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[5].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train09/0",
+      "canonical_source": "data/assets/asset_f6028f68e4fa897a12ce",
+      "field_path": "input.source_training_volumes[6].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[6].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train10/0",
+      "canonical_source": "data/assets/asset_349e8b5b9b1170148cdb",
+      "field_path": "input.source_training_volumes[7].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[7].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train11/0",
+      "canonical_source": "data/assets/asset_374b75d2ec922158fd09",
+      "field_path": "input.source_training_volumes[8].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[8].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train12/0",
+      "canonical_source": "data/assets/asset_5071295688ab6547f0ba",
+      "field_path": "input.source_training_volumes[9].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[9].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train13/0",
+      "canonical_source": "data/assets/asset_a82346227b7237a49ba2",
+      "field_path": "input.source_training_volumes[10].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[10].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train14/0",
+      "canonical_source": "data/assets/asset_6e8571691b151fab1608",
+      "field_path": "input.source_training_volumes[11].raw_path",
+      "access_role": "source_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.source_training_volumes[11].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/training_labels.zarr/mitochondria/pyra_train01/0",
+      "canonical_source": "data/assets/asset_51fb7fcbee070ab15f3b",
+      "field_path": "input.source_training_volumes[0].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/training_labels.zarr/mitochondria/pyra_train02/0",
+      "canonical_source": "data/assets/asset_af7669b2b7373a124bf6",
+      "field_path": "input.source_training_volumes[1].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/training_labels.zarr/mitochondria/pyra_train03/0",
+      "canonical_source": "data/assets/asset_e7581cc78fa1a657f6bf",
+      "field_path": "input.source_training_volumes[2].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/training_labels.zarr/mitochondria/pyra_train04/0",
+      "canonical_source": "data/assets/asset_64e53f432250444e0f32",
+      "field_path": "input.source_training_volumes[3].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[3].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/training_labels.zarr/mitochondria/pyra_train07/0",
+      "canonical_source": "data/assets/asset_fee3afde3c6ccaf68b47",
+      "field_path": "input.source_training_volumes[4].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[4].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/training_labels.zarr/mitochondria/pyra_train08/0",
+      "canonical_source": "data/assets/asset_11d62573c44c23cdd15a",
+      "field_path": "input.source_training_volumes[5].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[5].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/training_labels.zarr/mitochondria/pyra_train09/0",
+      "canonical_source": "data/assets/asset_c2126acd9bf582c3c29e",
+      "field_path": "input.source_training_volumes[6].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[6].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/training_labels.zarr/mitochondria/pyra_train10/0",
+      "canonical_source": "data/assets/asset_b957ce163b92b55d618c",
+      "field_path": "input.source_training_volumes[7].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[7].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/training_labels.zarr/mitochondria/pyra_train11/0",
+      "canonical_source": "data/assets/asset_21fffdc7592305eeded0",
+      "field_path": "input.source_training_volumes[8].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[8].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/training_labels.zarr/mitochondria/pyra_train12/0",
+      "canonical_source": "data/assets/asset_e0921cc1d316c0b57c32",
+      "field_path": "input.source_training_volumes[9].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[9].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/training_labels.zarr/mitochondria/pyra_train13/0",
+      "canonical_source": "data/assets/asset_53a16708872ab7f2e807",
+      "field_path": "input.source_training_volumes[10].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[10].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv2/training_labels.zarr/mitochondria/pyra_train14/0",
+      "canonical_source": "data/assets/asset_eafb5e39c3831c39ac23",
+      "field_path": "input.source_training_volumes[11].annotation_path",
+      "access_role": "source_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.source_training_volumes[11].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "c126a3d35ede9bab758d7537047e3b1b3e8f4882f157432ad2e3396e28889c6b"
+}

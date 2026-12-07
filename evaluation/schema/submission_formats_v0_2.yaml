@@ -1,0 +1,384 @@
+schema_version: '0.2'
+profile: compatibility
+top_level_common:
+  task_id:
+    type: string
+    required: true
+    semantics: must exactly match the assigned TaskCard
+path_policy:
+  type: relative_path
+  absolute_paths: forbidden
+  parent_traversal: forbidden
+  resolved_path_must_remain_below_submission_root: true
+field_types:
+  string:
+    json_types:
+    - string
+  nullable_string:
+    json_types:
+    - string
+    - 'null'
+  boolean:
+    json_types:
+    - boolean
+  integer:
+    json_types:
+    - integer
+  number:
+    json_types:
+    - integer
+    - number
+  object:
+    json_types:
+    - object
+  string_list:
+    json_types:
+    - array
+    item_type: string
+  boolean_list:
+    json_types:
+    - array
+    item_type: boolean
+  integer_list:
+    json_types:
+    - array
+    item_type: integer
+  number_list:
+    json_types:
+    - array
+    item_type: number
+  relative_path:
+    json_types:
+    - string
+    path_policy: relative_path
+  nullable_relative_path:
+    json_types:
+    - string
+    - 'null'
+    path_policy: relative_path_when_non_null
+  string_or_string_list:
+    json_types:
+    - string
+    - array
+    item_type_when_array: string
+formats:
+  zarr_label_volume:
+    payload: single_prediction
+    required_submission_fields:
+    - task_id
+    - prediction_path
+    taskcard_required_fields:
+    - format
+    - prediction_path_field
+    - required_shape
+    - array_axes
+    taskcard_required_one_of:
+    - - value_semantics
+      - value_schema
+    artifact:
+      kind: zarr_array
+      shape_from: required_shape
+  zarr_instance_probability_pair:
+    payload: paired_instance_and_probability_predictions
+    required_submission_fields:
+    - task_id
+    - prediction_path
+    - probability_path
+    taskcard_required_fields:
+    - format
+    - prediction_path_field
+    - probability_path_field
+    - required_shape
+    - array_axes
+    - value_semantics
+    artifact:
+      kind: paired_zarr_arrays
+      shape_from: required_shape
+  zarr_label_volume_bundle:
+    payload: prediction_bundle
+    required_submission_fields:
+    - task_id
+    - predictions
+    taskcard_required_fields:
+    - format
+    - predictions_field
+    - required_prediction_keys
+    - required_shape
+    - array_axes
+    - value_semantics
+    artifact:
+      kind: zarr_array_bundle
+      keys_from: required_prediction_keys
+      shape_from: required_shape
+  zarr_instance_volume_bundle:
+    payload: prediction_bundle
+    required_submission_fields:
+    - task_id
+    - predictions
+    taskcard_required_fields:
+    - format
+    - array_axes
+    taskcard_required_one_of:
+    - - predictions_field
+      - prediction_paths_field
+    - - required_prediction_keys
+      - required_shapes
+    - - value_semantics
+      - value_schema
+    taskcard_shape_one_of:
+    - required_shape
+    - required_shapes
+    artifact:
+      kind: zarr_array_bundle
+      keys_from: required_prediction_keys
+  structured_numeric_json:
+    payload: answer
+    required_submission_fields:
+    - task_id
+    - answer
+    taskcard_required_fields:
+    - format
+    - required_fields
+    required_answer_keys_from: required_fields
+  structured_reasoning_json:
+    payload: answer
+    required_submission_fields:
+    - task_id
+    - answer
+    taskcard_required_fields:
+    - format
+    taskcard_required_one_of:
+    - - required_fields
+      - required_answer_fields
+    required_answer_keys_from: required_fields
+  structured_reasoning_numeric_json:
+    payload: answer
+    required_submission_fields:
+    - task_id
+    - answer
+    taskcard_required_fields:
+    - format
+    - required_fields
+    required_answer_keys_from: required_fields
+  reliability_action_json:
+    payload: top_level_fields
+    required_submission_fields_from: required_fields
+    taskcard_required_fields:
+    - format
+    - required_fields
+    - field_schema
+  zarr_instance_volume_with_scientific_analysis:
+    payload: single_prediction_with_answer
+    required_submission_fields:
+    - task_id
+    - prediction_path
+    - answer
+    taskcard_required_fields:
+    - format
+    - prediction_path_field
+    - required_shape
+    - required_answer_fields
+    required_answer_keys_from: required_answer_fields
+    artifact:
+      kind: zarr_array
+      shape_from: required_shape
+  prediction_bundle_with_numeric_analysis:
+    payload: prediction_bundle_with_answer
+    required_submission_fields:
+    - task_id
+    - predictions
+    - answer
+    taskcard_required_fields:
+    - format
+    - predictions_field
+    - required_prediction_keys
+    - required_answer_fields
+    taskcard_shape_one_of:
+    - required_shape
+    - required_shapes
+    required_answer_keys_from: required_answer_fields
+    artifact:
+      kind: zarr_array_bundle
+      keys_from: required_prediction_keys
+      shape_from: required_shape
+  prediction_bundle_with_scientific_analysis:
+    payload: prediction_bundle_with_answer
+    required_submission_fields:
+    - task_id
+    - predictions
+    - answer
+    taskcard_required_fields:
+    - format
+    - required_prediction_keys
+    - required_answer_fields
+    taskcard_compatibility_fields:
+    - predictions_field
+    - required_shape
+    - required_shapes
+    - array_axes
+    - prediction_value_schema
+    - answer_field_schema
+    required_answer_keys_from: required_answer_fields
+  binary_prediction_bundle_with_scientific_analysis:
+    payload: prediction_bundle_with_answer
+    required_submission_fields:
+    - task_id
+    - predictions
+    - answer
+    taskcard_required_fields:
+    - format
+    - required_prediction_keys
+    - required_shape
+    - required_answer_fields
+    required_answer_keys_from: required_answer_fields
+    artifact:
+      kind: zarr_array_bundle
+      keys_from: required_prediction_keys
+      shape_from: required_shape
+  zarr_multiclass_roi_with_scientific_analysis:
+    payload: single_prediction_with_answer
+    required_submission_fields:
+    - task_id
+    - prediction_path
+    - answer
+    taskcard_required_fields:
+    - format
+    - prediction_path_field
+    - required_shape
+    - value_semantics
+    - required_answer_fields
+    required_answer_keys_from: required_answer_fields
+    artifact:
+      kind: zarr_array
+      shape_from: required_shape
+  zarr_volume:
+    payload: single_prediction
+    required_submission_fields:
+    - task_id
+    - prediction_path
+    taskcard_required_fields:
+    - format
+    - prediction_path_field
+    - required_shape
+    - array_axes
+    - value_semantics
+    artifact:
+      kind: zarr_array
+      shape_from: required_shape
+  zarr_instance_volume_with_scalar_analysis:
+    payload: single_prediction_with_answer
+    required_submission_fields:
+    - task_id
+    - prediction_path
+    - answer
+    taskcard_required_fields:
+    - format
+    - prediction_path_field
+    - required_shape
+    - array_axes
+    - required_answer_fields
+    taskcard_required_one_of:
+    - - value_semantics
+      - value_schema
+    required_answer_keys_from: required_answer_fields
+    artifact:
+      kind: zarr_array
+      shape_from: required_shape
+  zarr_instance_volume_bundle_with_scalar_analysis:
+    payload: prediction_bundle_with_answer
+    required_submission_fields:
+    - task_id
+    - predictions
+    - answer
+    taskcard_required_fields:
+    - format
+    - predictions_field
+    - required_prediction_keys
+    - array_axes
+    taskcard_shape_one_of:
+    - required_shape
+    - required_shapes
+    taskcard_required_one_of:
+    - - value_semantics
+      - value_schema
+    - - required_answer_fields
+      - answer
+    required_answer_keys_from: required_answer_fields
+    artifact:
+      kind: zarr_array_bundle
+      keys_from: required_prediction_keys
+  zarr_label_volume_with_scalar_analysis:
+    payload: single_prediction_with_answer
+    required_submission_fields:
+    - task_id
+    - prediction_path
+    - answer
+    taskcard_required_fields:
+    - format
+    - prediction_path_field
+    - required_shape
+    - array_axes
+    - required_answer_fields
+    taskcard_required_one_of:
+    - - value_semantics
+      - value_schema
+    required_answer_keys_from: required_answer_fields
+    artifact:
+      kind: zarr_array
+      shape_from: required_shape
+  structured_json:
+    payload: answer
+    required_submission_fields:
+    - task_id
+    - answer
+    taskcard_required_fields:
+    - format
+    - required_fields
+    required_answer_keys_from: required_fields
+  zarr_label_volume_with_distribution_analysis:
+    payload: single_prediction_with_answer
+    required_submission_fields:
+    - task_id
+    - prediction_path
+    - answer
+    taskcard_required_fields:
+    - format
+    - prediction_path_field
+    - required_shape
+    - array_axes
+    - required_answer_fields
+    taskcard_required_one_of:
+    - - value_semantics
+      - value_schema
+    required_answer_keys_from: required_answer_fields
+    artifact:
+      kind: zarr_array
+      shape_from: required_shape
+  zarr_binary_volume_bundle:
+    payload: prediction_bundle
+    required_submission_fields:
+    - task_id
+    - predictions
+    taskcard_required_fields:
+    - format
+    - array_axes
+    - required_shapes
+    taskcard_required_one_of:
+    - - predictions_field
+      - prediction_paths_field
+    - - value_semantics
+      - value_schema
+    artifact:
+      kind: zarr_array_bundle
+      keys_from: required_shapes
+compatibility_policy:
+  errors:
+  - unknown format
+  - missing task identity, payload container, required prediction key, required answer
+    key or declared shape
+  - unsafe path, unreadable artifact, shape mismatch or incompatible dtype/value domain
+  warnings:
+  - v0.2 task remains human-readable but lacks field_schema, answer_field_schema or
+    value_schema
+  - canonical manifest is linted without a materialized data root
+  future_breaking_changes: must use a new schema version

@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "task_id": "ac3ac4_kasthuri_ac4_synapse_morphology_distribution_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/ac3ac4_kasthuri/raw.zarr/ac3_full/0",
+      "canonical_source": "data/assets/asset_5b79309ae32cef1e71a5",
+      "field_path": "input.support_volumes[0].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/ac3ac4_kasthuri/raw.zarr/ac4/0",
+      "canonical_source": "data/assets/asset_ecff70050e646221874c",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/ac3ac4_kasthuri/training_labels.zarr/synapses_rgb_packed/ac3_full/0",
+      "canonical_source": "data/assets/asset_9c22aec31db1f569527e",
+      "field_path": "input.support_volumes[0].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[0].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "c31e2071c99729d6054bf4a466f014c98b4c0229d4cebee6fb6d89a191770858"
+}

@@ -1,0 +1,111 @@
+tasks:
+- task_id: waspsyn_presynaptic_region_morphology_001
+  category: end_to_end_binary_component_morphometry
+  input:
+    query: Train using the raw images and presynaptic-point-derived masks of WASPSYN
+      train_sample3_vol0–vol3. Perform binary reconstruction using only the vol4 raw
+      image. Analyze the predicted mask using 26-connectivity and report component
+      count, voxel fraction, and lists of volume, surface area, and nearest-neighbor
+      centroid distance. State explicitly that the derived regions are not complete
+      synaptic volumes.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    support_volumes:
+    - volume: train_sample3_vol0
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol0/0
+      annotation_path: data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol0/0
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    - volume: train_sample3_vol1
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol1/0
+      annotation_path: data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol1/0
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    - volume: train_sample3_vol2
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol2/0
+      annotation_path: data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol2/0
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    - volume: train_sample3_vol3
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol3/0
+      annotation_path: data/waspsyn/training_labels.zarr/pre_point_mask/train_sample3_vol3/0
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    query_volumes:
+    - volume: train_sample3_vol4
+      raw_path: data/waspsyn/raw.zarr/train_sample3_vol4/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+  submission:
+    format: zarr_instance_volume_with_scientific_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 416
+    - 416
+    - 416
+    required_answer_fields:
+    - component_count
+    - foreground_fraction
+    - volume_um3_list
+    - surface_area_um2_list
+    - nearest_neighbor_um_list
+    - interpretation_verdict
+    prediction_value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      background_value: 0
+    answer_field_schema:
+      component_count:
+        type: integer
+        minimum: 0
+        unit: count
+      foreground_fraction:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+      volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      nearest_neighbor_um_list:
+        type: number_list
+        minimum: 0
+        unit: micrometer
+      interpretation_verdict:
+        type: string
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

@@ -1,0 +1,70 @@
+tasks:
+- task_id: fib25_neuron_semi_supervised_001
+  category: semi_supervised_training
+  input:
+    query: Perform FIB25 neuron instance segmentation using the labeled training volume,
+      an unlabeled volume from the same domain, and an independent validation set.
+      Do not read private test labels. test_2 is an unlabeled training input only
+      (raw only); its labels are unavailable. Report the neuron volume distribution
+      in test_1 (instance count, voxel fraction, and per-instance volume list).
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    labeled_training_volumes:
+    - volume: train_1
+      raw_path: data/fib25/raw.zarr/train_1/0
+      annotation_path: data/fib25/training_labels.zarr/neurons/train_1/0
+    unlabeled_training_volumes:
+    - volume: test_2
+      raw_path: data/fib25/raw.zarr/test_2/0
+      label_access: forbidden
+    validation_volumes:
+    - volume: train_2
+      raw_path: data/fib25/raw.zarr/train_2/0
+      annotation_path: data/fib25/validation_labels.zarr/neurons/train_2/0
+    test_volumes:
+    - volume: test_1
+      raw_path: data/fib25/raw.zarr/test_1/0
+      label_access: forbidden
+  submission:
+    format: prediction_bundle_with_numeric_analysis
+    predictions_field: predictions
+    required_prediction_keys:
+    - test_1
+    required_shape:
+    - 520
+    - 520
+    - 520
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; positive integers identify neuron instances.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    answer_field_schema:
+      test_1_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+    required_answer_fields:
+    - test_1_volume_um3_list
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

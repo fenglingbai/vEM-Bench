@@ -1,0 +1,54 @@
+tasks:
+- task_id: ac3ac4_kasthuri_ac4_daniel_neuron_reconstruction_001
+  category: segmentation
+  input:
+    query: Perform 3D neuron instance reconstruction on the AC4 volume and submit
+      an instance label volume spatially aligned with the original volume. Also report
+      the number of reconstructed neurons in this volume (the number of distinct instance
+      labels) as a scalar result.
+    volume: ac4
+    raw_path: data/ac3ac4_kasthuri/raw.zarr/ac4/0
+    voxel_size_nm_zyx:
+    - 30
+    - 6
+    - 6
+    metadata:
+      voxel_size_nm_zyx:
+      - 30
+      - 6
+      - 6
+  submission:
+    format: zarr_instance_volume_with_scalar_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 100
+    - 1024
+    - 1024
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; positive integer values identify predicted neuron
+      instances.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    required_answer_fields:
+    - instance_count
+    answer_field_schema:
+      instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

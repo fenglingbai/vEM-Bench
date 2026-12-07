@@ -1,0 +1,198 @@
+tasks:
+- task_id: syconn_ultrastructure_semantic_segmentation_001
+  category: full_supervised_multiclass_semantic_segmentation
+  input:
+    query: 'Train on multiple fully annotated small SyConn volumes, and use volumes
+      28 and 29 to select the model and hyperparameters. Perform large-volume multiclass
+      ultrastructure semantic segmentation using only the volume 0 raw image. Output
+      a label volume spatially aligned with volume 0: 0=background, 1=mitochondria,
+      2=vesicle clouds, 3=synaptic junctions. Also report the foreground volume fractions
+      of mitochondria, vesicle clusters, and synapses in the entire volume.'
+    split_protocol:
+      origin: benchmark_defined_split
+      release_scope: open_practice_only
+      official_syconn_split: false
+      source_evidence: The SyConn website and archive README describe the delivered
+        GT cubes as CNN training data and provide sampling weights, but no official
+        train/validation/test split.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    labeled_training_volumes:
+    - volume: '1'
+      raw_path: data/syconn/raw.zarr/1/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/1/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '2'
+      raw_path: data/syconn/raw.zarr/2/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/2/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '3'
+      raw_path: data/syconn/raw.zarr/3/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/3/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '4'
+      raw_path: data/syconn/raw.zarr/4/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/4/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '5'
+      raw_path: data/syconn/raw.zarr/5/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/5/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '6'
+      raw_path: data/syconn/raw.zarr/6/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/6/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '17'
+      raw_path: data/syconn/raw.zarr/17/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/17/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '18'
+      raw_path: data/syconn/raw.zarr/18/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/18/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '19'
+      raw_path: data/syconn/raw.zarr/19/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/19/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '20'
+      raw_path: data/syconn/raw.zarr/20/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/20/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '21'
+      raw_path: data/syconn/raw.zarr/21/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/21/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '22'
+      raw_path: data/syconn/raw.zarr/22/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/22/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '25'
+      raw_path: data/syconn/raw.zarr/25/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/25/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    validation_volumes:
+    - volume: '28'
+      raw_path: data/syconn/raw.zarr/28/0
+      annotation_path: data/syconn/validation_labels.zarr/ultrastructure/28/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '29'
+      raw_path: data/syconn/raw.zarr/29/0
+      annotation_path: data/syconn/validation_labels.zarr/ultrastructure/29/0
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    test_volumes:
+    - volume: '0'
+      raw_path: data/syconn/raw.zarr/0/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+  submission:
+    format: zarr_label_volume_with_scalar_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 476
+    - 1106
+    - 1106
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0=background; 1=mitochondria; 2=vesicle_cloud; 3=synaptic_junction.
+    value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      - 2
+      - 3
+      background_value: 0
+      class_names:
+        '0': background
+        '1': mitochondria
+        '2': vesicle_cloud
+        '3': synaptic_junction
+      unknown_value_policy: reject
+    required_answer_fields:
+    - mitochondria_foreground_fraction
+    - vesicle_cloud_foreground_fraction
+    - synaptic_junction_foreground_fraction
+    answer_field_schema:
+      mitochondria_foreground_fraction:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+      vesicle_cloud_foreground_fraction:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+      synaptic_junction_foreground_fraction:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

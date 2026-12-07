@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "task_id": "nucmm_z_nuclei_density_analysis_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0000_0576_0768/0",
+      "canonical_source": "data/assets/asset_b81e8dd9a45e1f56e763",
+      "field_path": "input.labeled_training_volumes[0].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0000_0704_0832/0",
+      "canonical_source": "data/assets/asset_c26b865edb38132bff1a",
+      "field_path": "input.labeled_training_volumes[1].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0128_0448_0768/0",
+      "canonical_source": "data/assets/asset_35ade4ab7fb8d27da9f6",
+      "field_path": "input.validation_volumes[0].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0256_0384_0832/0",
+      "canonical_source": "data/assets/asset_838541152624e30cde81",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0000_0576_0768/0",
+      "canonical_source": "data/assets/asset_46015fcb006ee73de317",
+      "field_path": "input.labeled_training_volumes[0].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0000_0704_0832/0",
+      "canonical_source": "data/assets/asset_cd098d511d45f688ac71",
+      "field_path": "input.labeled_training_volumes[1].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/training_labels.zarr/nuclei/z_0128_0448_0768/0",
+      "canonical_source": "data/assets/asset_81bfaf17bbc6dece5a1a",
+      "field_path": "input.validation_volumes[0].annotation_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[0].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "d9c39e69a6adcb011f48078fb39ed2dd6a7d1eb524e32f11cec342cf4f7fe892"
+}

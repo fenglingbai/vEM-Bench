@@ -1,0 +1,96 @@
+tasks:
+- task_id: syconn_ac3ac4_intensity_histogram_comparison_001
+  category: classical_analysis
+  input:
+    query: Compute intensity histograms for SyConn volume 0 and the AC3 volume. Report
+      summary statistics (mean, standard deviation, P01, P50, P99), and calculate
+      the significance of the difference between the two sets of data using Welch's
+      t-test.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+    volumes:
+    - volume: syconn_0
+      raw_path: data/syconn/raw.zarr/0/0
+      dataset: syconn
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: ac3_full
+      raw_path: data/ac3ac4_kasthuri/raw.zarr/ac3_full/0
+      dataset: ac3ac4_kasthuri
+      voxel_size_nm_zyx:
+      - 30
+      - 6
+      - 6
+  submission:
+    format: structured_json
+    required_fields:
+    - group1_mean
+    - group1_std
+    - group1_p01
+    - group1_p50
+    - group1_p99
+    - group2_mean
+    - group2_std
+    - group2_p01
+    - group2_p50
+    - group2_p99
+    - ttest_statistic
+    - ttest_pvalue
+    - significant
+    field_schema:
+      group1_mean:
+        type: number
+        unit: intensity
+      group1_std:
+        type: number
+        unit: intensity
+      group1_p01:
+        type: number
+        unit: intensity
+      group1_p50:
+        type: number
+        unit: intensity
+      group1_p99:
+        type: number
+        unit: intensity
+      group2_mean:
+        type: number
+        unit: intensity
+      group2_std:
+        type: number
+        unit: intensity
+      group2_p01:
+        type: number
+        unit: intensity
+      group2_p50:
+        type: number
+        unit: intensity
+      group2_p99:
+        type: number
+        unit: intensity
+      ttest_statistic:
+        type: number
+        unit: dimensionless
+      ttest_pvalue:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: probability
+      significant:
+        type: boolean
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

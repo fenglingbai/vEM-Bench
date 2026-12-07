@@ -1,0 +1,225 @@
+tasks:
+- task_id: nucmm_z_spatial_block_generalization_001
+  category: spatial_block_generalization
+  input:
+    query: Train and validate according to the frozen z-coordinate bands, and reconstruct
+      nucleus instances in six spatially isolated test volumes.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+      minimum_patch_gap_voxels: 0
+      voxel_size_provenance: ZYX calibration in nanometers; the arrays are not resampled.
+    labeled_training_volumes:
+    - volume: z_0000_0576_0768
+      raw_path: data/nucmm_z/raw.zarr/z_0000_0576_0768/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0000_0576_0768/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0000_0640_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0000_0640_0832/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0000_0640_0832/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0000_0704_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0000_0704_0832/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0000_0704_0832/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0000_0768_1024
+      raw_path: data/nucmm_z/raw.zarr/z_0000_0768_1024/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0000_0768_1024/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0064_0384_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0064_0384_0832/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0064_0384_0832/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0064_0576_0640
+      raw_path: data/nucmm_z/raw.zarr/z_0064_0576_0640/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0064_0576_0640/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0064_0768_0512
+      raw_path: data/nucmm_z/raw.zarr/z_0064_0768_0512/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0064_0768_0512/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0064_0960_0896
+      raw_path: data/nucmm_z/raw.zarr/z_0064_0960_0896/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0064_0960_0896/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    validation_volumes:
+    - volume: z_0128_0384_0768
+      raw_path: data/nucmm_z/raw.zarr/z_0128_0384_0768/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0128_0384_0768/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0128_0640_0704
+      raw_path: data/nucmm_z/raw.zarr/z_0128_0640_0704/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0128_0640_0704/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0192_0448_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0192_0448_0832/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0192_0448_0832/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0192_0960_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0192_0960_0832/0
+      annotation_path: data/nucmm_z/training_labels.zarr/nuclei/z_0192_0960_0832/0
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    test_volumes:
+    - volume: z_0256_0384_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0256_0384_0832/0
+      label_access: forbidden
+      required_shape:
+      - 64
+      - 64
+      - 64
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0256_0640_1088
+      raw_path: data/nucmm_z/raw.zarr/z_0256_0640_1088/0
+      label_access: forbidden
+      required_shape:
+      - 64
+      - 64
+      - 64
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0256_0896_0768
+      raw_path: data/nucmm_z/raw.zarr/z_0256_0896_0768/0
+      label_access: forbidden
+      required_shape:
+      - 64
+      - 64
+      - 64
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0320_0448_0832
+      raw_path: data/nucmm_z/raw.zarr/z_0320_0448_0832/0
+      label_access: forbidden
+      required_shape:
+      - 64
+      - 64
+      - 64
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0320_0640_0896
+      raw_path: data/nucmm_z/raw.zarr/z_0320_0640_0896/0
+      label_access: forbidden
+      required_shape:
+      - 64
+      - 64
+      - 64
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+    - volume: z_0320_0704_1088
+      raw_path: data/nucmm_z/raw.zarr/z_0320_0704_1088/0
+      label_access: forbidden
+      required_shape:
+      - 64
+      - 64
+      - 64
+      voxel_size_nm_zyx:
+      - 480
+      - 512
+      - 512
+  submission:
+    format: zarr_instance_volume_bundle
+    predictions_field: predictions
+    required_prediction_keys:
+    - z_0256_0384_0832
+    - z_0256_0640_1088
+    - z_0256_0896_0768
+    - z_0320_0448_0832
+    - z_0320_0640_0896
+    - z_0320_0704_1088
+    required_shapes:
+      z_0256_0384_0832:
+      - 64
+      - 64
+      - 64
+      z_0256_0640_1088:
+      - 64
+      - 64
+      - 64
+      z_0256_0896_0768:
+      - 64
+      - 64
+      - 64
+      z_0320_0448_0832:
+      - 64
+      - 64
+      - 64
+      z_0320_0640_0896:
+      - 64
+      - 64
+      - 64
+      z_0320_0704_1088:
+      - 64
+      - 64
+      - 64
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; positive integers identify instances.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

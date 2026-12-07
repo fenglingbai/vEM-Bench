@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "task_id": "axonem_human_mouse_axon_distribution_comparison_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/axonem/raw.zarr/human_z475_y1792_y1792/0",
+      "canonical_source": "data/assets/asset_acf0f3580e0ddeb5c260",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/axonem/raw.zarr/mouse_z350_y1792_y1792/0",
+      "canonical_source": "data/assets/asset_4ebcfd2a06a4408a127b",
+      "field_path": "input.query_volumes[1].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[1].raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "f2246445b216ac29cc4b4c5c337fbe64360c0fdfa030403fe62e3da81600bb51"
+}

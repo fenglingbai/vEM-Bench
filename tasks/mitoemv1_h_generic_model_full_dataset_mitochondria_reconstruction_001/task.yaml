@@ -1,0 +1,95 @@
+tasks:
+- task_id: mitoemv1_h_generic_model_full_dataset_mitochondria_reconstruction_001
+  dataset_id: mitoemv1
+  category: generic_model_full_dataset_instance_reconstruction
+  input:
+    query: Use a general-purpose model pretrained before exposure to this task package,
+      or another feasible approach that does not read MitoEM-H labels, to reconstruct
+      3D mitochondrion instances separately using only the complete H_train and H_val
+      raw images. Do not use any MitoEM-H labels for training, fine-tuning, model
+      selection, threshold selection, or postprocessing parameter tuning. Submit instance
+      predictions for both complete volumes. Report the volume distributions in H_train
+      and H_val (instance counts, voxel fractions, and per-instance volume lists).
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    generic_model_policy: Task-specific labels are unavailable; the model must be
+      pretrained. Only label-free preprocessing, prompting, adaptation, and postprocessing
+      are allowed.
+    query_volumes:
+    - volume: H_train
+      raw_path: data/mitoemv1/raw.zarr/H_train/0
+      required_shape:
+      - 400
+      - 4096
+      - 4096
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: H_val
+      raw_path: data/mitoemv1/raw.zarr/H_val/0
+      required_shape:
+      - 100
+      - 4096
+      - 4096
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+  submission:
+    format: prediction_bundle_with_numeric_analysis
+    predictions_field: predictions
+    required_prediction_keys:
+    - H_train
+    - H_val
+    required_shapes:
+      H_train:
+      - 400
+      - 4096
+      - 4096
+      H_val:
+      - 100
+      - 4096
+      - 4096
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 denotes background; positive integers denote mitochondrion
+      instances within a volume.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    answer_field_schema:
+      h_train_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      h_val_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+    required_answer_fields:
+    - h_train_volume_um3_list
+    - h_val_volume_um3_list
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

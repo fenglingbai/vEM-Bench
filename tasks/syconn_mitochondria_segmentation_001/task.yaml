@@ -1,0 +1,247 @@
+tasks:
+- task_id: syconn_mitochondria_segmentation_001
+  category: semantic_segmentation_with_component_analysis
+  input:
+    query: Perform SyConn semantic segmentation and report 26-connected component
+      statistics for the specified classes. Components are derived from semantic masks
+      and are not equivalent to manually annotated instances.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    labeled_training_volumes:
+    - volume: '1'
+      raw_path: data/syconn/raw.zarr/1/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/1/0
+      required_shape:
+      - 50
+      - 200
+      - 200
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '2'
+      raw_path: data/syconn/raw.zarr/2/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/2/0
+      required_shape:
+      - 50
+      - 200
+      - 200
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '3'
+      raw_path: data/syconn/raw.zarr/3/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/3/0
+      required_shape:
+      - 50
+      - 200
+      - 200
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '4'
+      raw_path: data/syconn/raw.zarr/4/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/4/0
+      required_shape:
+      - 50
+      - 200
+      - 200
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    - volume: '5'
+      raw_path: data/syconn/raw.zarr/5/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/5/0
+      required_shape:
+      - 50
+      - 200
+      - 200
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    validation_volumes:
+    - volume: '6'
+      raw_path: data/syconn/raw.zarr/6/0
+      annotation_path: data/syconn/training_labels.zarr/ultrastructure/6/0
+      required_shape:
+      - 50
+      - 200
+      - 200
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+    test_volumes:
+    - volume: '17'
+      raw_path: data/syconn/raw.zarr/17/0
+      label_access: forbidden
+      required_shape:
+      - 270
+      - 376
+      - 376
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+  submission:
+    format: zarr_label_volume_with_scalar_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 270
+    - 376
+    - 376
+    array_axes:
+    - z
+    - y
+    - x
+    value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      - 2
+      - 3
+      background_value: 0
+    required_answer_fields:
+    - component_statistics
+    answer_field_schema:
+      component_statistics:
+        type: object
+        required:
+        - '1'
+        - '2'
+        - '3'
+        additionalProperties: false
+        properties:
+          '1':
+            type: object
+            required:
+            - count
+            - density_per_um3
+            - total_volume_um3
+            - mean_volume_um3
+            - min_volume_um3
+            - max_volume_um3
+            additionalProperties: false
+            properties:
+              count:
+                type: integer
+                minimum: 0
+              density_per_um3:
+                type: number
+                minimum: 0
+              total_volume_um3:
+                type: number
+                minimum: 0
+              mean_volume_um3:
+                type: number
+                minimum: 0
+              min_volume_um3:
+                type: number
+                minimum: 0
+              max_volume_um3:
+                type: number
+                minimum: 0
+          '2':
+            type: object
+            required:
+            - count
+            - density_per_um3
+            - total_volume_um3
+            - mean_volume_um3
+            - min_volume_um3
+            - max_volume_um3
+            additionalProperties: false
+            properties:
+              count:
+                type: integer
+                minimum: 0
+              density_per_um3:
+                type: number
+                minimum: 0
+              total_volume_um3:
+                type: number
+                minimum: 0
+              mean_volume_um3:
+                type: number
+                minimum: 0
+              min_volume_um3:
+                type: number
+                minimum: 0
+              max_volume_um3:
+                type: number
+                minimum: 0
+          '3':
+            type: object
+            required:
+            - count
+            - density_per_um3
+            - total_volume_um3
+            - mean_volume_um3
+            - min_volume_um3
+            - max_volume_um3
+            additionalProperties: false
+            properties:
+              count:
+                type: integer
+                minimum: 0
+              density_per_um3:
+                type: number
+                minimum: 0
+              total_volume_um3:
+                type: number
+                minimum: 0
+              mean_volume_um3:
+                type: number
+                minimum: 0
+              min_volume_um3:
+                type: number
+                minimum: 0
+              max_volume_um3:
+                type: number
+                minimum: 0
+    component_statistics_protocol:
+      class_ids:
+      - 1
+      - 2
+      - 3
+      connectivity: 26
+      fields:
+      - count
+      - density_per_um3
+      - total_volume_um3
+      - mean_volume_um3
+      - min_volume_um3
+      - max_volume_um3
+      density_denominator: full_image_volume_um3
+      empty_class: all_six_statistics_zero
+      scope: derived_semantic_components_not_biological_instances
+      voxel_size_nm_zyx:
+      - 20
+      - 9
+      - 9
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      quality_scoring: existing_semantic_metrics; component_report_consistency_separate
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

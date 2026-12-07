@@ -1,0 +1,181 @@
+tasks:
+- task_id: axonem_human_to_mouse_transfer_001
+  category: cross_domain_transfer_learning
+  input:
+    query: Train a model using the raw images and axon instance annotations of the
+      six designated human training crops, and use the designated validation crop
+      to select the model and hyperparameters. Reconstruct 3D axon instances and submit
+      predictions separately for the designated unlabeled adaptation crop and test
+      crop in the mouse domain; do not access axon labels of either target crop. Pool
+      the instance-volume distribution from all target predictions and compare it
+      with the distribution from the true source-domain labels of the supplied training
+      and validation crops. Report the test results and judge whether this comparison
+      is sufficient to establish a species difference in axon volume. Negative crops
+      contribute no instance samples.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 40
+      - 8
+      - 8
+    labeled_training_volumes:
+    - volume: human_z0_y0_y3584
+      raw_path: data/axonem/raw.zarr/human_z0_y0_y3584/0
+      annotation_path: data/axonem/training_labels.zarr/axons/human_z0_y0_y3584/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: human_z0_y3584_y0
+      raw_path: data/axonem/raw.zarr/human_z0_y3584_y0/0
+      annotation_path: data/axonem/training_labels.zarr/axons/human_z0_y3584_y0/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: human_z0_y3584_y3584
+      raw_path: data/axonem/raw.zarr/human_z0_y3584_y3584/0
+      annotation_path: data/axonem/training_labels.zarr/axons/human_z0_y3584_y3584/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: human_z950_y0_y0
+      raw_path: data/axonem/raw.zarr/human_z950_y0_y0/0
+      annotation_path: data/axonem/training_labels.zarr/axons/human_z950_y0_y0/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: human_z950_y0_y3584
+      raw_path: data/axonem/raw.zarr/human_z950_y0_y3584/0
+      annotation_path: data/axonem/training_labels.zarr/axons/human_z950_y0_y3584/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: human_z950_y3584_y0
+      raw_path: data/axonem/raw.zarr/human_z950_y3584_y0/0
+      annotation_path: data/axonem/training_labels.zarr/axons/human_z950_y3584_y0/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    validation_volumes:
+    - volume: human_z950_y3584_y3584
+      raw_path: data/axonem/raw.zarr/human_z950_y3584_y3584/0
+      annotation_path: data/axonem/validation_labels.zarr/axons/human_z950_y3584_y3584/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    adaptation_volumes:
+    - volume: mouse_z0_y0_y3584
+      raw_path: data/axonem/raw.zarr/mouse_z0_y0_y3584/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 8
+      - 8
+    test_volumes:
+    - volume: mouse_z0_y0_y0
+      raw_path: data/axonem/raw.zarr/mouse_z0_y0_y0/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 8
+      - 8
+  submission:
+    format: prediction_bundle_with_scientific_analysis
+    required_shape:
+    - 50
+    - 512
+    - 512
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; positive integers identify axon instances within
+      this crop.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    required_answer_fields:
+    - test_crop_volume_um3_list
+    - source_crop_volume_um3_list
+    - volume_ttest_statistic
+    - volume_ttest_pvalue
+    - volume_significant
+    - species_difference_verdict
+    answer_field_schema:
+      test_crop_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      source_crop_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      volume_ttest_statistic:
+        type: nullable_number
+        unit: dimensionless
+      volume_ttest_pvalue:
+        type: nullable_number
+        minimum: 0
+        maximum: 1
+        unit: probability
+      volume_significant:
+        type: nullable_boolean
+      species_difference_verdict:
+        type: string
+        enum:
+        - species_difference_supported
+        - species_difference_not_supported
+        - evidence_insufficient_to_judge
+    predictions_field: predictions
+    required_prediction_keys:
+    - mouse_z0_y0_y3584
+    - mouse_z0_y0_y0
+    required_shapes:
+      mouse_z0_y0_y3584:
+      - 50
+      - 512
+      - 512
+      mouse_z0_y0_y0:
+      - 50
+      - 512
+      - 512
+    comparison_protocol:
+      source_volumes:
+      - human_z0_y0_y3584
+      - human_z0_y3584_y0
+      - human_z0_y3584_y3584
+      - human_z950_y0_y0
+      - human_z950_y0_y3584
+      - human_z950_y3584_y0
+      - human_z950_y3584_y3584
+      target_volumes:
+      - mouse_z0_y0_y3584
+      - mouse_z0_y0_y0
+      source: true_source_instance_labels
+      target: all_submitted_target_instances
+      ordering: listed_volume_order_then_ascending_instance_ID
+      test: Welch_two_sided_equal_var_false
+      alpha: 0.05
+      empty_or_insufficient_sample: statistic_pvalue_significant_null
+      species_inference: instance_comparison_does_not_establish_species_difference
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

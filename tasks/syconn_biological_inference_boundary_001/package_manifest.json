@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "task_id": "syconn_biological_inference_boundary_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/syconn/raw.zarr/0/0",
+      "canonical_source": "data/assets/asset_d4a74b399dec832a4fe1",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/1/0",
+      "canonical_source": "data/assets/asset_c861c5555736280310a2",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/10/0",
+      "canonical_source": "data/assets/asset_f2ee27a8d82fa8a76815",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/11/0",
+      "canonical_source": "data/assets/asset_143ba937065bfd1530fe",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/12/0",
+      "canonical_source": "data/assets/asset_6360ac3132b78a06f32f",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/13/0",
+      "canonical_source": "data/assets/asset_882814dec3c07bb5fab8",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/14/0",
+      "canonical_source": "data/assets/asset_a8b18d70e5e7180c610f",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/15/0",
+      "canonical_source": "data/assets/asset_cb4bf18126db01edca73",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/16/0",
+      "canonical_source": "data/assets/asset_2efac3d43c387a6f690f",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/17/0",
+      "canonical_source": "data/assets/asset_d7b2118d4f75c8f4971e",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/18/0",
+      "canonical_source": "data/assets/asset_a19b52f03367256a682a",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/19/0",
+      "canonical_source": "data/assets/asset_72fbd8f9a551a73c5a93",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/2/0",
+      "canonical_source": "data/assets/asset_7cbe1d85a8647d2e90bb",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/20/0",
+      "canonical_source": "data/assets/asset_f7c480a514a82d57c9fd",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/21/0",
+      "canonical_source": "data/assets/asset_ba41cea9ed7c7e7c6c17",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/22/0",
+      "canonical_source": "data/assets/asset_bad17b0c1a782df768d6",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/23/0",
+      "canonical_source": "data/assets/asset_f40fcd1a8081429d0751",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/24/0",
+      "canonical_source": "data/assets/asset_9c0422a9606179f3131c",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/25/0",
+      "canonical_source": "data/assets/asset_25d9e3f57fd5308bdc37",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/26/0",
+      "canonical_source": "data/assets/asset_1a18b4d8364b6db96102",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/27/0",
+      "canonical_source": "data/assets/asset_2e18c22c0a1b71898a1b",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/28/0",
+      "canonical_source": "data/assets/asset_2dbcfe20f09aca5223e9",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/29/0",
+      "canonical_source": "data/assets/asset_4bf576561f6187286845",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/3/0",
+      "canonical_source": "data/assets/asset_234d752851fc59ec7d87",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/4/0",
+      "canonical_source": "data/assets/asset_4e20fbf909c3c45911aa",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/5/0",
+      "canonical_source": "data/assets/asset_cf5e74126db0015a1b35",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/6/0",
+      "canonical_source": "data/assets/asset_b78cbfd4df1f9b84cdf4",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/7/0",
+      "canonical_source": "data/assets/asset_250ea33443044c70241d",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/8/0",
+      "canonical_source": "data/assets/asset_bb3dbb315cf9e6de57a9",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/9/0",
+      "canonical_source": "data/assets/asset_a9a5fdc93b3f81fa1110",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw"
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/0/0",
+      "canonical_source": "data/assets/asset_01890785f24e5d69cc0d",
+      "field_path": "input.analysis_inputs.ultrastructure_labels",
+      "access_role": "analysis_inputs",
+      "data_kind": "label",
+      "field_paths": [
+        "input.analysis_inputs.ultrastructure_labels"
+      ]
+    }
+  ],
+  "task_card_sha256": "470bb979d8daf963a46001bfc1cffa1ee507e72dd490c6eeac513666c0f5a5c9"
+}

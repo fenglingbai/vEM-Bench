@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "task_id": "mitoemv2_pyra_mitochondria_classical_threshold_density_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/mitoemv2/raw.zarr/pyra_train15/0",
+      "canonical_source": "data/assets/asset_fd62f611c7a5f0212e1e",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "7f57c53dc1a2d93c0aa19543570f17c5b995ad052fbb4d220f48661dbf407f13"
+}

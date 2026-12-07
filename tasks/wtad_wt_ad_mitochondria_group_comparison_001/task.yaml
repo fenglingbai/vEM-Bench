@@ -1,0 +1,289 @@
+tasks:
+- task_id: wtad_wt_ad_mitochondria_group_comparison_001
+  category: end_to_end_cross_volume_scientific_analysis
+  input:
+    query: Use a general-purpose mitochondrion instance segmentation model pretrained
+      before exposure to this task package, or another feasible approach that does
+      not read WTAD mitochondrial labels, to reconstruct 3D mitochondrion instances
+      separately using only the raw images of WTAD volumes 1, 2, and 3 (WT group)
+      and 4, 5, and 6 (AD group). Do not use any WTAD mitochondrial labels for training,
+      fine-tuning, model selection, threshold selection, or postprocessing parameter
+      tuning. Then compare mitochondrial density, volume, and surface area between
+      the WT and AD groups. Perform a Welch two-sample t-test for each metric to determine
+      whether the groups differ significantly. Follow the submission contract for
+      submission requirements.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+      per_prediction_voxel_size_nm_zyx:
+        '1':
+        - 50
+        - 6
+        - 6
+        '2':
+        - 50
+        - 6
+        - 6
+        '3':
+        - 50
+        - 6
+        - 6
+        '4':
+        - 50
+        - 6
+        - 6
+        '5':
+        - 50
+        - 6
+        - 6
+        '6':
+        - 50
+        - 6
+        - 6
+    query_volumes:
+    - label_access: forbidden
+      raw_path: data/wtad/raw.zarr/1/0
+      volume: '1'
+      group: WT
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    - label_access: forbidden
+      raw_path: data/wtad/raw.zarr/2/0
+      volume: '2'
+      group: WT
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    - label_access: forbidden
+      raw_path: data/wtad/raw.zarr/3/0
+      volume: '3'
+      group: WT
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    - label_access: forbidden
+      raw_path: data/wtad/raw.zarr/4/0
+      volume: '4'
+      group: AD
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    - label_access: forbidden
+      raw_path: data/wtad/raw.zarr/5/0
+      volume: '5'
+      group: AD
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    - label_access: forbidden
+      raw_path: data/wtad/raw.zarr/6/0
+      volume: '6'
+      group: AD
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+  submission:
+    format: prediction_bundle_with_scientific_analysis
+    predictions_field: predictions
+    array_axes:
+    - z
+    - y
+    - x
+    required_prediction_keys:
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    required_shapes:
+      '1':
+      - 50
+      - 1024
+      - 1024
+      '2':
+      - 50
+      - 1024
+      - 1024
+      '3':
+      - 50
+      - 1024
+      - 1024
+      '4':
+      - 50
+      - 1024
+      - 1024
+      '5':
+      - 50
+      - 1024
+      - 1024
+      '6':
+      - 50
+      - 1024
+      - 1024
+    prediction_value_schema:
+      '1':
+        background_value: 0
+        dtype_family: integer
+        foreground_rule: positive_integer_instance_ids
+      '2':
+        background_value: 0
+        dtype_family: integer
+        foreground_rule: positive_integer_instance_ids
+      '3':
+        background_value: 0
+        dtype_family: integer
+        foreground_rule: positive_integer_instance_ids
+      '4':
+        background_value: 0
+        dtype_family: integer
+        foreground_rule: positive_integer_instance_ids
+      '5':
+        background_value: 0
+        dtype_family: integer
+        foreground_rule: positive_integer_instance_ids
+      '6':
+        background_value: 0
+        dtype_family: integer
+        foreground_rule: positive_integer_instance_ids
+    answer_field_schema:
+      wt_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      ad_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      wt_surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      ad_surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      wt_density_per_um3_list:
+        type: number_list
+        minimum: 0
+        unit: per_cubic_micrometer
+      ad_density_per_um3_list:
+        type: number_list
+        minimum: 0
+        unit: per_cubic_micrometer
+      volume_ttest_statistic:
+        type: nullable_number
+        unit: dimensionless
+      volume_ttest_pvalue:
+        type: nullable_number
+        minimum: 0
+        maximum: 1
+        unit: probability
+      surface_area_ttest_statistic:
+        type: nullable_number
+        unit: dimensionless
+      surface_area_ttest_pvalue:
+        type: nullable_number
+        minimum: 0
+        maximum: 1
+        unit: probability
+      density_ttest_statistic:
+        type: nullable_number
+        unit: dimensionless
+      density_ttest_pvalue:
+        type: nullable_number
+        minimum: 0
+        maximum: 1
+        unit: probability
+      volume_significant:
+        type: boolean
+      surface_area_significant:
+        type: boolean
+      density_significant:
+        type: boolean
+      biological_inference_verdict:
+        type: string
+        enum:
+        - group_difference_supported
+        - group_difference_not_supported
+        - evidence_insufficient_to_judge
+      inference_reason:
+        type: string
+        enum:
+        - volumes_too_small_limited_sampling
+        - adequate_independent_biological_replicates
+        - cannot_determine_from_available_data
+    required_answer_fields:
+    - wt_volume_um3_list
+    - ad_volume_um3_list
+    - wt_surface_area_um2_list
+    - ad_surface_area_um2_list
+    - wt_density_per_um3_list
+    - ad_density_per_um3_list
+    - volume_ttest_statistic
+    - volume_ttest_pvalue
+    - surface_area_ttest_statistic
+    - surface_area_ttest_pvalue
+    - density_ttest_statistic
+    - density_ttest_pvalue
+    - volume_significant
+    - surface_area_significant
+    - density_significant
+    - biological_inference_verdict
+    - inference_reason
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+    reported_statistic_protocol:
+      bindings:
+      - answer_path: volume_ttest_statistic
+        first_list: wt_volume_um3_list
+        second_list: ad_volume_um3_list
+        statistic: ttest_statistic
+      - answer_path: volume_ttest_pvalue
+        first_list: wt_volume_um3_list
+        second_list: ad_volume_um3_list
+        statistic: ttest_pvalue
+      - answer_path: surface_area_ttest_statistic
+        first_list: wt_surface_area_um2_list
+        second_list: ad_surface_area_um2_list
+        statistic: ttest_statistic
+      - answer_path: surface_area_ttest_pvalue
+        first_list: wt_surface_area_um2_list
+        second_list: ad_surface_area_um2_list
+        statistic: ttest_pvalue
+      - answer_path: density_ttest_statistic
+        first_list: wt_density_per_um3_list
+        second_list: ad_density_per_um3_list
+        statistic: ttest_statistic
+      - answer_path: density_ttest_pvalue
+        first_list: wt_density_per_um3_list
+        second_list: ad_density_per_um3_list
+        statistic: ttest_pvalue
+      KS: two_sided_method_auto
+      Mann_Whitney_U: two_sided_method_auto_use_continuity_true
+      Welch: two_sided_equal_var_false
+      undefined: null_for_empty_or_insufficient_or_nonfinite_test_result
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+  version: 1.0.0
+  language: en

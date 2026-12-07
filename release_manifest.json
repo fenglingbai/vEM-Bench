@@ -1,0 +1,612 @@
+{
+  "version": "1.0.0",
+  "distribution": "public",
+  "benchmark_task_count": 235,
+  "task_count": 100,
+  "locally_scorable_task_count": 30,
+  "tasks": [
+    {
+      "task_id": "ac3ac4_anisotropic_to_isotropic_resampling_001",
+      "tier": "task_open",
+      "task_card": "tasks/ac3ac4_anisotropic_to_isotropic_resampling_001/task.yaml",
+      "sha256": "17692d7e860d7009beaf79244e2080f6601efc862f51d14cd6314050b20c4dd2"
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac3_daniel_neuron_reconstruction_001",
+      "tier": "task_open",
+      "task_card": "tasks/ac3ac4_kasthuri_ac3_daniel_neuron_reconstruction_001/task.yaml",
+      "sha256": "9a39147a9ec85c116f42d69b8d308ba111796c6a2f76932d968951b4e4101519"
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac3_synapse_morphology_distribution_001",
+      "tier": "fully_open",
+      "task_card": "tasks/ac3ac4_kasthuri_ac3_synapse_morphology_distribution_001/task.yaml",
+      "sha256": "5e66ca06babd9bd2e3f0c85fcdf4857b00f4009e7cdaff9e5e44507e72f9da33"
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac3_synapse_reconstruction_001",
+      "tier": "fully_open",
+      "task_card": "tasks/ac3ac4_kasthuri_ac3_synapse_reconstruction_001/task.yaml",
+      "sha256": "f0669e33b4b05914fa8b55e39739f60517299bbfae1284bf071694fdd95f2543"
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac4_daniel_neuron_reconstruction_001",
+      "tier": "task_open",
+      "task_card": "tasks/ac3ac4_kasthuri_ac4_daniel_neuron_reconstruction_001/task.yaml",
+      "sha256": "c80af066d91da5586b85d9a92d1214e173d656672bd0d93339a02c3c7f47c56f"
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac4_synapse_morphology_distribution_001",
+      "tier": "fully_open",
+      "task_card": "tasks/ac3ac4_kasthuri_ac4_synapse_morphology_distribution_001/task.yaml",
+      "sha256": "c31e2071c99729d6054bf4a466f014c98b4c0229d4cebee6fb6d89a191770858"
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_ac4_synapse_reconstruction_001",
+      "tier": "fully_open",
+      "task_card": "tasks/ac3ac4_kasthuri_ac4_synapse_reconstruction_001/task.yaml",
+      "sha256": "bd458c2997c74dc3f306e1727044b23270e697e48388b7cac755684017fd7fda"
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_neuron_distribution_comparison_001",
+      "tier": "task_open",
+      "task_card": "tasks/ac3ac4_kasthuri_neuron_distribution_comparison_001/task.yaml",
+      "sha256": "b74d64377083e1b2a80c895bce8915fe12fcfa4bd958f54d566ea77372abc083"
+    },
+    {
+      "task_id": "ac3ac4_kasthuri_synapse_distribution_comparison_001",
+      "tier": "fully_open",
+      "task_card": "tasks/ac3ac4_kasthuri_synapse_distribution_comparison_001/task.yaml",
+      "sha256": "aca244d8432c6574dc28fdf446e2a36aa7152ef61ac21d26fc805d06492f2311"
+    },
+    {
+      "task_id": "axonem_human_axon_instance_segmentation_001",
+      "tier": "fully_open",
+      "task_card": "tasks/axonem_human_axon_instance_segmentation_001/task.yaml",
+      "sha256": "be0e8e6230a5dc829cbca6bbc52460a15e238d9724d60442a8563a660d097dc4"
+    },
+    {
+      "task_id": "axonem_human_axon_morphology_distribution_001",
+      "tier": "task_open",
+      "task_card": "tasks/axonem_human_axon_morphology_distribution_001/task.yaml",
+      "sha256": "ddd87cf961bdfe48eff605e407f3973dd8c821dfc44765c95d4f96b9c10d186e"
+    },
+    {
+      "task_id": "axonem_human_mouse_axon_distribution_comparison_001",
+      "tier": "task_open",
+      "task_card": "tasks/axonem_human_mouse_axon_distribution_comparison_001/task.yaml",
+      "sha256": "f2246445b216ac29cc4b4c5c337fbe64360c0fdfa030403fe62e3da81600bb51"
+    },
+    {
+      "task_id": "axonem_human_to_mouse_transfer_001",
+      "tier": "task_open",
+      "task_card": "tasks/axonem_human_to_mouse_transfer_001/task.yaml",
+      "sha256": "c8cd020ea1eaac57f41a8067e926200f5614787381c978986ddd43e1ac380700"
+    },
+    {
+      "task_id": "axonem_microns_to_ac3ac4_axon_transfer_001",
+      "tier": "task_open",
+      "task_card": "tasks/axonem_microns_to_ac3ac4_axon_transfer_001/task.yaml",
+      "sha256": "1aadcd77fb0988000991739f155db11923cebce88a05e7d5321ef037c0916acf"
+    },
+    {
+      "task_id": "axonem_mouse_generic_model_full_dataset_axon_reconstruction_001",
+      "tier": "task_open",
+      "task_card": "tasks/axonem_mouse_generic_model_full_dataset_axon_reconstruction_001/task.yaml",
+      "sha256": "2be1a24fef5bcb4c77b21b394e509007342703a8ba409f5ae5506edce03a3ad6"
+    },
+    {
+      "task_id": "cremi_abc_cleft_distribution_comparison_001",
+      "tier": "task_open",
+      "task_card": "tasks/cremi_abc_cleft_distribution_comparison_001/task.yaml",
+      "sha256": "e6cfc51e5c8746b6111a2728fd3b28bb8c300fce78f73d3e66e026a03e1b8176"
+    },
+    {
+      "task_id": "cremi_anisotropic_to_isotropic_resampling_001",
+      "tier": "task_open",
+      "task_card": "tasks/cremi_anisotropic_to_isotropic_resampling_001/task.yaml",
+      "sha256": "caf991fbcf54085c69750182fe29533e1bf0249f5e386c2718a36517b30051ee"
+    },
+    {
+      "task_id": "cremi_generic_model_abc_cleft_reconstruction_001",
+      "tier": "task_open",
+      "task_card": "tasks/cremi_generic_model_abc_cleft_reconstruction_001/task.yaml",
+      "sha256": "12396ea771bef0501245ea24b349768b51b39620e787ce4c17d347c271f5b732"
+    },
+    {
+      "task_id": "cremi_generic_model_abc_neuron_reconstruction_001",
+      "tier": "task_open",
+      "task_card": "tasks/cremi_generic_model_abc_neuron_reconstruction_001/task.yaml",
+      "sha256": "6e3993aa708d840d53637bc89019d3d3076338ede47a2aeedf5b527782eeb44f"
+    },
+    {
+      "task_id": "cremi_group_inference_boundary_001",
+      "tier": "fully_open",
+      "task_card": "tasks/cremi_group_inference_boundary_001/task.yaml",
+      "sha256": "cd2b43308faa106a1fb6255b9335948f38564f5454f3ee3a77a9deae2fc58e53"
+    },
+    {
+      "task_id": "cross_dataset_lucchi_to_wtad_mito_transfer_001",
+      "tier": "task_open",
+      "task_card": "tasks/cross_dataset_lucchi_to_wtad_mito_transfer_001/task.yaml",
+      "sha256": "e4ecaaea5389c50a72d887b628628c9f1f505bf61559e43bf4cd5abe4a3924c1"
+    },
+    {
+      "task_id": "cross_dataset_mitoemv2_to_lucchi_mito_semantic_transfer_001",
+      "tier": "task_open",
+      "task_card": "tasks/cross_dataset_mitoemv2_to_lucchi_mito_semantic_transfer_001/task.yaml",
+      "sha256": "c126a3d35ede9bab758d7537047e3b1b3e8f4882f157432ad2e3396e28889c6b"
+    },
+    {
+      "task_id": "cross_dataset_nucmm_to_microns_nucleus_presence_transfer_001",
+      "tier": "task_open",
+      "task_card": "tasks/cross_dataset_nucmm_to_microns_nucleus_presence_transfer_001/task.yaml",
+      "sha256": "fbf6ef591a2ffda4be2d96f9bb8cadc98e53557e2c9681aefade8922440ae854"
+    },
+    {
+      "task_id": "fib25_fewshot_neuron_instance_segmentation_001",
+      "tier": "task_open",
+      "task_card": "tasks/fib25_fewshot_neuron_instance_segmentation_001/task.yaml",
+      "sha256": "6317cf7e657506415a390f9cea4034248392501397e9f29ea38f213ed910a562"
+    },
+    {
+      "task_id": "fib25_hemibrain_intensity_histogram_comparison_001",
+      "tier": "fully_open",
+      "task_card": "tasks/fib25_hemibrain_intensity_histogram_comparison_001/task.yaml",
+      "sha256": "4a47502c3b652cb464f1c271c0917d814b4896a4baf2a60aa79a3ffb135f68f7"
+    },
+    {
+      "task_id": "fib25_neuron_density_comparison_001",
+      "tier": "task_open",
+      "task_card": "tasks/fib25_neuron_density_comparison_001/task.yaml",
+      "sha256": "b769c530baaabacee2e0d4fa5286855bf2b9ac61d875b4cef89b75168c7fec9e"
+    },
+    {
+      "task_id": "fib25_neuron_full_supervised_001",
+      "tier": "task_open",
+      "task_card": "tasks/fib25_neuron_full_supervised_001/task.yaml",
+      "sha256": "c085dc9df0b3735f6abb4f9ea075f94864fd2108e0e3b67d347a96829e9639c4"
+    },
+    {
+      "task_id": "fib25_neuron_instance_segmentation_001",
+      "tier": "task_open",
+      "task_card": "tasks/fib25_neuron_instance_segmentation_001/task.yaml",
+      "sha256": "c992b9244e48f587a0fc7c98729eb62ebf101007dfbcfe709878476fc9588f88"
+    },
+    {
+      "task_id": "fib25_neuron_morphology_analysis_001",
+      "tier": "task_open",
+      "task_card": "tasks/fib25_neuron_morphology_analysis_001/task.yaml",
+      "sha256": "19014937bb64ef502510ac4dc41671ad2b088ee17bcdef015c9b726dd4b43278"
+    },
+    {
+      "task_id": "fib25_neuron_morphology_distribution_001",
+      "tier": "task_open",
+      "task_card": "tasks/fib25_neuron_morphology_distribution_001/task.yaml",
+      "sha256": "66ada232a167e16ec2471e40e877b8da2621feea4a97d4e68c81504d68c46d64"
+    },
+    {
+      "task_id": "fib25_neuron_semi_supervised_001",
+      "tier": "task_open",
+      "task_card": "tasks/fib25_neuron_semi_supervised_001/task.yaml",
+      "sha256": "c719597fff0fa154ec00c64567976586ff445eed87154611ed9f1e68770e0003"
+    },
+    {
+      "task_id": "hemibrain_eb_inner_neuron_instance_segmentation_001",
+      "tier": "fully_open",
+      "task_card": "tasks/hemibrain_eb_inner_neuron_instance_segmentation_001/task.yaml",
+      "sha256": "0b383032ebd03bdc713f760e1bcedd0720d0967b1097054a05c943d2a615d3f3"
+    },
+    {
+      "task_id": "hemibrain_lh_neuron_instance_segmentation_001",
+      "tier": "task_open",
+      "task_card": "tasks/hemibrain_lh_neuron_instance_segmentation_001/task.yaml",
+      "sha256": "b6137f9c25b841890088c01d07c84835f058f8b7412030d1f3d601b91b6268d0"
+    },
+    {
+      "task_id": "hemibrain_lh_roi_neuron_morphology_001",
+      "tier": "task_open",
+      "task_card": "tasks/hemibrain_lh_roi_neuron_morphology_001/task.yaml",
+      "sha256": "23c3bf8dbb9ed121a912a489b4090c399c3cb2e82d096e665754f56970750204"
+    },
+    {
+      "task_id": "hemibrain_neuron_morphology_analysis_001",
+      "tier": "task_open",
+      "task_card": "tasks/hemibrain_neuron_morphology_analysis_001/task.yaml",
+      "sha256": "354745455bd06232822a8bfdb5699055b7c4096bf593f2f614d64096a13e5fde"
+    },
+    {
+      "task_id": "lucchi_axonem_intensity_histogram_comparison_001",
+      "tier": "fully_open",
+      "task_card": "tasks/lucchi_axonem_intensity_histogram_comparison_001/task.yaml",
+      "sha256": "429bd159376bb003616857a2928458d881ee1514ffa878ea0d3f7f0c04e378bd"
+    },
+    {
+      "task_id": "lucchi_intensity_shift_robustness_001",
+      "tier": "task_open",
+      "task_card": "tasks/lucchi_intensity_shift_robustness_001/task.yaml",
+      "sha256": "122ef09c00d939262a98f387983a1e440a34857751842cb56811f83f2d5808f2"
+    },
+    {
+      "task_id": "lucchi_mitochondria_semantic_segmentation_001",
+      "tier": "task_open",
+      "task_card": "tasks/lucchi_mitochondria_semantic_segmentation_001/task.yaml",
+      "sha256": "b86e28d3b441cd686bf0cd9286725f2e0d34926d32fd58dcee7e3ea9794c4a63"
+    },
+    {
+      "task_id": "lucchi_semi_supervised_mitochondria_001",
+      "tier": "task_open",
+      "task_card": "tasks/lucchi_semi_supervised_mitochondria_001/task.yaml",
+      "sha256": "7db90934c87c14579264d1f7b2b9f7b03e175a6ce075f6d39a1019fda304a65f"
+    },
+    {
+      "task_id": "lucchi_train_test_mitochondria_component_comparison_001",
+      "tier": "task_open",
+      "task_card": "tasks/lucchi_train_test_mitochondria_component_comparison_001/task.yaml",
+      "sha256": "3f076e2506012069b97ba29d9da0efc783e207062eefc2db77e0fbd8e28ff006"
+    },
+    {
+      "task_id": "microns_basil_axial_boundary_s0_001",
+      "tier": "task_open",
+      "task_card": "tasks/microns_basil_axial_boundary_s0_001/task.yaml",
+      "sha256": "4de675f9afca701a23fb1d329653f849d7855fcfc66a2b135371db36a41c7a64"
+    },
+    {
+      "task_id": "microns_basil_dual_validation_generalization_001",
+      "tier": "fully_open",
+      "task_card": "tasks/microns_basil_dual_validation_generalization_001/task.yaml",
+      "sha256": "f82fb59623654a55abd9c80b8d94eea5cf064b0a60f66126a070d46ff7fbe7ed"
+    },
+    {
+      "task_id": "microns_basil_neuron_instance_segmentation_001",
+      "tier": "task_open",
+      "task_card": "tasks/microns_basil_neuron_instance_segmentation_001/task.yaml",
+      "sha256": "ef03d9d4aa36ec9873b80fbf57d505e5f8de45f3f97775e6b67ac5c7c493a976"
+    },
+    {
+      "task_id": "microns_basil_neuron_morphometry_001",
+      "tier": "task_open",
+      "task_card": "tasks/microns_basil_neuron_morphometry_001/task.yaml",
+      "sha256": "7012de869660d45ee35be484ad2cd169d059369b7325b37bbcfb16b9ae5101e3"
+    },
+    {
+      "task_id": "microns_basil_neuron_semantic_segmentation_001",
+      "tier": "task_open",
+      "task_card": "tasks/microns_basil_neuron_semantic_segmentation_001/task.yaml",
+      "sha256": "15162f9f786336342bb67ecafb71ae5dbded3fe5bd5edfd6b1e7127c85fa0827"
+    },
+    {
+      "task_id": "microns_basil_test11_calibration_001",
+      "tier": "task_open",
+      "task_card": "tasks/microns_basil_test11_calibration_001/task.yaml",
+      "sha256": "b059efd59835b5713acf6151903d7383201352ebe43bcc6419015966849feab4"
+    },
+    {
+      "task_id": "microns_basil_to_minnie_neuron_transfer_001",
+      "tier": "fully_open",
+      "task_card": "tasks/microns_basil_to_minnie_neuron_transfer_001/task.yaml",
+      "sha256": "983f1ba5ba078a66e269dbb4166f0cde8f8a65d5c4e1cf7d8091a9566d300ed7"
+    },
+    {
+      "task_id": "microns_basil_to_pinky_neuron_transfer_001",
+      "tier": "fully_open",
+      "task_card": "tasks/microns_basil_to_pinky_neuron_transfer_001/task.yaml",
+      "sha256": "1361670eef79cb194f05df7006837d36e7027221612b82904947e25d5114dc46"
+    },
+    {
+      "task_id": "microns_minnie_neuron_instance_segmentation_001",
+      "tier": "task_open",
+      "task_card": "tasks/microns_minnie_neuron_instance_segmentation_001/task.yaml",
+      "sha256": "05bffba81f8a742aaf127c645a712d488ec1eabf43b205f98ca2b7c9ed6aa157"
+    },
+    {
+      "task_id": "microns_minnie_neuron_morphometry_001",
+      "tier": "task_open",
+      "task_card": "tasks/microns_minnie_neuron_morphometry_001/task.yaml",
+      "sha256": "146fec27ce8be68e6c98e76a5cdaddd1982502e46e5dfae7e5fca9eeba0b139b"
+    },
+    {
+      "task_id": "microns_minnie_to_pinky_neuron_transfer_001",
+      "tier": "task_open",
+      "task_card": "tasks/microns_minnie_to_pinky_neuron_transfer_001/task.yaml",
+      "sha256": "e84f27bedb585abf8984a1c73187abf5bfcbf99f37f159b82383546b200eb6bf"
+    },
+    {
+      "task_id": "microns_outlier_slice_detection_001",
+      "tier": "task_open",
+      "task_card": "tasks/microns_outlier_slice_detection_001/task.yaml",
+      "sha256": "55ebb19bb3c294b5187a10734fdb4bae0495a986073a16aff2060b70571d5906"
+    },
+    {
+      "task_id": "microns_pinky_neuron_instance_segmentation_001",
+      "tier": "task_open",
+      "task_card": "tasks/microns_pinky_neuron_instance_segmentation_001/task.yaml",
+      "sha256": "3a039c348b1f38013514b0baa8e4a385a1ff85c168b646c2faaeff4df81a6bbb"
+    },
+    {
+      "task_id": "microns_pinky_neuron_morphometry_001",
+      "tier": "task_open",
+      "task_card": "tasks/microns_pinky_neuron_morphometry_001/task.yaml",
+      "sha256": "21b903e2e1a8f5c524136f3414e78d6ca41a4909038da5828dd5044434a51ec7"
+    },
+    {
+      "task_id": "microns_pinky_to_minnie_neuron_transfer_001",
+      "tier": "task_open",
+      "task_card": "tasks/microns_pinky_to_minnie_neuron_transfer_001/task.yaml",
+      "sha256": "467912136a7abd69173debcf88e8210bfc024544fbbf6591219a341c5f3ee9ef"
+    },
+    {
+      "task_id": "mitoem_h_r_intensity_histogram_comparison_001",
+      "tier": "task_open",
+      "task_card": "tasks/mitoem_h_r_intensity_histogram_comparison_001/task.yaml",
+      "sha256": "59660d32651d7a882c79b5aeabb1fde52353a40cfa914943f21738fbe5a20fec"
+    },
+    {
+      "task_id": "mitoemv1_group_inference_boundary_001",
+      "tier": "task_open",
+      "task_card": "tasks/mitoemv1_group_inference_boundary_001/task.yaml",
+      "sha256": "cae0a4a1db4379b44920ed96b1306d6b5bab86b853abc8afead4a99b63249dcc"
+    },
+    {
+      "task_id": "mitoemv1_h_anisotropic_to_isotropic_resampling_001",
+      "tier": "fully_open",
+      "task_card": "tasks/mitoemv1_h_anisotropic_to_isotropic_resampling_001/task.yaml",
+      "sha256": "884c33ecd37ef359e403ec07d9b65d99d7fb8f40e18834cea953794019f9f835"
+    },
+    {
+      "task_id": "mitoemv1_h_generic_model_full_dataset_mitochondria_reconstruction_001",
+      "tier": "task_open",
+      "task_card": "tasks/mitoemv1_h_generic_model_full_dataset_mitochondria_reconstruction_001/task.yaml",
+      "sha256": "28ffe0115540f5a76df60554bf249baecb31e1f922e08419d60967c5c52e5eda"
+    },
+    {
+      "task_id": "mitoemv1_h_mitochondria_instance_segmentation_001",
+      "tier": "task_open",
+      "task_card": "tasks/mitoemv1_h_mitochondria_instance_segmentation_001/task.yaml",
+      "sha256": "d96f026e698d8f8de3f721e58b64a0150e5d63935b869db891e287ec270db359"
+    },
+    {
+      "task_id": "mitoemv1_r_generic_model_full_dataset_mitochondria_reconstruction_001",
+      "tier": "task_open",
+      "task_card": "tasks/mitoemv1_r_generic_model_full_dataset_mitochondria_reconstruction_001/task.yaml",
+      "sha256": "ccb4b43035ed56cb62e797a54c4708f2a97bc6bd23026f9fda813daa08af1705"
+    },
+    {
+      "task_id": "mitoemv2_mitochondria_morphology_analysis_001",
+      "tier": "fully_open",
+      "task_card": "tasks/mitoemv2_mitochondria_morphology_analysis_001/task.yaml",
+      "sha256": "a4e419f4c90edded51911c1112ad0f5f14240aa6a6fc79adbb5375a81e6baf1e"
+    },
+    {
+      "task_id": "mitoemv2_pyra_mitochondria_classical_threshold_density_001",
+      "tier": "task_open",
+      "task_card": "tasks/mitoemv2_pyra_mitochondria_classical_threshold_density_001/task.yaml",
+      "sha256": "7f57c53dc1a2d93c0aa19543570f17c5b995ad052fbb4d220f48661dbf407f13"
+    },
+    {
+      "task_id": "mitoemv2_pyra_mitochondria_fewshot_001",
+      "tier": "task_open",
+      "task_card": "tasks/mitoemv2_pyra_mitochondria_fewshot_001/task.yaml",
+      "sha256": "89e38ff06cd95a37c05ddc36eb3b21c9cfa4abe5dac93946a4a2796e4013dd6e"
+    },
+    {
+      "task_id": "mitoemv2_pyra_mitochondria_instance_segmentation_001",
+      "tier": "task_open",
+      "task_card": "tasks/mitoemv2_pyra_mitochondria_instance_segmentation_001/task.yaml",
+      "sha256": "dc4570a6e9e771fa66023b7792f9ba75abb1164e00ba9ba045da7752f59fcbaf"
+    },
+    {
+      "task_id": "mitoemv2_pyra_mitochondria_morphometry_001",
+      "tier": "task_open",
+      "task_card": "tasks/mitoemv2_pyra_mitochondria_morphometry_001/task.yaml",
+      "sha256": "16eb48d5cfc82e16ac1861009fd34073e06cd5a123eba290be58d06e89760e12"
+    },
+    {
+      "task_id": "mitoemv2_pyra_mitochondria_semantic_segmentation_001",
+      "tier": "task_open",
+      "task_card": "tasks/mitoemv2_pyra_mitochondria_semantic_segmentation_001/task.yaml",
+      "sha256": "633c220180f70c9ead81792b7c31e3f92b2c8110429659d727a4eb384472a260"
+    },
+    {
+      "task_id": "mitoemv2_pyra_mitochondria_semi_supervised_001",
+      "tier": "task_open",
+      "task_card": "tasks/mitoemv2_pyra_mitochondria_semi_supervised_001/task.yaml",
+      "sha256": "3e5c0a3cd7d819438dda47eb3f4ae8bcab183c00a7c9c5344f64c3fadf243b1b"
+    },
+    {
+      "task_id": "mitoemv2_to_mitoemv1_transfer_001",
+      "tier": "task_open",
+      "task_card": "tasks/mitoemv2_to_mitoemv1_transfer_001/task.yaml",
+      "sha256": "e44e6e470093cdc3b2e85a2efcbad8e6e091c58dc30bafdcefc98890f5e954b0"
+    },
+    {
+      "task_id": "nucmm_z_adjacent_patch_leakage_check_001",
+      "tier": "fully_open",
+      "task_card": "tasks/nucmm_z_adjacent_patch_leakage_check_001/task.yaml",
+      "sha256": "e2a3d8c12773ff2b82de1ecaf293dbae65d0a65a97d3372627b6e6ce9120d589"
+    },
+    {
+      "task_id": "nucmm_z_generic_model_full_dataset_nuclei_reconstruction_001",
+      "tier": "task_open",
+      "task_card": "tasks/nucmm_z_generic_model_full_dataset_nuclei_reconstruction_001/task.yaml",
+      "sha256": "4c2579162ce953642b226cca45cc86caeea0118031eea741d11179951d7e76ca"
+    },
+    {
+      "task_id": "nucmm_z_nuclei_count_ranking_001",
+      "tier": "task_open",
+      "task_card": "tasks/nucmm_z_nuclei_count_ranking_001/task.yaml",
+      "sha256": "d29682bece685f9adc9001da130e69dcb95b01c45706b3db9e6c0c4143ffb3d8"
+    },
+    {
+      "task_id": "nucmm_z_nuclei_density_analysis_001",
+      "tier": "task_open",
+      "task_card": "tasks/nucmm_z_nuclei_density_analysis_001/task.yaml",
+      "sha256": "d9c39e69a6adcb011f48078fb39ed2dd6a7d1eb524e32f11cec342cf4f7fe892"
+    },
+    {
+      "task_id": "nucmm_z_nuclei_fewshot_001",
+      "tier": "task_open",
+      "task_card": "tasks/nucmm_z_nuclei_fewshot_001/task.yaml",
+      "sha256": "25777ad6ba69229894a67e2b61ca1c8fe33e2dd336ef027d72e0fd0f3e45637e"
+    },
+    {
+      "task_id": "nucmm_z_nuclei_instance_segmentation_001",
+      "tier": "task_open",
+      "task_card": "tasks/nucmm_z_nuclei_instance_segmentation_001/task.yaml",
+      "sha256": "6aa0f25f380a440f99f63589a74f680db1b018eb372197c09c1a266f4063efc4"
+    },
+    {
+      "task_id": "nucmm_z_nuclei_morphometry_001",
+      "tier": "task_open",
+      "task_card": "tasks/nucmm_z_nuclei_morphometry_001/task.yaml",
+      "sha256": "c868b9f9028f3c4bda1a07295ce3276e6ffe193a776891e0a002e4712b03a18e"
+    },
+    {
+      "task_id": "nucmm_z_nuclei_semantic_segmentation_001",
+      "tier": "task_open",
+      "task_card": "tasks/nucmm_z_nuclei_semantic_segmentation_001/task.yaml",
+      "sha256": "7e783a656d3593725cfa9b36825bf8f3adb97a9597830cedcd7911818f6f4b88"
+    },
+    {
+      "task_id": "nucmm_z_nuclei_semi_supervised_001",
+      "tier": "task_open",
+      "task_card": "tasks/nucmm_z_nuclei_semi_supervised_001/task.yaml",
+      "sha256": "a6eb439820feaa95756545c70b03251d79d91a4aa5a9db54899aadfe0cd33a90"
+    },
+    {
+      "task_id": "nucmm_z_spatial_block_generalization_001",
+      "tier": "task_open",
+      "task_card": "tasks/nucmm_z_spatial_block_generalization_001/task.yaml",
+      "sha256": "3c4e250d3b6c6c59deb283f71e36f8df70c17c1209e08352a11ef44b49bcfb5e"
+    },
+    {
+      "task_id": "syconn_ac3ac4_intensity_histogram_comparison_001",
+      "tier": "task_open",
+      "task_card": "tasks/syconn_ac3ac4_intensity_histogram_comparison_001/task.yaml",
+      "sha256": "44ef12702f7bb94d445dc46b5e2f513eef9fd433b479f8716dbcef29f62139d5"
+    },
+    {
+      "task_id": "syconn_biological_inference_boundary_001",
+      "tier": "task_open",
+      "task_card": "tasks/syconn_biological_inference_boundary_001/task.yaml",
+      "sha256": "470bb979d8daf963a46001bfc1cffa1ee507e72dd490c6eeac513666c0f5a5c9"
+    },
+    {
+      "task_id": "syconn_complete_roi_multiclass_generalization_001",
+      "tier": "fully_open",
+      "task_card": "tasks/syconn_complete_roi_multiclass_generalization_001/task.yaml",
+      "sha256": "e5fde4228f0ebc7ff06a3a0ef4a7a17c79f5ea2d76f946686b1ff235448af522"
+    },
+    {
+      "task_id": "syconn_fewshot_ultrastructure_semantic_segmentation_001",
+      "tier": "fully_open",
+      "task_card": "tasks/syconn_fewshot_ultrastructure_semantic_segmentation_001/task.yaml",
+      "sha256": "6444f6f2e4c7fede8bec0834e3bdb2ecc10800c4cb1741804a9eed7beaba730f"
+    },
+    {
+      "task_id": "syconn_intensity_inversion_correction_001",
+      "tier": "task_open",
+      "task_card": "tasks/syconn_intensity_inversion_correction_001/task.yaml",
+      "sha256": "906aa6f3c2d960eddcdbc83f4cc714f001c5192e12da51e4ec56c12f0e7a2423"
+    },
+    {
+      "task_id": "syconn_mitochondria_segmentation_001",
+      "tier": "fully_open",
+      "task_card": "tasks/syconn_mitochondria_segmentation_001/task.yaml",
+      "sha256": "b750c7d8f574a537eba820693a4f416462cba17b4a1543d2bbe2cd548b47f1dc"
+    },
+    {
+      "task_id": "syconn_partial_label_awareness_001",
+      "tier": "task_open",
+      "task_card": "tasks/syconn_partial_label_awareness_001/task.yaml",
+      "sha256": "b727331af2a1bd2309116a2fccf48bbeb025a4193e0cec38cb9c8cad3c072aad"
+    },
+    {
+      "task_id": "syconn_ultrastructure_semantic_segmentation_001",
+      "tier": "fully_open",
+      "task_card": "tasks/syconn_ultrastructure_semantic_segmentation_001/task.yaml",
+      "sha256": "46cf4c0134b6efc73b017bfc440e8377f5473c342cc61142e929d06ad2d07dbe"
+    },
+    {
+      "task_id": "syconn_vesicle_cloud_density_comparison_001",
+      "tier": "fully_open",
+      "task_card": "tasks/syconn_vesicle_cloud_density_comparison_001/task.yaml",
+      "sha256": "f7d7084c6df9cd016f0c73734023fefadaba43b95b2ef2404b334507929bdd44"
+    },
+    {
+      "task_id": "syconn_volume0_ultrastructure_component_morphometry_001",
+      "tier": "fully_open",
+      "task_card": "tasks/syconn_volume0_ultrastructure_component_morphometry_001/task.yaml",
+      "sha256": "978a5979ba80cc4033c9f401008eac7a7e30183841fee8a3811187ce28e742e7"
+    },
+    {
+      "task_id": "waspsyn_biological_inference_boundary_001",
+      "tier": "task_open",
+      "task_card": "tasks/waspsyn_biological_inference_boundary_001/task.yaml",
+      "sha256": "fabef03137d98372307f3246f11bf8f9d2f9f7846f17e0f3a76283d07330942f"
+    },
+    {
+      "task_id": "waspsyn_fewshot_presynaptic_point_mask_segmentation_001",
+      "tier": "fully_open",
+      "task_card": "tasks/waspsyn_fewshot_presynaptic_point_mask_segmentation_001/task.yaml",
+      "sha256": "0922c6655c49c073beb3e6388246481b83ff4c90f5276d28f27ee97ed560b704"
+    },
+    {
+      "task_id": "waspsyn_point_density_calibration_001",
+      "tier": "fully_open",
+      "task_card": "tasks/waspsyn_point_density_calibration_001/task.yaml",
+      "sha256": "0f52a1ab915b4666d0e4925d9f38936e9752af0ba72ccffae630a8c360654dbe"
+    },
+    {
+      "task_id": "waspsyn_presynaptic_point_mask_segmentation_001",
+      "tier": "fully_open",
+      "task_card": "tasks/waspsyn_presynaptic_point_mask_segmentation_001/task.yaml",
+      "sha256": "cbd511f1c7dfc5d942cccc50985dc83a8f4426ebbb62765ecc0a8c2a061dee7b"
+    },
+    {
+      "task_id": "waspsyn_presynaptic_region_morphology_001",
+      "tier": "fully_open",
+      "task_card": "tasks/waspsyn_presynaptic_region_morphology_001/task.yaml",
+      "sha256": "e2bc3e1b91c69c12f3115e143d18698f4c8493ebcf67cb9432c6d99d83603b76"
+    },
+    {
+      "task_id": "waspsyn_synapse_point_density_analysis_001",
+      "tier": "fully_open",
+      "task_card": "tasks/waspsyn_synapse_point_density_analysis_001/task.yaml",
+      "sha256": "04241025b6c5b91506d3eb3d25858dd99d9e780019682f19aa936b1d77071f09"
+    },
+    {
+      "task_id": "waspsyn_synapse_point_reconstruction_001",
+      "tier": "fully_open",
+      "task_card": "tasks/waspsyn_synapse_point_reconstruction_001/task.yaml",
+      "sha256": "68559b611d75ce2295fa99db31ea9998de05e1327d79838a15b2681b7e0e0000"
+    },
+    {
+      "task_id": "waspsyn_synapse_point_semi_supervised_001",
+      "tier": "fully_open",
+      "task_card": "tasks/waspsyn_synapse_point_semi_supervised_001/task.yaml",
+      "sha256": "fac534d730d0b6892896d456ab1195592ac3f806799e062f6f13add3122ec0a4"
+    },
+    {
+      "task_id": "wtad_membrane_ad_group_train04_val05_test06_001",
+      "tier": "fully_open",
+      "task_card": "tasks/wtad_membrane_ad_group_train04_val05_test06_001/task.yaml",
+      "sha256": "81cc8388006d0bf9782bf2e4bdc0819def5efad63534977639c13bd5d01ddf46"
+    },
+    {
+      "task_id": "wtad_membrane_ad_to_wt_transfer_train04_05_val06_test01_02_03_001",
+      "tier": "task_open",
+      "task_card": "tasks/wtad_membrane_ad_to_wt_transfer_train04_05_val06_test01_02_03_001/task.yaml",
+      "sha256": "a1e5e0a1e53458c250f2a3ee3008b78ec636d2f9664fa918e223578e432dabb0"
+    },
+    {
+      "task_id": "wtad_wt_ad_mitochondria_group_comparison_001",
+      "tier": "task_open",
+      "task_card": "tasks/wtad_wt_ad_mitochondria_group_comparison_001/task.yaml",
+      "sha256": "c22a24a3d006dd834cf0fd516c0d1cc218584f2c137c1e07560b4bdf0cd66c57"
+    }
+  ],
+  "data_delivery": "External prepared assets; see data/README.md.",
+  "code_license": "MIT",
+  "task_and_documentation_license": "CC-BY-4.0"
+}

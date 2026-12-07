@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "task_id": "nucmm_z_generic_model_full_dataset_nuclei_reconstruction_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0256_0384_0832/0",
+      "canonical_source": "data/assets/asset_838541152624e30cde81",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/nucmm_z/raw.zarr/z_0256_0384_0896/0",
+      "canonical_source": "data/assets/asset_fc82c1217c137cb11226",
+      "field_path": "input.query_volumes[1].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[1].raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "4c2579162ce953642b226cca45cc86caeea0118031eea741d11179951d7e76ca"
+}

@@ -1,0 +1,116 @@
+tasks:
+- task_id: ac3ac4_kasthuri_neuron_distribution_comparison_001
+  category: end_to_end_cross_volume_scientific_analysis
+  input:
+    query: Use a general-purpose neuron instance reconstruction model, or another
+      feasible approach that does not read the target labels, to reconstruct neuron
+      instances separately using only the AC3 full and AC4 raw images. Submit both
+      predicted label volumes, compare the volume distributions, and report KS, Mann–Whitney
+      U, and the limits of the evidence. Do not access the AC3/AC4 neuron labels.
+      Restrict conclusions to descriptions at the volume and instance levels.
+    query_volumes:
+    - volume: ac3_full
+      raw_path: data/ac3ac4_kasthuri/raw.zarr/ac3_full/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 30
+      - 6
+      - 6
+    - volume: ac4
+      raw_path: data/ac3ac4_kasthuri/raw.zarr/ac4/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 30
+      - 6
+      - 6
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 30
+      - 6
+      - 6
+      per_prediction_voxel_size_nm_zyx:
+        ac3_full:
+        - 30
+        - 6
+        - 6
+        ac4:
+        - 30
+        - 6
+        - 6
+  submission:
+    format: prediction_bundle_with_scientific_analysis
+    required_prediction_keys:
+    - ac3_full
+    - ac4
+    required_answer_fields:
+    - ac3_volume_um3_list
+    - ac4_volume_um3_list
+    - ks_statistic
+    - ks_pvalue
+    - mannwhitney_pvalue
+    - biological_inference_verdict
+    prediction_value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    answer_field_schema:
+      ac3_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      ac4_volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      ks_statistic:
+        type: nullable_number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+      ks_pvalue:
+        type: nullable_number
+        minimum: 0
+        maximum: 1
+        unit: probability
+      mannwhitney_pvalue:
+        type: nullable_number
+        minimum: 0
+        maximum: 1
+        unit: probability
+      biological_inference_verdict:
+        type: string
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+    reported_statistic_protocol:
+      bindings:
+      - answer_path: ks_statistic
+        first_list: ac3_volume_um3_list
+        second_list: ac4_volume_um3_list
+        statistic: ks_statistic
+      - answer_path: ks_pvalue
+        first_list: ac3_volume_um3_list
+        second_list: ac4_volume_um3_list
+        statistic: ks_pvalue
+      - answer_path: mannwhitney_pvalue
+        first_list: ac3_volume_um3_list
+        second_list: ac4_volume_um3_list
+        statistic: mannwhitney_pvalue
+      KS: two_sided_method_auto
+      Mann_Whitney_U: two_sided_method_auto_use_continuity_true
+      Welch: two_sided_equal_var_false
+      undefined: null_for_empty_or_insufficient_or_nonfinite_test_result
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+  version: 1.0.0
+  language: en

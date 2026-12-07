@@ -1,0 +1,103 @@
+tasks:
+- task_id: mitoemv2_mitochondria_morphology_analysis_001
+  category: instance_reconstruction
+  input:
+    query: Train a model using the raw images and mitochondria instance annotations
+      of MitoEMv2 pyra_train01, pyra_train02, and pyra_train03. Use pyra_train04 to
+      select the model and hyperparameters. Reconstruct 3D mitochondria instances
+      from only the pyra_train07 raw image and submit a spatially aligned instance-label
+      volume. Do not access or use pyra_train07 labels.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    labeled_training_volumes:
+    - volume: pyra_train01
+      raw_path: data/mitoemv2/raw.zarr/pyra_train01/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train01/0
+      required_shape:
+      - 500
+      - 512
+      - 512
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train02
+      raw_path: data/mitoemv2/raw.zarr/pyra_train02/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train02/0
+      required_shape:
+      - 500
+      - 512
+      - 512
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train03
+      raw_path: data/mitoemv2/raw.zarr/pyra_train03/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train03/0
+      required_shape:
+      - 500
+      - 512
+      - 512
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    validation_volumes:
+    - volume: pyra_train04
+      raw_path: data/mitoemv2/raw.zarr/pyra_train04/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train04/0
+      required_shape:
+      - 500
+      - 512
+      - 512
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    query_volumes:
+    - volume: pyra_train07
+      raw_path: data/mitoemv2/raw.zarr/pyra_train07/0
+      label_access: forbidden
+      required_shape:
+      - 500
+      - 512
+      - 512
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+  submission:
+    format: zarr_label_volume
+    array_axes:
+    - z
+    - y
+    - x
+    prediction_path_field: prediction_path
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    value_semantics: 0 is background; positive integers identify instances.
+    required_shape:
+    - 500
+    - 512
+    - 512
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "task_id": "fib25_neuron_morphology_distribution_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/fib25/raw.zarr/test_1/0",
+      "canonical_source": "data/assets/asset_ce01ea667afcfa2e142d",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/fib25/raw.zarr/train_1/0",
+      "canonical_source": "data/assets/asset_174f41f5cc9f9440a828",
+      "field_path": "input.support_volumes[0].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/fib25/raw.zarr/train_2/0",
+      "canonical_source": "data/assets/asset_397878456f67a8548961",
+      "field_path": "input.support_volumes[1].raw_path",
+      "access_role": "support",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.support_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/fib25/training_labels.zarr/neurons/train_1/0",
+      "canonical_source": "data/assets/asset_fb3b89d281a93189910c",
+      "field_path": "input.support_volumes[0].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/fib25/training_labels.zarr/neurons/train_2/0",
+      "canonical_source": "data/assets/asset_44629c54ead14381e3a1",
+      "field_path": "input.support_volumes[1].annotation_path",
+      "access_role": "support",
+      "data_kind": "label",
+      "field_paths": [
+        "input.support_volumes[1].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "66ada232a167e16ec2471e40e877b8da2621feea4a97d4e68c81504d68c46d64"
+}

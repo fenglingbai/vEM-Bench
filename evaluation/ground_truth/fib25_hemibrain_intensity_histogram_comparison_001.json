@@ -1,0 +1,19 @@
+{
+  "classical_image_processing": {
+    "fib25_hemibrain_intensity_histogram_comparison_001": {
+      "group1_mean": 138.367664896,
+      "group1_p01": 58.0,
+      "group1_p50": 137.0,
+      "group1_p99": 225.0,
+      "group1_std": 44.60105863205771,
+      "group2_mean": 173.51881229877472,
+      "group2_p01": 108.0,
+      "group2_p50": 174.0,
+      "group2_p99": 229.0,
+      "group2_std": 24.888488290782032,
+      "significant": true,
+      "ttest_pvalue": 0.0,
+      "ttest_statistic": -3060.355736898326
+    }
+  }
+}

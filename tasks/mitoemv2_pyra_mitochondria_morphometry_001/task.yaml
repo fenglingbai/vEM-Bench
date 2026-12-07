@@ -1,0 +1,150 @@
+tasks:
+- task_id: mitoemv2_pyra_mitochondria_morphometry_001
+  category: end_to_end_reconstruction_morphometry
+  input:
+    query: Reconstruct instances using only the pyra_train15, pyra_train16, and pyra_train17
+      raw images. Evaluation includes cross-volume morphological consistency and performance
+      on the worst-performing volume. Access to target labels is forbidden.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    support_volumes:
+    - volume: pyra_train01
+      raw_path: data/mitoemv2/raw.zarr/pyra_train01/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train01/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train02
+      raw_path: data/mitoemv2/raw.zarr/pyra_train02/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train02/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train03
+      raw_path: data/mitoemv2/raw.zarr/pyra_train03/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train03/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train04
+      raw_path: data/mitoemv2/raw.zarr/pyra_train04/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train04/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train07
+      raw_path: data/mitoemv2/raw.zarr/pyra_train07/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train07/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train08
+      raw_path: data/mitoemv2/raw.zarr/pyra_train08/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train08/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train09
+      raw_path: data/mitoemv2/raw.zarr/pyra_train09/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train09/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train10
+      raw_path: data/mitoemv2/raw.zarr/pyra_train10/0
+      annotation_path: data/mitoemv2/training_labels.zarr/mitochondria/pyra_train10/0
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    query_volumes:
+    - volume: pyra_train15
+      raw_path: data/mitoemv2/raw.zarr/pyra_train15/0
+      label_access: forbidden
+      required_shape:
+      - 500
+      - 512
+      - 512
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train16
+      raw_path: data/mitoemv2/raw.zarr/pyra_train16/0
+      label_access: forbidden
+      required_shape:
+      - 500
+      - 512
+      - 512
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    - volume: pyra_train17
+      raw_path: data/mitoemv2/raw.zarr/pyra_train17/0
+      label_access: forbidden
+      required_shape:
+      - 500
+      - 512
+      - 512
+      voxel_size_nm_zyx:
+      - 30
+      - 8
+      - 8
+    validation_policy: support_volumes_internal_split_only
+    volume_role_policy: only support_volumes labels are Agent-visible; pyra_train15
+      label is private and forbidden
+  submission:
+    format: zarr_instance_volume_bundle
+    predictions_field: predictions
+    required_prediction_keys:
+    - pyra_train15
+    - pyra_train16
+    - pyra_train17
+    required_shapes:
+      pyra_train15:
+      - 500
+      - 512
+      - 512
+      pyra_train16:
+      - 500
+      - 512
+      - 512
+      pyra_train17:
+      - 500
+      - 512
+      - 512
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; positive integers identify instances.
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

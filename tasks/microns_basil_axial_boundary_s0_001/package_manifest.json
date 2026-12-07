@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "task_id": "microns_basil_axial_boundary_s0_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/microns_basil/raw.zarr/basil_vol011/0",
+      "canonical_source": "data/assets/asset_6480832c0c4e6d518d70",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "4de675f9afca701a23fb1d329653f849d7855fcfc66a2b135371db36a41c7a64"
+}

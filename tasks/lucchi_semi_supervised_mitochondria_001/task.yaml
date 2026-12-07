@@ -1,0 +1,79 @@
+tasks:
+- task_id: lucchi_semi_supervised_mitochondria_001
+  category: semi_supervised_binary_segmentation
+  input:
+    query: Perform semi-supervised learning using the binary mitochondrial annotations
+      of train and the test raw image. Test labels are used only by the evaluator.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+    labeled_training_volumes:
+    - volume: train
+      raw_path: data/lucchi/raw.zarr/train/0
+      annotation_path: data/lucchi/training_labels.zarr/mitochondria/train/0
+      required_shape:
+      - 165
+      - 768
+      - 1024
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+    unlabeled_training_volumes:
+    - volume: test
+      raw_path: data/lucchi/raw.zarr/test/0
+      label_access: forbidden
+      required_shape:
+      - 165
+      - 768
+      - 1024
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+    query_volumes:
+    - volume: test
+      raw_path: data/lucchi/raw.zarr/test/0
+      label_access: forbidden
+      required_shape:
+      - 165
+      - 768
+      - 1024
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+  submission:
+    format: zarr_label_volume
+    prediction_path_field: prediction_path
+    required_shape:
+    - 165
+    - 768
+    - 1024
+    array_axes:
+    - z
+    - y
+    - x
+    value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      background_value: 0
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

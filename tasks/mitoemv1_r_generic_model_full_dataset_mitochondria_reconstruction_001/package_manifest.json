@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "task_id": "mitoemv1_r_generic_model_full_dataset_mitochondria_reconstruction_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/mitoemv1/raw.zarr/R_train/0",
+      "canonical_source": "data/assets/asset_0f51f8c29301e1a93170",
+      "field_path": "input.query_volumes[0].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/mitoemv1/raw.zarr/R_val/0",
+      "canonical_source": "data/assets/asset_0a5bbf1ab6401aa23e76",
+      "field_path": "input.query_volumes[1].raw_path",
+      "access_role": "query",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.query_volumes[1].raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "ccb4b43035ed56cb62e797a54c4708f2a97bc6bd23026f9fda813daa08af1705"
+}

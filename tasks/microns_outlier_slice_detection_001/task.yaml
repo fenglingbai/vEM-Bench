@@ -1,0 +1,41 @@
+tasks:
+- task_id: microns_outlier_slice_detection_001
+  category: classical_quality_control
+  input:
+    query: Detect abnormal slices in the MICrONS Basil volumes. An abnormal slice
+      is defined as a slice with a large black area (more than 50% black pixels).
+      Report the indices of all abnormal slices (zero-based).
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    volume: basil_vol001
+    raw_path: data/microns_basil/raw.zarr/basil_vol001/0
+    voxel_size_nm_zyx:
+    - 40
+    - 4
+    - 4
+  submission:
+    format: structured_json
+    required_fields:
+    - outlier_slice_indices
+    field_schema:
+      outlier_slice_indices:
+        type: integer_list
+        description: List of outlier slice indices (0-based)
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

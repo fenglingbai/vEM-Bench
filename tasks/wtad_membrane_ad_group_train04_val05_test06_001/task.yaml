@@ -1,0 +1,81 @@
+tasks:
+- task_id: wtad_membrane_ad_group_train04_val05_test06_001
+  category: few_shot_semantic_segmentation
+  input:
+    query: Perform fully supervised training using the raw images and cell membrane
+      semantic annotations of WTAD volumes 4. Use annotations from volumes 5 to select
+      the model and hyperparameters. Finally, perform 3D segmentation using only the
+      raw images of volumes 6, and submit predictions per volume. Do not access test
+      labels. Report the cell membrane voxel fractions in volumes 6.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    labeled_training_volumes:
+    - volume: '4'
+      raw_path: data/wtad/raw.zarr/4/0
+      annotation_path: data/wtad/labels.zarr/membrane/4/0
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    validation_volumes:
+    - volume: '5'
+      raw_path: data/wtad/raw.zarr/5/0
+      annotation_path: data/wtad/labels.zarr/membrane/5/0
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+    test_volumes:
+    - volume: '6'
+      raw_path: data/wtad/raw.zarr/6/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 50
+      - 6
+      - 6
+  submission:
+    format: prediction_bundle_with_numeric_analysis
+    predictions_field: predictions
+    required_prediction_keys:
+    - '6'
+    required_shape:
+    - 50
+    - 1024
+    - 1024
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0=background; 1=foreground.
+    value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      background_value: 0
+    answer_field_schema:
+      foreground_fraction_volume_6:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+    required_answer_fields:
+    - foreground_fraction_volume_6
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

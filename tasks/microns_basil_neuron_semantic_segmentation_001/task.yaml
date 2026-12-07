@@ -1,0 +1,102 @@
+tasks:
+- task_id: microns_basil_neuron_semantic_segmentation_001
+  category: full_supervised_semantic_segmentation
+  input:
+    query: Train a model using the raw images and neuron instance annotations of the
+      MICrONS basil training volumes (binary semantic masks may be derived from the
+      instance annotations). Then perform 3D neuron semantic segmentation using only
+      the basil_vol011 raw image. Also report the foreground fraction of the reconstructed
+      neurons. Do not access or use basil_vol011 neuron labels.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    support_volumes:
+    - volume: basil_vol001
+      raw_path: data/microns_basil/raw.zarr/basil_vol001/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol001/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: basil_vol002
+      raw_path: data/microns_basil/raw.zarr/basil_vol002/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol002/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: basil_vol003
+      raw_path: data/microns_basil/raw.zarr/basil_vol003/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol003/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: basil_vol004
+      raw_path: data/microns_basil/raw.zarr/basil_vol004/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol004/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: basil_vol005
+      raw_path: data/microns_basil/raw.zarr/basil_vol005/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol005/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    query_volumes:
+    - volume: basil_vol011
+      raw_path: data/microns_basil/raw.zarr/basil_vol011/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    validation_policy: support_volumes_internal_split_only
+    volume_role_policy: only support_volumes labels are Agent-visible; basil_vol011
+      label is private and forbidden
+  submission:
+    format: zarr_label_volume_with_scalar_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 56
+    - 768
+    - 768
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0=background; 1=foreground.
+    value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      background_value: 0
+    required_answer_fields:
+    - foreground_fraction
+    answer_field_schema:
+      foreground_fraction:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

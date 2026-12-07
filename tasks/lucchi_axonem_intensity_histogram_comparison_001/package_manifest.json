@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "task_id": "lucchi_axonem_intensity_histogram_comparison_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/axonem/raw.zarr/human_z0_y0_y0/0",
+      "canonical_source": "data/assets/asset_16a3a8b4421b620ba1cf",
+      "field_path": "input.volumes[1].raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/lucchi/raw.zarr/train/0",
+      "canonical_source": "data/assets/asset_c743a1b48f479586d784",
+      "field_path": "input.volumes[0].raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.volumes[0].raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "429bd159376bb003616857a2928458d881ee1514ffa878ea0d3f7f0c04e378bd"
+}

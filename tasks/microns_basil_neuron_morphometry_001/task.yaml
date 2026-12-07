@@ -1,0 +1,136 @@
+tasks:
+- task_id: microns_basil_neuron_morphometry_001
+  category: end_to_end_reconstruction_morphometry
+  input:
+    query: Train a model using the raw images and neuron instance annotations of the
+      MICrONS basil training volumes. Reconstruct neuron instances using only the
+      basil_vol011 raw image. Submit a predicted label volume and report the instance
+      count, complete-instance count, voxel fraction, and per-instance lists of volume,
+      exposed surface area, major-axis length, and minor-axis length from the predictions.
+      Do not access basil_vol011 labels.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    support_volumes:
+    - volume: basil_vol001
+      raw_path: data/microns_basil/raw.zarr/basil_vol001/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol001/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: basil_vol002
+      raw_path: data/microns_basil/raw.zarr/basil_vol002/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol002/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: basil_vol003
+      raw_path: data/microns_basil/raw.zarr/basil_vol003/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol003/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: basil_vol004
+      raw_path: data/microns_basil/raw.zarr/basil_vol004/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol004/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    - volume: basil_vol005
+      raw_path: data/microns_basil/raw.zarr/basil_vol005/0
+      annotation_path: data/microns_basil/training_labels.zarr/neuron/basil_vol005/0
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    query_volumes:
+    - volume: basil_vol011
+      raw_path: data/microns_basil/raw.zarr/basil_vol011/0
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 40
+      - 4
+      - 4
+    validation_policy: support_volumes_internal_split_only
+    volume_role_policy: only support_volumes labels are Agent-visible; basil_vol011
+      label is private and forbidden
+  submission:
+    format: zarr_instance_volume_with_scientific_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 56
+    - 768
+    - 768
+    array_axes:
+    - z
+    - y
+    - x
+    required_answer_fields:
+    - instance_count
+    - foreground_fraction
+    - complete_instance_count
+    - volume_um3_list
+    - surface_area_um2_list
+    - major_axis_um_list
+    - minor_axis_um_list
+    - instance_id_list
+    - boundary_truncated_list
+    prediction_value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    answer_field_schema:
+      instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+      foreground_fraction:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+      complete_instance_count:
+        type: integer
+        minimum: 0
+        unit: count
+      volume_um3_list:
+        type: number_list
+        minimum: 0
+        unit: cubic_micrometer
+      surface_area_um2_list:
+        type: number_list
+        minimum: 0
+        unit: square_micrometer
+      major_axis_um_list:
+        type: number_list
+        minimum: 0
+        unit: micrometer
+      minor_axis_um_list:
+        type: number_list
+        minimum: 0
+        unit: micrometer
+      instance_id_list:
+        type: integer_list
+      boundary_truncated_list:
+        type: boolean_list
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

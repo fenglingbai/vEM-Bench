@@ -1,0 +1,84 @@
+tasks:
+- task_id: hemibrain_neuron_morphology_analysis_001
+  category: full_supervised_instance_segmentation
+  input:
+    query: Perform neuron instance reconstruction and compute statistics only within
+      the annotation-valid ROI. Objects at the ROI boundary must be flagged as truncated.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
+    labeled_training_volumes:
+    - volume: eb-inner-groundtruth-with-context-x20172-y2322-z14332
+      raw_path: data/hemibrain/raw.zarr/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0
+      annotation_path: data/hemibrain/training_labels.zarr/neurons/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0
+      annotation_valid_path: data/hemibrain/training_labels.zarr/annotation_valid/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0
+      required_shape:
+      - 776
+      - 776
+      - 776
+    - volume: eb-outer-groundtruth-with-context-x20532-y3512-z14332
+      raw_path: data/hemibrain/raw.zarr/eb-outer-groundtruth-with-context-x20532-y3512-z14332/0
+      annotation_path: data/hemibrain/training_labels.zarr/neurons/eb-outer-groundtruth-with-context-x20532-y3512-z14332/0
+      annotation_valid_path: data/hemibrain/training_labels.zarr/annotation_valid/eb-outer-groundtruth-with-context-x20532-y3512-z14332/0
+      required_shape:
+      - 776
+      - 776
+      - 776
+    - volume: fb-inner-groundtruth-with-context-x17342-y4052-z14332
+      raw_path: data/hemibrain/raw.zarr/fb-inner-groundtruth-with-context-x17342-y4052-z14332/0
+      annotation_path: data/hemibrain/training_labels.zarr/neurons/fb-inner-groundtruth-with-context-x17342-y4052-z14332/0
+      annotation_valid_path: data/hemibrain/training_labels.zarr/annotation_valid/fb-inner-groundtruth-with-context-x17342-y4052-z14332/0
+      required_shape:
+      - 776
+      - 776
+      - 776
+    validation_volumes:
+    - volume: fb-outer-groundtruth-with-context-x13542-y2462-z14332
+      raw_path: data/hemibrain/raw.zarr/fb-outer-groundtruth-with-context-x13542-y2462-z14332/0
+      annotation_path: data/hemibrain/training_labels.zarr/neurons/fb-outer-groundtruth-with-context-x13542-y2462-z14332/0
+      annotation_valid_path: data/hemibrain/training_labels.zarr/annotation_valid/fb-outer-groundtruth-with-context-x13542-y2462-z14332/0
+      required_shape:
+      - 776
+      - 776
+      - 776
+    query_volumes:
+    - volume: lh-groundtruth-with-context-x7737-y20781-z12444
+      raw_path: data/hemibrain/raw.zarr/lh-groundtruth-with-context-x7737-y20781-z12444/0
+      label_access: forbidden
+      required_shape:
+      - 512
+      - 512
+      - 512
+  submission:
+    format: zarr_label_volume
+    array_axes:
+    - z
+    - y
+    - x
+    prediction_path_field: prediction_path
+    value_schema:
+      dtype_family: integer
+      background_value: 0
+      foreground_rule: positive_integer_instance_ids
+    value_semantics: 0 is background; positive integers identify instances.
+    required_shape:
+    - 512
+    - 512
+    - 512
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

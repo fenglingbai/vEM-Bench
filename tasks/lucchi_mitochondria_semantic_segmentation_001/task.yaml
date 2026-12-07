@@ -1,0 +1,82 @@
+tasks:
+- task_id: lucchi_mitochondria_semantic_segmentation_001
+  category: full_supervised_semantic_segmentation
+  input:
+    query: Train a model using the raw image and binary mitochondrial semantic annotations
+      of the Lucchi++ train volume; non-overlapping training/validation patches may
+      be split within train. Perform 3D mitochondrial semantic segmentation using
+      only the test volume raw image. Do not access test labels. Submit a binary label
+      volume spatially aligned with test (background=0, mitochondria=1). Then report
+      the mitochondrial foreground and background fractions in the test volume.
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+    labeled_training_volumes:
+    - volume: train
+      raw_path: data/lucchi/raw.zarr/train/0
+      annotation_path: data/lucchi/training_labels.zarr/mitochondria/train/0
+      required_shape:
+      - 165
+      - 768
+      - 1024
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+    validation_policy: training_volume_internal_non_overlapping_patch_split
+    test_volumes:
+    - volume: test
+      raw_path: data/lucchi/raw.zarr/test/0
+      required_shape:
+      - 165
+      - 768
+      - 1024
+      label_access: forbidden
+      voxel_size_nm_zyx:
+      - 5
+      - 5
+      - 5
+  submission:
+    format: zarr_label_volume_with_scalar_analysis
+    prediction_path_field: prediction_path
+    required_shape:
+    - 165
+    - 768
+    - 1024
+    array_axes:
+    - z
+    - y
+    - x
+    value_semantics: 0 is background; 1 is mitochondria.
+    value_schema:
+      dtype_family: integer
+      allowed_values:
+      - 0
+      - 1
+      background_value: 0
+      foreground_value: 1
+    required_answer_fields:
+    - foreground_fraction
+    answer_field_schema:
+      foreground_fraction:
+        type: number
+        minimum: 0
+        maximum: 1
+        unit: dimensionless
+    statistics_protocol:
+      version: 1.0.0
+      integer_consistency: exact
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      instance_order: ascending_positive_prediction_instance_id
+      inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
+      implementation: protocols/scientific_morphometry.py
+      implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
+  version: 1.0.0
+  language: en

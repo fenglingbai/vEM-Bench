@@ -1,0 +1,12 @@
+{
+  "measurements": {
+    "ac3ac4_synapses_ac4": {
+      "summary": {
+        "instance_count": 127,
+        "volume_um3": {
+          "mean": 0.008563217952755905
+        }
+      }
+    }
+  }
+}

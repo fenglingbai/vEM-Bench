@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "task_id": "syconn_vesicle_cloud_density_comparison_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/syconn/raw.zarr/1/0",
+      "canonical_source": "data/assets/asset_c861c5555736280310a2",
+      "field_path": "input.labeled_training_volumes[0].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/2/0",
+      "canonical_source": "data/assets/asset_7cbe1d85a8647d2e90bb",
+      "field_path": "input.labeled_training_volumes[1].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/3/0",
+      "canonical_source": "data/assets/asset_234d752851fc59ec7d87",
+      "field_path": "input.labeled_training_volumes[2].raw_path",
+      "access_role": "labeled_training",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.labeled_training_volumes[2].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/4/0",
+      "canonical_source": "data/assets/asset_4e20fbf909c3c45911aa",
+      "field_path": "input.validation_volumes[0].raw_path",
+      "access_role": "validation",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.validation_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/5/0",
+      "canonical_source": "data/assets/asset_cf5e74126db0015a1b35",
+      "field_path": "input.test_volumes[0].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[0].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/raw.zarr/6/0",
+      "canonical_source": "data/assets/asset_b78cbfd4df1f9b84cdf4",
+      "field_path": "input.test_volumes[1].raw_path",
+      "access_role": "test",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.test_volumes[1].raw_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/1/0",
+      "canonical_source": "data/assets/asset_f29e709b4001604456c0",
+      "field_path": "input.labeled_training_volumes[0].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[0].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/2/0",
+      "canonical_source": "data/assets/asset_36070decbb20ccc1678e",
+      "field_path": "input.labeled_training_volumes[1].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[1].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/3/0",
+      "canonical_source": "data/assets/asset_ecd0c1f27c14e9d620f6",
+      "field_path": "input.labeled_training_volumes[2].annotation_path",
+      "access_role": "labeled_training",
+      "data_kind": "label",
+      "field_paths": [
+        "input.labeled_training_volumes[2].annotation_path"
+      ]
+    },
+    {
+      "logical_path": "data/syconn/training_labels.zarr/ultrastructure/4/0",
+      "canonical_source": "data/assets/asset_dc2c4d41e2094509abf6",
+      "field_path": "input.validation_volumes[0].annotation_path",
+      "access_role": "validation",
+      "data_kind": "label",
+      "field_paths": [
+        "input.validation_volumes[0].annotation_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "f7d7084c6df9cd016f0c73734023fefadaba43b95b2ef2404b334507929bdd44"
+}

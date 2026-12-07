@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "task_id": "hemibrain_eb_inner_neuron_instance_segmentation_001",
+  "task_card": "task.yaml",
+  "input_mount_policy": "Expose only this task workspace, read-only. Keep the evaluator and reference assets separate.",
+  "data_mappings": [
+    {
+      "logical_path": "data/hemibrain/raw.zarr/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0",
+      "canonical_source": "data/assets/asset_aeb85e87ef3ec98dc577",
+      "field_path": "input.raw_path",
+      "access_role": "query_raw",
+      "data_kind": "raw",
+      "field_paths": [
+        "input.raw_path"
+      ]
+    }
+  ],
+  "task_card_sha256": "0b383032ebd03bdc713f760e1bcedd0720d0967b1097054a05c943d2a615d3f3"
+}
