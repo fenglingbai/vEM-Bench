@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="docs/assets/hero.png" alt="vEM-Bench: From voxels to conclusions. An end-to-end agent benchmark for cellular ultrastructure." width="100%">
-</p>
+<h1 align="center">vEM-Bench: An End-to-End Agent Benchmark for Cellular Ultrastructure Analysis from Voxels to Conclusions</h1>
 
 <p align="center">
   <a href="https://github.com/fenglingbai/vEM-Bench/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-6257c9?style=flat-square" alt="Release v1.0.0"></a>
@@ -56,7 +54,7 @@ The resulting profile supports both comparison and diagnosis. Measurements and c
 The full benchmark covers **neurons, mitochondria, synapses, vesicle clusters, and nuclei**, across four imaging modalities and seven species. Task cards specify axis order, physical calibration, annotation type, and permitted inputs.
 
 <p align="center">
-  <a href="docs/assets/data-diversity.png"><img src="docs/assets/data-diversity.png" alt="Data diversity: spatial sampling conditions and electron microscopy examples from the benchmark's 16 data sources, grouped by modality and target structure." width="780"></a>
+  <a href="docs/assets/data-diversity.png"><img src="docs/assets/data-diversity.png" alt="Data diversity: spatial sampling conditions and electron microscopy examples from the benchmark's 16 data sources, grouped by modality and target structure." width="100%"></a>
 </p>
 
 *Data coverage in the full benchmark. The public task catalog and asset manifests specify the released subset.*
