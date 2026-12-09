@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "tasks": [
     {
       "task_id": "ac3ac4_kasthuri_ac3_synapse_morphology_distribution_001",
@@ -2998,21 +2998,25 @@
       "ground_truth": {
         "annotation_type": "multiclass_semantic",
         "gt_protocol": "Component measurements are derived by class-specific 26-connectivity after semantic scoring.",
-        "reference_path": "data/assets/asset_0b643b0dd074629138a0",
         "classes": {
           "0": "background",
           "1": "mitochondria",
           "2": "vesicle_cloud",
           "3": "synaptic_junction"
+        },
+        "reference_paths": {
+          "5": "data/assets/asset_0b643b0dd074629138a0",
+          "6": "data/assets/asset_341bc826dd6ad3f5087d"
         }
       },
       "evaluation": {
         "difficulty": "v0_2_expansion",
-        "verification_method": "multiclass_semantic_dice",
+        "verification_method": "batch_multiclass_semantic_metrics",
         "matching_iou_threshold": 0.5,
         "metrics": [
           "macro_dice",
-          "macro_iou"
+          "macro_iou",
+          "worst_volume_macro_dice"
         ],
         "scored_class_ids": [
           1,
@@ -3023,7 +3027,8 @@
           2
         ],
         "report_26_connected_components": true,
-        "check_component_report": true
+        "check_component_report": true,
+        "component_report_by_volume": true
       },
       "science": {
         "conclusion_support_level": "S1"
@@ -3042,13 +3047,7 @@
       },
       "prediction_stat_bindings": [],
       "public_contract": {
-        "format": "zarr_label_volume_with_scalar_analysis",
-        "prediction_path_field": "prediction_path",
-        "required_shape": [
-          50,
-          200,
-          200
-        ],
+        "format": "zarr_label_volume_bundle",
         "array_axes": [
           "z",
           "y",
@@ -3071,45 +3070,102 @@
           "component_statistics": {
             "type": "object",
             "required": [
-              "2"
+              "5",
+              "6"
             ],
             "additionalProperties": false,
             "properties": {
-              "2": {
+              "5": {
                 "type": "object",
                 "required": [
-                  "count",
-                  "density_per_um3",
-                  "total_volume_um3",
-                  "mean_volume_um3",
-                  "min_volume_um3",
-                  "max_volume_um3"
+                  "2"
                 ],
                 "additionalProperties": false,
                 "properties": {
-                  "count": {
-                    "type": "integer",
-                    "minimum": 0
-                  },
-                  "density_per_um3": {
-                    "type": "number",
-                    "minimum": 0
-                  },
-                  "total_volume_um3": {
-                    "type": "number",
-                    "minimum": 0
-                  },
-                  "mean_volume_um3": {
-                    "type": "number",
-                    "minimum": 0
-                  },
-                  "min_volume_um3": {
-                    "type": "number",
-                    "minimum": 0
-                  },
-                  "max_volume_um3": {
-                    "type": "number",
-                    "minimum": 0
+                  "2": {
+                    "type": "object",
+                    "required": [
+                      "count",
+                      "density_per_um3",
+                      "total_volume_um3",
+                      "mean_volume_um3",
+                      "min_volume_um3",
+                      "max_volume_um3"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "density_per_um3": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "total_volume_um3": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "mean_volume_um3": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "min_volume_um3": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "max_volume_um3": {
+                        "type": "number",
+                        "minimum": 0
+                      }
+                    }
+                  }
+                }
+              },
+              "6": {
+                "type": "object",
+                "required": [
+                  "2"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "2": {
+                    "type": "object",
+                    "required": [
+                      "count",
+                      "density_per_um3",
+                      "total_volume_um3",
+                      "mean_volume_um3",
+                      "min_volume_um3",
+                      "max_volume_um3"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "density_per_um3": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "total_volume_um3": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "mean_volume_um3": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "min_volume_um3": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "max_volume_um3": {
+                        "type": "number",
+                        "minimum": 0
+                      }
+                    }
                   }
                 }
               }
@@ -3150,9 +3206,26 @@
           "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
           "implementation": "protocols/scientific_morphometry.py",
           "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
-        }
+        },
+        "required_prediction_keys": [
+          "5",
+          "6"
+        ],
+        "required_shapes": {
+          "5": [
+            50,
+            200,
+            200
+          ],
+          "6": [
+            50,
+            200,
+            200
+          ]
+        },
+        "predictions_field": "predictions"
       },
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "task_id": "syconn_volume0_ultrastructure_component_morphometry_001",
@@ -4196,7 +4269,24 @@
         "reference_paths": {
           "train_sample3_vol3": "data/assets/asset_1844c004dad9a0f91544",
           "train_sample3_vol4": "data/assets/asset_ec69b52b88d4d9fb089e"
-        }
+        },
+        "point_reference_paths": {
+          "train_sample3_vol3": "data/assets/asset_43c027d96b6c26b376f3",
+          "train_sample3_vol4": "data/assets/asset_1a78ad05ca09f051585e"
+        },
+        "point_offsets_zyx": {
+          "train_sample3_vol3": [
+            5152,
+            3168,
+            8384
+          ],
+          "train_sample3_vol4": [
+            1920,
+            4832,
+            6528
+          ]
+        },
+        "point_scope": "original_pre_centers_inside_half_open_image_bounds"
       },
       "evaluation": {
         "difficulty": "v0_2_expansion",
@@ -4207,7 +4297,9 @@
           "iou",
           "precision",
           "recall"
-        ]
+        ],
+        "check_original_point_count_density": true,
+        "point_volume_key": "train_sample3_vol4"
       },
       "science": {
         "conclusion_support_level": "S1"
@@ -4275,16 +4367,87 @@
           "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
           "implementation": "protocols/scientific_morphometry.py",
           "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        },
+        "required_answer_fields": [
+          "point_counts",
+          "density_per_um3"
+        ],
+        "answer_field_schema": {
+          "point_counts": {
+            "type": "object",
+            "required": [
+              "train_sample3_vol3",
+              "train_sample3_vol4"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "train_sample3_vol3": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "train_sample3_vol4": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "density_per_um3": {
+            "type": "object",
+            "required": [
+              "train_sample3_vol3",
+              "train_sample3_vol4"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "train_sample3_vol3": {
+                "type": "number",
+                "minimum": 0
+              },
+              "train_sample3_vol4": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "point_protocol": {
+          "version": "1.0.1",
+          "reference_scope": "original_pre_centers_inside_half_open_image_bounds",
+          "bounds": "0 <= local_coordinate < image_shape on every axis; subtract the declared global offset first",
+          "connectivity": 26,
+          "prediction_point": "component_centroid_zyx",
+          "density_denominator": "full_volume_um3",
+          "spacing_nm_zyx": [
+            8,
+            8,
+            8
+          ],
+          "boundary_components": "included",
+          "empty_prediction_count": 0,
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "scalar_aggregation": "equal_volume_mean_of_1_over_1_plus_count_relative_error; density_is_not_double_counted"
         }
       },
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "task_id": "waspsyn_synapse_point_reconstruction_001",
       "ground_truth": {
         "annotation_type": "derived_binary_point_mask",
         "gt_protocol": "GT is the project-defined dilation of manual presynaptic points; component count is derived with 26-connectivity.",
-        "reference_path": "data/assets/asset_ec69b52b88d4d9fb089e"
+        "reference_path": "data/assets/asset_ec69b52b88d4d9fb089e",
+        "point_reference_paths": {
+          "train_sample3_vol4": "data/assets/asset_1a78ad05ca09f051585e"
+        },
+        "point_offsets_zyx": {
+          "train_sample3_vol4": [
+            1920,
+            4832,
+            6528
+          ]
+        },
+        "point_scope": "original_pre_centers_inside_half_open_image_bounds"
       },
       "evaluation": {
         "difficulty": "v0_2_expansion",
@@ -4295,7 +4458,9 @@
           "iou",
           "precision",
           "recall"
-        ]
+        ],
+        "check_original_point_count_density": true,
+        "point_volume_key": "train_sample3_vol4"
       },
       "science": {
         "conclusion_support_level": "S1"
@@ -4344,16 +4509,77 @@
           "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
           "implementation": "protocols/scientific_morphometry.py",
           "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        },
+        "required_answer_fields": [
+          "point_counts",
+          "density_per_um3"
+        ],
+        "answer_field_schema": {
+          "point_counts": {
+            "type": "object",
+            "required": [
+              "train_sample3_vol4"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "train_sample3_vol4": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "density_per_um3": {
+            "type": "object",
+            "required": [
+              "train_sample3_vol4"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "train_sample3_vol4": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "point_protocol": {
+          "version": "1.0.1",
+          "reference_scope": "original_pre_centers_inside_half_open_image_bounds",
+          "bounds": "0 <= local_coordinate < image_shape on every axis; subtract the declared global offset first",
+          "connectivity": 26,
+          "prediction_point": "component_centroid_zyx",
+          "density_denominator": "full_volume_um3",
+          "spacing_nm_zyx": [
+            8,
+            8,
+            8
+          ],
+          "boundary_components": "included",
+          "empty_prediction_count": 0,
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "scalar_aggregation": "equal_volume_mean_of_1_over_1_plus_count_relative_error; density_is_not_double_counted"
         }
       },
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "task_id": "waspsyn_synapse_point_semi_supervised_001",
       "ground_truth": {
         "annotation_type": "derived_binary_point_mask",
         "gt_protocol": "GT is the project-defined dilation of manual presynaptic points; component count is derived with 26-connectivity.",
-        "reference_path": "data/assets/asset_ec69b52b88d4d9fb089e"
+        "reference_path": "data/assets/asset_ec69b52b88d4d9fb089e",
+        "point_reference_paths": {
+          "train_sample3_vol4": "data/assets/asset_1a78ad05ca09f051585e"
+        },
+        "point_offsets_zyx": {
+          "train_sample3_vol4": [
+            1920,
+            4832,
+            6528
+          ]
+        },
+        "point_scope": "original_pre_centers_inside_half_open_image_bounds"
       },
       "evaluation": {
         "difficulty": "v0_2_expansion",
@@ -4364,7 +4590,9 @@
           "iou",
           "precision",
           "recall"
-        ]
+        ],
+        "check_original_point_count_density": true,
+        "point_volume_key": "train_sample3_vol4"
       },
       "science": {
         "conclusion_support_level": "S1"
@@ -4413,9 +4641,59 @@
           "inconsistency_policy": "fail_only_corresponding_consistency_item; retain_segmentation_results",
           "implementation": "protocols/scientific_morphometry.py",
           "implementation_sha256": "8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f"
+        },
+        "required_answer_fields": [
+          "point_counts",
+          "density_per_um3"
+        ],
+        "answer_field_schema": {
+          "point_counts": {
+            "type": "object",
+            "required": [
+              "train_sample3_vol4"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "train_sample3_vol4": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "density_per_um3": {
+            "type": "object",
+            "required": [
+              "train_sample3_vol4"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "train_sample3_vol4": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "point_protocol": {
+          "version": "1.0.1",
+          "reference_scope": "original_pre_centers_inside_half_open_image_bounds",
+          "bounds": "0 <= local_coordinate < image_shape on every axis; subtract the declared global offset first",
+          "connectivity": 26,
+          "prediction_point": "component_centroid_zyx",
+          "density_denominator": "full_volume_um3",
+          "spacing_nm_zyx": [
+            8,
+            8,
+            8
+          ],
+          "boundary_components": "included",
+          "empty_prediction_count": 0,
+          "float_rtol": 1e-06,
+          "float_atol": 1e-09,
+          "scalar_aggregation": "equal_volume_mean_of_1_over_1_plus_count_relative_error; density_is_not_double_counted"
         }
       },
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "task_id": "wtad_membrane_ad_group_train04_val05_test06_001",

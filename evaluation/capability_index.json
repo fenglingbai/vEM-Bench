@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "task_count": 100,
   "tasks": [
     {
@@ -1507,7 +1507,7 @@
     },
     {
       "task_id": "syconn_vesicle_cloud_density_comparison_001",
-      "verification_method": "multiclass_semantic_dice",
+      "verification_method": "batch_multiclass_semantic_metrics",
       "conclusion_support_level": "S1",
       "axes": [
         "efficiency",
@@ -1625,7 +1625,8 @@
       "axes": [
         "efficiency",
         "format",
-        "segmentation"
+        "segmentation",
+        "scalar_stats"
       ],
       "gate_dependencies": {},
       "policy_override": false
@@ -1637,7 +1638,8 @@
       "axes": [
         "efficiency",
         "format",
-        "segmentation"
+        "segmentation",
+        "scalar_stats"
       ],
       "gate_dependencies": {},
       "policy_override": false
@@ -1649,7 +1651,8 @@
       "axes": [
         "efficiency",
         "format",
-        "segmentation"
+        "segmentation",
+        "scalar_stats"
       ],
       "gate_dependencies": {},
       "policy_override": false

@@ -1240,10 +1240,23 @@ def evaluate(task, submission, submission_root):
         result = _evaluate_core(task, submission, submission_root)
     if task['evaluation'].get('check_component_report'):
         from semantic_components import measure, check
-        predicted = open_prediction(submission['prediction_path'], submission_root)
-        statistics = measure(predicted, task['evaluation']['component_class_ids'], task['input_metadata']['voxel_size_nm_zyx'])
-        result['component_report_consistency'] = check(submission.get('answer', {}).get('component_statistics'), statistics)
-        result['derived_component_metrics'] = {'source': 'prediction', 'connectivity': 26, 'per_class': statistics}
+        if task['evaluation'].get('component_report_by_volume'):
+            per, checks = {}, {}
+            report = submission.get('answer', {}).get('component_statistics', {})
+            for key in task['ground_truth']['reference_paths']:
+                predicted = open_prediction(submission['predictions'][key], submission_root)
+                per[key] = measure(predicted, task['evaluation']['component_class_ids'], task['input_metadata']['voxel_size_nm_zyx'])
+                checks[key] = check(report.get(key), per[key])
+            result['component_report_consistency'] = {'per_volume': checks, 'pass': all(v['pass'] for v in checks.values())}
+            result['derived_component_metrics'] = {'source': 'prediction', 'connectivity': 26, 'per_volume': per}
+        else:
+            predicted = open_prediction(submission['prediction_path'], submission_root)
+            statistics = measure(predicted, task['evaluation']['component_class_ids'], task['input_metadata']['voxel_size_nm_zyx'])
+            result['component_report_consistency'] = check(submission.get('answer', {}).get('component_statistics'), statistics)
+            result['derived_component_metrics'] = {'source': 'prediction', 'connectivity': 26, 'per_class': statistics}
+    if task['evaluation'].get('check_original_point_count_density'):
+        from point_count_density import evaluate as evaluate_point_counts
+        result = evaluate_point_counts(sys.modules[__name__], task, submission, submission_root, result)
     from report_consistency import check_reports
     consistency = check_reports(task, submission, open_prediction_array, submission_root, open_gt_array)
     if consistency is not None:
@@ -1257,7 +1270,7 @@ def evaluate(task, submission, submission_root):
     if ranking is not None:
         result['prediction_ranking_consistency'] = ranking
     result['verification_method'] = task['evaluation']['verification_method']
-    result['evaluation_version'] = '1.0.0'
+    result['evaluation_version'] = task.get('version', '1.0.0')
     return result
 
 def write_json(path: Path, value: dict[str, Any]) -> None:

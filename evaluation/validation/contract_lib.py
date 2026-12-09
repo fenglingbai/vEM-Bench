@@ -431,7 +431,7 @@ def validate_submission_contract(task: dict[str, Any], submission: dict[str, Any
         if check_artifacts and isinstance(submission.get('prediction_path'), str):
             findings.extend(validate_array(submission['prediction_path'], submission_root, tuple(task.get('input', {}).get('required_shape', [])) or None, None, check_values, 'prediction_path'))
         return findings
-    answer_required = 'answer' in spec.get('required_submission_fields', [])
+    answer_required = 'answer' in spec.get('required_submission_fields', []) or bool(contract.get('required_answer_fields'))
     answer = submission.get('answer')
     if answer_required and (not isinstance(answer, dict)):
         findings.append(Finding('error', 'SUBMISSION_ANSWER_NOT_OBJECT', 'answer must be an object', 'answer'))

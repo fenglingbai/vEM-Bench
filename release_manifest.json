@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "distribution": "public",
   "benchmark_task_count": 235,
   "task_count": 100,
@@ -531,7 +531,8 @@
       "task_id": "syconn_vesicle_cloud_density_comparison_001",
       "tier": "fully_open",
       "task_card": "tasks/syconn_vesicle_cloud_density_comparison_001/task.yaml",
-      "sha256": "f7d7084c6df9cd016f0c73734023fefadaba43b95b2ef2404b334507929bdd44"
+      "sha256": "41aabea712c58efdfffe00b573158f9088494b23e87e6b8a685b55607f85d387",
+      "task_version": "1.0.1"
     },
     {
       "task_id": "syconn_volume0_ultrastructure_component_morphometry_001",
@@ -573,19 +574,22 @@
       "task_id": "waspsyn_synapse_point_density_analysis_001",
       "tier": "fully_open",
       "task_card": "tasks/waspsyn_synapse_point_density_analysis_001/task.yaml",
-      "sha256": "04241025b6c5b91506d3eb3d25858dd99d9e780019682f19aa936b1d77071f09"
+      "sha256": "365e0e02d1e9050667bda2a183aa00f6e3c02713f79084c8ebd4b4ee7502fd4a",
+      "task_version": "1.0.1"
     },
     {
       "task_id": "waspsyn_synapse_point_reconstruction_001",
       "tier": "fully_open",
       "task_card": "tasks/waspsyn_synapse_point_reconstruction_001/task.yaml",
-      "sha256": "68559b611d75ce2295fa99db31ea9998de05e1327d79838a15b2681b7e0e0000"
+      "sha256": "810b454bd8f27a6946a64fd740d120e9bd7055d6e5dd52923ddbc72854c4e11e",
+      "task_version": "1.0.1"
     },
     {
       "task_id": "waspsyn_synapse_point_semi_supervised_001",
       "tier": "fully_open",
       "task_card": "tasks/waspsyn_synapse_point_semi_supervised_001/task.yaml",
-      "sha256": "fac534d730d0b6892896d456ab1195592ac3f806799e062f6f13add3122ec0a4"
+      "sha256": "28464fb208fee5793eda76ba169224b9baa1b34c59d6111b66efe328e7f64e18",
+      "task_version": "1.0.1"
     },
     {
       "task_id": "wtad_membrane_ad_group_train04_val05_test06_001",

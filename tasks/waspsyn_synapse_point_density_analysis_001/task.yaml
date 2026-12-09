@@ -2,9 +2,14 @@ tasks:
 - task_id: waspsyn_synapse_point_density_analysis_001
   category: binary_point_mask_segmentation
   input:
-    query: Reconstruct the derived binary presynaptic-point mask for WaspSyn and report
-      connected-component counts and densities. Do not interpret derived regions as
-      complete synapse instances.
+    query: Train using the raw images and presynaptic-point-derived masks of WASPSYN
+      train_sample3_vol0 and vol1, and use vol2 to select the model and hyperparameters.
+      Using only the raw images of vol3 and vol4, submit a binary presynaptic-point-region
+      mask for each. Do not access target labels. For each target, report the predicted
+      point count (one point per 26-connected foreground component) and density per
+      cubic micrometer of the full image. Reference counts use original presynaptic
+      points whose centers lie inside the image bounds. Derived regions are not complete
+      synapse volumes.
     metadata:
       array_axes:
       - z
@@ -104,5 +109,51 @@ tasks:
       inconsistency_policy: fail_only_corresponding_consistency_item; retain_segmentation_results
       implementation: protocols/scientific_morphometry.py
       implementation_sha256: 8de4469b545400ca46d640ddb71acde8a0acb7f15365b8befd534bcbc0d6484f
-  version: 1.0.0
+    required_answer_fields:
+    - point_counts
+    - density_per_um3
+    answer_field_schema:
+      point_counts:
+        type: object
+        required: &id001
+        - train_sample3_vol3
+        - train_sample3_vol4
+        additionalProperties: false
+        properties:
+          train_sample3_vol3:
+            type: integer
+            minimum: 0
+          train_sample3_vol4:
+            type: integer
+            minimum: 0
+      density_per_um3:
+        type: object
+        required: *id001
+        additionalProperties: false
+        properties:
+          train_sample3_vol3:
+            type: number
+            minimum: 0
+          train_sample3_vol4:
+            type: number
+            minimum: 0
+    point_protocol:
+      version: 1.0.1
+      reference_scope: original_pre_centers_inside_half_open_image_bounds
+      bounds: 0 <= local_coordinate < image_shape on every axis; subtract the declared
+        global offset first
+      connectivity: 26
+      prediction_point: component_centroid_zyx
+      density_denominator: full_volume_um3
+      spacing_nm_zyx:
+      - 8
+      - 8
+      - 8
+      boundary_components: included
+      empty_prediction_count: 0
+      float_rtol: 1.0e-06
+      float_atol: 1.0e-09
+      scalar_aggregation: equal_volume_mean_of_1_over_1_plus_count_relative_error;
+        density_is_not_double_counted
+  version: 1.0.1
   language: en

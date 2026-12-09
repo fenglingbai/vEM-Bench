@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2612.12808"><img src="https://img.shields.io/badge/arXiv-2612.12808-b31b1b?style=flat-square" alt="Paper on arXiv"></a>
-  <a href="https://github.com/fenglingbai/vEM-Bench/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-6257c9?style=flat-square" alt="Release v1.0.0"></a>
+  <a href="https://github.com/fenglingbai/vEM-Bench/releases/tag/v1.0.1"><img src="https://img.shields.io/badge/Release-v1.0.1-6257c9?style=flat-square" alt="Release v1.0.1"></a>
   <a href="https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench"><img src="https://img.shields.io/badge/Hugging_Face-Dataset-f0bc49?style=flat-square" alt="Dataset on Hugging Face"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Code-MIT-319c88?style=flat-square" alt="Code license: MIT"></a>
   <a href="LICENSE-TASKS"><img src="https://img.shields.io/badge/Task_cards-CC_BY_4.0-438bd1?style=flat-square" alt="Task cards and documentation: CC BY 4.0"></a>
@@ -13,7 +13,7 @@
   <a href="#the-benchmark"><b>Benchmark</b></a> ·
   <a href="#quick-start"><b>Quick start</b></a> ·
   <a href="https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench/tree/v1.0.0"><b>Data</b></a> ·
-  <a href="https://github.com/fenglingbai/vEM-Bench/releases/tag/v1.0.0"><b>Download release</b></a> ·
+  <a href="https://github.com/fenglingbai/vEM-Bench/releases/tag/v1.0.1"><b>Download release</b></a> ·
   <a href="#citation-and-credits"><b>Citation</b></a>
 </p>
 
@@ -113,6 +113,8 @@ See [Submission and scoring](docs/submissions.md) for output schemas and scoring
 
 ## Documentation
 
+[Task protocols in v1.0.1](docs/task_protocol_updates.md) describe the multi-volume and point-count submission requirements.
+
 | Start here | Reference |
 | --- | --- |
 | [Data access](docs/hosting.md) | Download prepared assets and inspect availability |
@@ -121,7 +123,7 @@ See [Submission and scoring](docs/submissions.md) for output schemas and scoring
 | [Measurement conventions](docs/measurements.md) | Understand physical units and measurement protocols |
 | [Task catalog](release_manifest.json) | Browse task cards and metadata |
 | [Package layout](docs/layout.md) | Navigate code, task cards, and data manifests |
-| [Release v1.0.0](https://github.com/fenglingbai/vEM-Bench/releases/tag/v1.0.0) | Download the versioned code archive and checksum |
+| [Release v1.0.1](https://github.com/fenglingbai/vEM-Bench/releases/tag/v1.0.1) | Download the versioned code archive and checksum |
 
 ## Citation and credits
 

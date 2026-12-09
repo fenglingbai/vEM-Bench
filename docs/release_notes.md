@@ -1,3 +1,7 @@
+# v1.0.1
+
+SyConn vesicle-cloud analysis now evaluates both target volumes. Three WaspSyn tasks now require and evaluate point-count and density reports against original in-bounds point annotations. Segmentation results remain independent of report-consistency checks. See [task protocols](task_protocol_updates.md) for submission fields and reference definitions. Prepared data and the pinned dataset revision are unchanged.
+
 # v1.0.0
 
 The first public edition of vEM-ScienceBench provides 100 English task definitions spanning scientific analysis of volume electron microscopy: 30 fully open tasks and 70 tasks with administrator-held references. The complete benchmark contains 235 tasks.
