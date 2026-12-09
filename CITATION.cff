@@ -1,23 +1,47 @@
 cff-version: 1.2.0
-message: If you use this benchmark, please cite this release.
-title: 'vEM-Bench: An End-to-End Agent Benchmark for Cellular Ultrastructure Analysis
-  from Voxels to Conclusions'
+message: Please cite the accompanying paper when using vEM-Bench.
+title: 'vEM-Bench: An End-to-End Agent Benchmark for Cellular Ultrastructure Analysis from Voxels to Conclusions'
 authors:
-- family-names: Guo
-  given-names: Jinyue
-- family-names: Zhang
-  given-names: Yanchao
-- family-names: Zhai
-  given-names: Hao
-- family-names: Jiang
-  given-names: Yi
-- family-names: Zhang
-  given-names: Qi
-- family-names: Hua
-  given-names: Yunfeng
-- family-names: Liu
-  given-names: Jing
-- family-names: Han
-  given-names: Hua
+  - family-names: Guo
+    given-names: Jinyue
+  - family-names: Zhang
+    given-names: Yanchao
+  - family-names: Zhai
+    given-names: Hao
+  - family-names: Deng
+    given-names: Juntao
+  - family-names: Zhang
+    given-names: Zicheng
+  - family-names: Han
+    given-names: Hua
+  - family-names: Song
+    given-names: Chunfeng
+  - family-names: Zhang
+    given-names: Chi
 type: software
 version: 1.0.0
+repository-code: https://github.com/fenglingbai/vEM-Bench
+preferred-citation:
+  type: article
+  title: 'vEM-Bench: An End-to-End Agent Benchmark for Cellular Ultrastructure Analysis from Voxels to Conclusions'
+  authors:
+    - family-names: Guo
+      given-names: Jinyue
+    - family-names: Zhang
+      given-names: Yanchao
+    - family-names: Zhai
+      given-names: Hao
+    - family-names: Deng
+      given-names: Juntao
+    - family-names: Zhang
+      given-names: Zicheng
+    - family-names: Han
+      given-names: Hua
+    - family-names: Song
+      given-names: Chunfeng
+    - family-names: Zhang
+      given-names: Chi
+  year: 2026
+  journal: arXiv
+  volume: 'abs/2612.12808'
+  url: https://arxiv.org/abs/2612.12808

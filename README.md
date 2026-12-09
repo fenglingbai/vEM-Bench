@@ -1,6 +1,7 @@
 <h1 align="center">vEM-Bench: An End-to-End Agent Benchmark for Cellular Ultrastructure Analysis from Voxels to Conclusions</h1>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.12808"><img src="https://img.shields.io/badge/arXiv-2612.12808-b31b1b?style=flat-square" alt="Paper on arXiv"></a>
   <a href="https://github.com/fenglingbai/vEM-Bench/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-6257c9?style=flat-square" alt="Release v1.0.0"></a>
   <a href="https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench"><img src="https://img.shields.io/badge/Hugging_Face-Dataset-f0bc49?style=flat-square" alt="Dataset on Hugging Face"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Code-MIT-319c88?style=flat-square" alt="Code license: MIT"></a>
@@ -126,7 +127,11 @@ See [Submission and scoring](docs/submissions.md) for output schemas and scoring
 
 **vEM-Bench: An End-to-End Agent Benchmark for Cellular Ultrastructure Analysis from Voxels to Conclusions**
 
-Use the repository's **Cite this repository** action or [CITATION.cff](CITATION.cff) for release citation metadata. Please also cite the original datasets used in your work; source publications and notices are listed in [data/sources.json](data/sources.json) and [data/attribution](data/attribution).
+[Read the paper on arXiv](https://arxiv.org/abs/2612.12808).
+
+**Authors:** Jinyue Guo, Yanchao Zhang, Hao Zhai, Juntao Deng, Zicheng Zhang, Hua Han, Chunfeng Song, Chi Zhang.
+
+Use the repository's **Cite this repository** action or [CITATION.cff](CITATION.cff) for citation metadata, including the preferred paper citation. Please also cite the original datasets used in your work; source publications and notices are listed in [data/sources.json](data/sources.json) and [data/attribution](data/attribution).
 
 The overview figures above are adapted for web display from the accompanying vEM-Bench manuscript.
 
