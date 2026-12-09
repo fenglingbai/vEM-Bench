@@ -224,5 +224,10 @@ tasks:
       - 200
       - 200
     predictions_field: predictions
-  version: 1.0.1
+    required_shape:
+    - 50
+    - 200
+    - 200
+    value_semantics: 0=background, 1=mitochondria, 2=vesicle cloud, 3=synaptic junction.
+  version: 1.0.2
   language: en

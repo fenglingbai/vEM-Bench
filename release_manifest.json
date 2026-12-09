@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "distribution": "public",
   "benchmark_task_count": 235,
   "task_count": 100,
@@ -531,8 +531,8 @@
       "task_id": "syconn_vesicle_cloud_density_comparison_001",
       "tier": "fully_open",
       "task_card": "tasks/syconn_vesicle_cloud_density_comparison_001/task.yaml",
-      "sha256": "41aabea712c58efdfffe00b573158f9088494b23e87e6b8a685b55607f85d387",
-      "task_version": "1.0.1"
+      "sha256": "2e87fbfb0f4668b82f44e71f601e8bdae93e5bf9c392dd0f1740548438b0325d",
+      "task_version": "1.0.2"
     },
     {
       "task_id": "syconn_volume0_ultrastructure_component_morphometry_001",

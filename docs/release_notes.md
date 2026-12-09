@@ -1,3 +1,7 @@
+# v1.0.2
+
+Adds explicit shared shape and semantic label definitions to the SyConn two-volume task card for compatibility with task-card validation. Scoring and reference data are unchanged from v1.0.1.
+
 # v1.0.1
 
 SyConn vesicle-cloud analysis now evaluates both target volumes. Three WaspSyn tasks now require and evaluate point-count and density reports against original in-bounds point annotations. Segmentation results remain independent of report-consistency checks. See [task protocols](task_protocol_updates.md) for submission fields and reference definitions. Prepared data and the pinned dataset revision are unchanged.

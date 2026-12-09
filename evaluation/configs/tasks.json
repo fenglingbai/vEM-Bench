@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "tasks": [
     {
       "task_id": "ac3ac4_kasthuri_ac3_synapse_morphology_distribution_001",
@@ -3223,9 +3223,15 @@
             200
           ]
         },
-        "predictions_field": "predictions"
+        "predictions_field": "predictions",
+        "required_shape": [
+          50,
+          200,
+          200
+        ],
+        "value_semantics": "0=background, 1=mitochondria, 2=vesicle cloud, 3=synaptic junction."
       },
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "task_id": "syconn_volume0_ultrastructure_component_morphometry_001",

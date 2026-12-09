@@ -31,4 +31,4 @@ Reported counts must exactly match prediction-derived counts; reported densities
 
 ## Version compatibility
 
-The four task contracts have revision 1.0.1. Other task revisions and the pinned data revision are unchanged. Use the v1.0.1 evaluator and task contracts together; v1.0.0 remains available as an immutable prior release. Reference labels and original point arrays are already included in the prepared dataset.
+The WaspSyn task contracts have revision 1.0.1; the SyConn contract has revision 1.0.2 with explicit bundle metadata. Other task revisions and the pinned data revision are unchanged. Use the v1.0.2 release evaluator and task contracts together; v1.0.0 remains available as an immutable prior release. Reference labels and original point arrays are already included in the prepared dataset.
