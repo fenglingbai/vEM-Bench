@@ -7,6 +7,15 @@ tasks:
       Then count the reconstructed neurons.
     volume: eb-inner-groundtruth-with-context-x20172-y2322-z14332
     raw_path: data/hemibrain/raw.zarr/eb-inner-groundtruth-with-context-x20172-y2322-z14332/0
+    metadata:
+      array_axes:
+      - z
+      - y
+      - x
+      voxel_size_nm_zyx:
+      - 8
+      - 8
+      - 8
   submission:
     format: zarr_instance_volume_with_scalar_analysis
     prediction_path_field: prediction_path

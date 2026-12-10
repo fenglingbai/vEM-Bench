@@ -195,7 +195,7 @@
       "task_id": "hemibrain_eb_inner_neuron_instance_segmentation_001",
       "tier": "fully_open",
       "task_card": "tasks/hemibrain_eb_inner_neuron_instance_segmentation_001/task.yaml",
-      "sha256": "0b383032ebd03bdc713f760e1bcedd0720d0967b1097054a05c943d2a615d3f3"
+      "sha256": "e352c475e9b83ed637f88cae8a7b4e57c70cb22dfefe559b0da573b6db93d76a"
     },
     {
       "task_id": "hemibrain_lh_neuron_instance_segmentation_001",
